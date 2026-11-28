@@ -74,6 +74,8 @@ gdot_emit.py (Section 680 = lighting, 682 beside it = infrastructure, 682 alone 
 |---|---|---|---|---|---|
 | Aug 21 | 22 | $54,762,662.99 | 3 | $432,547.00 | 22 (two calls withdrawn, not tabulated) |
 | Sep 18 | 26 | $64,497,953.64 | 1 | $172,095.00 | 26 (two calls rejected, not tabulated) |
-| Oct 16 | 30 | $106,897,801.55 | 2 | $705,004.10 | 28 (two TIA contracts not on the announcement; one call deferred, not tabulated) |
+| Oct 16 | 30 | $106,897,801.55 | 2 | $705,004.10 | 30 (one call deferred, not tabulated) |
 
 Georgia's pricing items are now keyed by pay item number, because item descriptions were recorded with and without a trailing unit.
+
+Correction, Build 10.2s: the first run matched only contract numbers of the form B#CBA…; the two B3TIA contracts in the October 16 letting are on the Award Announcement and are awarded. gdot_emit.py now matches any three-letter series.

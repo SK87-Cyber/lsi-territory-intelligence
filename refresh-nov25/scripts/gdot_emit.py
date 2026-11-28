@@ -28,7 +28,7 @@ for f in A['--awards'].split(','):
     t=re.sub(r'\n\s+DEPARTMENT OF TRANSPORTATION\n\s+STATE OF GEORGIA\s+Page \d+\n\s+AWARD ANNOUNCEMENT\n','\n',t)
     parts=re.split(r'(?m)^(\d{3})\s*$',t)
     for i in range(1,len(parts),2):
-        b=parts[i+1]; cm=re.search(r'(B\dCBA\d+-\d)',b)
+        b=parts[i+1]; cm=re.search(r'(B\d[A-Z]{3}\d+-\d)',b)
         if not cm: continue
         lm=re.search(r'LOW BIDDER\s+(\S.*?)\s*\n\s*AMOUNT \$([\d,]+\.\d{2})',b)
         if lm: aw[cm.group(1)]=dict(status='awarded',name=lm.group(1).strip(),amt=float(lm.group(2).replace(',','')),date=adate,call=parts[i])
