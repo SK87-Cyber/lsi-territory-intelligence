@@ -51,3 +51,7 @@ Older lettings read only for the Pricing tab; none of it is in YEAR or in any pu
   six with a light standard or luminaire line; all reconcile. Lump-sum quantities print as (1); very large unit prices wrap to a second line.
 - Noted, not done: SCDOT posted 14 tabulations in November 2026, which should be the October 13, 2026 letting.
 - PRICE_HIST.json is the full history as embedded in template.html.
+
+## South Carolina October 13, 2026 at item level (Build 10.2p, read Nov 28, 2026)
+14 certified tabulations (posted Nov 9, 2026) parsed with sc_tab_parse.py; all 14 reconcile for every bidder; no 658/665 item.
+SC_2026-10-13_item_read.json holds the updated contract rows. 4676540 certified total $24,356,034.26 (apparent $24,357,882.26).

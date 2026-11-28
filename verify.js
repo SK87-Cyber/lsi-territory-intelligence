@@ -307,7 +307,7 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
       console.log(`SC fourteen lettings: ${S.contracts} calls (${S.contractsRead} read), ${bids} bids, $${S.lowBids.toFixed(2)} apparent low bids; lighting ${lit.length} $${id.toFixed(2)} (hardware $${hw.toFixed(2)}, lump $${lump.toFixed(2)}); split ${splitOk ? "sums" : "DOES NOT SUM"}`);
       const aug = S.lettings.find(l => l.iso === "2026-08-11"), oct = S.lettings.find(l => l.iso === "2026-10-13");
       const nov = S.lettings.find(l => l.iso === "2026-11-10");
-      if (n !== 312 || S.contracts !== 312 || S.contractsRead !== 264 || bids !== 1163 || lit.length !== 13 || lit.some(c => c.award === "awarded") || !splitOk || S.lettings.length !== 14 || !aug || aug.read !== 13 || !oct || oct.read !== 0 || !nov || nov.read !== 0) { console.log("SC READ WRONG"); bidFail++; } } }
+      if (n !== 312 || S.contracts !== 312 || S.contractsRead !== 278 || bids !== 1163 || lit.length !== 13 || lit.some(c => c.award === "awarded") || !splitOk || S.lettings.length !== 14 || !aug || aug.read !== 13 || !oct || oct.read !== 14 || !nov || nov.read !== 0) { console.log("SC READ WRONG"); bidFail++; } } }
   /* 3.16 — Tennessee, ten lettings: Apparent Bid Results for every call, Summary of Bids at item level for every call TDOT did not reject or hold, Contract Awards for all. */
   { const T = t.YEAR.TN; if (!T) { console.log("TN YEAR MISSING"); bidFail++; }
     else { const n = T.lettings.reduce((a, l) => a + l.n, 0), bids = T.lettings.reduce((a, l) => a + l.bids, 0), lit = T.lighting, awN = T.lettings.reduce((a, l) => a + l.awarded, 0);
