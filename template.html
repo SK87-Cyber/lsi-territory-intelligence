@@ -737,6 +737,36 @@ html[data-ui="next"][data-theme="dark"]{--paper:#E4ECF5;--paper-2:#D4E0EE}
 html[data-ui="next"][data-theme="dark"] .brandbar,html[data-ui="next"][data-theme="dark"] .nx-nav,html[data-ui="next"][data-theme="dark"] main .dossier,html[data-ui="next"][data-theme="dark"] #brief{filter:invert(1) hue-rotate(180deg)}
 html[data-ui="next"][data-theme="dark"] .nx-plate,html[data-ui="next"][data-theme="dark"] .state-map-panel,html[data-ui="next"][data-theme="dark"] .dossier img{filter:invert(1) hue-rotate(180deg)}
 
+/* ---- 10.2m Pricing view (both layouts) ---- */
+.px{padding:48px 0 40px}
+.px-h2{font:600 28px/1.2 var(--display);color:var(--lsi-navy);margin:0}
+.px-h3{font:600 20px/1.3 var(--display);color:var(--lsi-navy);margin:38px 0 0}
+.px-p{font-size:16px;line-height:1.6;max-width:72ch;margin:10px 0 18px;color:var(--ink)}
+.px-note{font-size:14px;line-height:1.6;max-width:86ch;color:var(--slate);margin:12px 0 0}
+.px-figs{display:flex;flex-wrap:wrap;gap:36px;margin:6px 0 24px}
+.px-fig{flex:1 1 200px;min-width:0}
+.px-fig .v{font:700 32px/1.1 var(--display);color:var(--lsi-navy)}
+.px-fig .l{font-size:14.5px;line-height:1.45;color:var(--slate);margin-top:6px;max-width:30ch}
+.px-ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}
+.px-ctl button{appearance:none;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:400 14px var(--body);padding:7px 12px;border-radius:6px;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.px-ctl button[aria-pressed="true"]{border-color:var(--lsi-navy);background:var(--lsi-sky);color:var(--lsi-navy);font-weight:600}
+.px-ctl button:disabled{opacity:.45;cursor:default}
+.px-ctl button i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.px-ctl label{font-size:14px;color:var(--slate);display:inline-flex;align-items:center;gap:7px;margin-left:8px}
+.px-ctl select{font:400 14px var(--body);padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);max-width:min(560px,78vw)}
+.px-card{border:1px solid var(--line);border-radius:8px;background:var(--paper);padding:14px 16px 12px;overflow-x:auto}
+.px-card svg{display:block;width:100%;min-width:640px;height:auto}
+.px-card svg circle[data-i]{cursor:pointer}
+.px-ax{font:400 12px var(--body);fill:#54626F}
+.px-st{font:600 14px var(--body);fill:#182430}
+.px-info{font-size:14.5px;line-height:1.55;color:var(--ink);margin-top:10px;min-height:46px}
+.px-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
+.px-t{border-collapse:collapse;width:100%;font-size:14px;background:var(--paper)}
+.px-t th{font-weight:600;text-align:left;color:var(--slate);padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+.px-t td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.px-t tr:last-child td{border-bottom:0}
+.px-t .r{text-align:right;white-space:nowrap}
+
 /* ---- 10.2a redesign: one left edge for banner, map, nav, content and footer; record columns that line up
    from row to row; type one step smaller. Redesign only. ---- */
 html[data-ui="next"] body{font-size:15px;overflow-x:clip}
@@ -818,7 +848,7 @@ html[data-ui="next"] .morebtn{font-size:13px}
       <span class="with">in partnership with</span>
       <img class="cooper" src="data:image/png;base64,__COOPER_B64__" alt="Cooper Lighting Solutions, a Signify business">
     </div>
-    <span class="tagline"><b>Prepared and presented by Lighting Solutions of Alabama</b><br>Southeast DOT market intelligence · eight states · public record only<br><span style="color:#9AA8B4">Build 10.1b · lettings read through Oct 27, 2026 · DOT meetings read Nov 13, 2026</span></span>
+    <span class="tagline"><b>Prepared and presented by Lighting Solutions of Alabama</b><br>Southeast DOT market intelligence · eight states · public record only<br><span style="color:#9AA8B4">Build 10.1b · lettings read through Nov 25, 2026 · DOT meetings read Nov 13, 2026</span></span>
   </div>
 </div>
 
@@ -1188,6 +1218,9 @@ if(location.hash==&#x27;#meeting-note&#x27;){document.querySelector(&#x27;#views
     <div id="compStates"></div>
     <div id="compBody" hidden></div>
   </div>
+</div>
+<div class="dossier" id="view-pricing">
+  <div class="wrap" style="padding-top:22px"><div id="pxBody"></div></div>
 </div>
 <div class="dossier" id="view-refs">
   <section>
@@ -2516,6 +2549,7 @@ navBtn("timeline","Timeline","what is ahead","util");
 navBtn("overview","Overview","8 states","util");
 STATES.forEach(s=>navBtn(s.id,s.id,s.agency,""));
 navBtn("competition","Contractors","who wins work","util");
+navBtn("pricing","Pricing","what bids cost","util");
 navBtn("roadmap","Method","how it is made","util");
 navBtn("refs","References","every source","util");
 navBtn("brief","Brief","one page","util");
@@ -4555,7 +4589,114 @@ function compPanel(s){ const K=COMPETE[s.id]; if(!K) return ""; const TR=TERRITO
   <p class="chart-note" style="margin-top:10px">${rows.length} lighting-only projects across ${new Set(rows.map(r=>r.s.id)).size} states. Kentucky's are enacted in statute (HB 533); Alabama's come from the STIP Excel; Georgia's from the Project Hub service, which publishes no cost; North Carolina's from the STIP service plus Board actions. States whose programmes cannot be searched by scope (TN, MS, SC, AR) are absent here by evidence, not by omission.</p>`;
 })();
 document.addEventListener("click", e=>{ const g=e.target.closest("[data-goto]"); if(g){ e.preventDefault(); show(g.dataset.goto); } });
-function show(id){ if(id==="brief"){ openBrief(CUR_VIEW==="overview"?"overview":CUR_VIEW); return; } CUR_VIEW=id; document.body.dataset.view=id; document.querySelectorAll(".dossier").forEach(x=>x.classList.remove("active")); const t=document.getElementById("view-"+id); if(!t) return; t.classList.add("active");
+/* ---- Build 10.2m: Pricing. Every lighting hardware line in the contract record, each winning unit price shown
+   against its own state's typical price for the same item (100 = that state's norm). Computed from YEAR at run time,
+   so it follows the record. A norm needs the same item in three or more contracts. ---- */
+const PX_COL={NC:"#2a78d6",SC:"#eb6834",GA:"#1baf7a",AL:"#c98500",MS:"#d55181",TN:"#008300",KY:"#6250d6",AR:"#e34948"};
+const PX_KIND={luminaire:"Luminaires",pole:"Poles and arms",assembly:"Assemblies"};
+const PX_STATE={kind:"all",st:"ALL",rng:false,item:null};
+function pricingPoints(){
+  const med=a=>{ a=a.slice().sort((x,y)=>x-y); const n=a.length; return n%2?a[(n-1)/2]:(a[n/2-1]+a[n/2])/2; };
+  const rows=[];
+  Object.keys(YEAR).forEach(st=>{ (YEAR[st].lighting||[]).forEach(c=>{ const t=Date.parse(c.let+" UTC"); (c.items||[]).forEach(it=>{
+    if(!PX_KIND[it.sub]||!/^(EA|EACH)$/i.test(String(it.unit||""))) return;
+    const all=[]; let low=null; const lw=String(c.low).toUpperCase();
+    Object.keys(it.prices||{}).forEach(k=>{ const v=it.prices[k]; if(typeof v==="number"&&v>0){ all.push(v); if(k.toUpperCase()===lw) low=v; } });
+    if(!all.length||low==null||isNaN(t)) return; all.sort((a,b)=>a-b);
+    rows.push({st,t,cid:c.id,code:it.code,key:st+"|"+it.code+"|"+String(it.desc).toUpperCase().replace(/[^A-Z0-9]+/g," ").trim(),desc:String(it.desc),kind:it.sub,qty:it.qty,low,all,award:c.award,who:c.low,let:c.let,county:c.county});
+  }); }); });
+  const by={}; rows.forEach(r=>{ (by[r.key]=by[r.key]||[]).push(r); });
+  const pts=[], items=[];
+  Object.keys(by).forEach(k=>{ const rs=by[k], nc=new Set(rs.map(r=>r.cid)).size; if(nc<3) return;
+    const norm=med([].concat.apply([],rs.map(r=>r.all)));
+    items.push({key:k,st:rs[0].st,desc:rs[0].desc,kind:rs[0].kind,norm,nc,n:rs.length});
+    rs.forEach(r=>pts.push(Object.assign({},r,{norm,nc,idx:100*r.low/norm,lo:100*r.all[0]/norm,hi:100*r.all[r.all.length-1]/norm,nb:r.all.length}))); });
+  pts.sort((a,b)=>a.t-b.t);
+  return {rows,pts,items,med};
+}
+function renderPricing(){
+  const host=document.getElementById("pxBody"); if(!host) return;
+  const P=pricingPoints(), S=PX_STATE, DAY=864e5;
+  const esc=s=>String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+  const money=v=>"$"+Math.round(v).toLocaleString("en-US"), pct=v=>Math.round(v)+"%", num=v=>Number(v).toLocaleString("en-US");
+  const dstr=t=>new Date(t).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric",timeZone:"UTC"});
+  const nice=s=>{ s=String(s).replace(/\*+/g,"").replace(/\s+/g," ").trim(); return s===s.toUpperCase()?s.charAt(0)+s.slice(1).toLowerCase().replace(/\bled\b/gi,"LED").replace(/\bhm\b/gi,"high mast").replace(/,? ea$/i,""):s; };
+  const name=id=>(STATES.find(s=>s.id===id)||{name:id}).name;
+  const kindOk=p=>S.kind==="all"||p.kind===S.kind;
+  const sel=P.pts.filter(p=>kindOk(p)&&(S.st==="ALL"||p.st===S.st));
+  const t0=(P.pts.length?P.pts[0].t:Date.now())-20*DAY, t1=(P.pts.length?P.pts[P.pts.length-1].t:Date.now())+20*DAY;
+  const LO=25, HI=400, clamp=v=>Math.max(LO,Math.min(HI,v));
+  const moving=(rs,half,min)=>{ const o=[]; for(let t=t0;t<=t1;t+=15*DAY){ const w=rs.filter(r=>Math.abs(r.t-t)<=half*DAY).map(r=>r.idx); if(w.length>=min) o.push([t,P.med(w)]); } return o; };
+  const quarters=()=>{ const o=[], d=new Date(t0); d.setUTCDate(1); d.setUTCMonth(Math.ceil(d.getUTCMonth()/3)*3); while(d.getTime()<=t1){ if(d.getTime()>=t0) o.push(d.getTime()); d.setUTCMonth(d.getUTCMonth()+3); } return o; };
+  /* figures */
+  const within=sel.length?Math.round(100*sel.filter(p=>p.idx>=75&&p.idx<=125).length/sel.length):0;
+  const multi=sel.filter(p=>p.nb>1), gap=multi.length?Math.round((P.med(multi.map(p=>p.hi/p.lo))-1)*100):null;
+  /* chart 1: every price against its state's norm */
+  const W=960,H=400,ml=54,mr=14,mt=12,mb=32, X=t=>ml+(t-t0)/(t1-t0)*(W-ml-mr), Y=v=>mt+(Math.log(HI)-Math.log(clamp(v)))/(Math.log(HI)-Math.log(LO))*(H-mt-mb);
+  let g="";
+  [25,50,100,200,400].forEach(v=>{ g+=`<line x1="${ml}" x2="${W-mr}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v===100?"#7b8794":"#dfe6ee"}" stroke-width="1"/><text x="${ml-8}" y="${Y(v)+4}" text-anchor="end" class="px-ax">${v}%</text>`; });
+  quarters().forEach(t=>{ g+=`<line x1="${X(t)}" x2="${X(t)}" y1="${H-mb}" y2="${H-mb+5}" stroke="#7b8794"/><text x="${X(t)}" y="${H-mb+20}" text-anchor="middle" class="px-ax">${new Date(t).toLocaleDateString("en-US",{month:"short",year:"numeric",timeZone:"UTC"})}</text>`; });
+  if(S.rng) sel.forEach(p=>{ g+=`<line x1="${X(p.t)}" x2="${X(p.t)}" y1="${Y(p.lo)}" y2="${Y(p.hi)}" stroke="${PX_COL[p.st]}" stroke-opacity=".35" stroke-width="1.5"/>`; });
+  sel.forEach((p,i)=>{ const aw=p.award==="awarded"; g+=`<circle data-i="${i}" cx="${X(p.t).toFixed(1)}" cy="${Y(p.idx).toFixed(1)}" r="5" fill="${aw?PX_COL[p.st]:"#fff"}" fill-opacity="${aw?".8":"1"}" stroke="${PX_COL[p.st]}" stroke-width="1.5"><title>${esc(name(p.st)+" · "+nice(p.desc)+" · "+pct(p.idx)+" of norm")}</title></circle>`; });
+  const mv=moving(sel,45,8); if(mv.length>1) g+=`<path d="${mv.map((q,i)=>(i?"L":"M")+X(q[0]).toFixed(1)+" "+Y(q[1]).toFixed(1)).join(" ")}" fill="none" stroke="#182430" stroke-width="2.5" stroke-linejoin="round"/>`;
+  const chart1=`<svg id="pxMain" viewBox="0 0 ${W} ${H}" role="img" aria-label="Each dot is a winning unit price as a percent of that state's typical price for the same item. The dark line is the moving middle of the market.">${g}</svg>`;
+  /* chart 2: one item, price against quantity */
+  const its=P.items.slice().sort((a,b)=>a.st===b.st?b.n-a.n:STATES.findIndex(s=>s.id===a.st)-STATES.findIndex(s=>s.id===b.st));
+  if(!S.item||!P.items.some(i=>i.key===S.item)) S.item=(P.items.slice().sort((a,b)=>b.n-a.n)[0]||{}).key||null;
+  const cur=P.items.find(i=>i.key===S.item), rs=cur?P.pts.filter(p=>p.key===cur.key):[];
+  let chart2="";
+  if(cur){ const H2=346, qs=rs.map(r=>r.qty), q0=Math.max(.8,Math.min.apply(null,qs)*.8), q1=Math.max.apply(null,qs)*1.25, pm=Math.max.apply(null,rs.map(r=>r.all[r.all.length-1]).concat([cur.norm]))*1.06;
+    const X2=q=>ml+(Math.log(q)-Math.log(q0))/(Math.log(q1)-Math.log(q0)||1)*(W-ml-mr), Y2=v=>mt+(1-v/pm)*(H2-mt-mb-22); let h="";
+    const step=Math.pow(10,Math.floor(Math.log10(pm/4))), stp=[1,2,2.5,5,10].map(m=>m*step).find(s=>pm/s<=5)||step*10;
+    for(let v=0;v<=pm;v+=stp) h+=`<line x1="${ml}" x2="${W-mr}" y1="${Y2(v)}" y2="${Y2(v)}" stroke="#dfe6ee"/><text x="${ml-8}" y="${Y2(v)+4}" text-anchor="end" class="px-ax">${money(v)}</text>`;
+    [1,2,5,10,20,50,100,200,500,1000].filter(q=>q>=q0&&q<=q1).forEach(q=>{ h+=`<line x1="${X2(q)}" x2="${X2(q)}" y1="${H2-mb-22}" y2="${H2-mb-17}" stroke="#7b8794"/><text x="${X2(q)}" y="${H2-mb-2}" text-anchor="middle" class="px-ax">${q}</text>`; });
+    h+=`<line x1="${ml}" x2="${W-mr}" y1="${Y2(cur.norm)}" y2="${Y2(cur.norm)}" stroke="#7b8794" stroke-dasharray="5 4"/><text x="${W-mr}" y="${Y2(cur.norm)-6}" text-anchor="end" class="px-ax">State norm ${money(cur.norm)}</text>`;
+    rs.forEach(r=>{ const aw=r.award==="awarded"; h+=`<line x1="${X2(r.qty)}" x2="${X2(r.qty)}" y1="${Y2(r.all[0])}" y2="${Y2(r.all[r.all.length-1])}" stroke="${PX_COL[r.st]}" stroke-opacity=".35" stroke-width="1.5"/><circle cx="${X2(r.qty).toFixed(1)}" cy="${Y2(r.low).toFixed(1)}" r="5" fill="${aw?PX_COL[r.st]:"#fff"}" fill-opacity="${aw?".8":"1"}" stroke="${PX_COL[r.st]}" stroke-width="1.5"><title>${esc(dstr(r.t)+" · quantity "+num(r.qty)+" · "+money(r.low)+" each · "+r.who)}</title></circle>`; });
+    chart2=`<svg viewBox="0 0 ${W} ${H2}" role="img" aria-label="Winning unit price against quantity for one item, with every bidder's range.">${h}<text x="${(ml+W-mr)/2}" y="${H2-8}" text-anchor="middle" class="px-ax">Quantity on the contract</text></svg>`; }
+  /* chart 3: one row per state */
+  const RH=58, H3=STATES.length*RH+26; let s3="";
+  STATES.forEach((s,i)=>{ const y0=6+i*RH, ps=P.pts.filter(p=>p.st===s.id&&kindOk(p)), nIt=P.items.filter(x=>x.st===s.id&&(S.kind==="all"||x.kind===S.kind)).length, mid=y0+RH/2, YY=v=>mid-(Math.log(clamp(v))-Math.log(100))/Math.log(4)*(RH/2-6);
+    s3+=`<text x="0" y="${mid-2}" class="px-st">${esc(s.name)}</text><text x="0" y="${mid+14}" class="px-ax">${ps.length?ps.length+" prices, "+nIt+(nIt===1?" item":" items"):"no repeated item yet"}</text><line x1="150" x2="${W-mr}" y1="${mid}" y2="${mid}" stroke="#c9d6e2"/>`;
+    ps.forEach(p=>{ s3+=`<circle cx="${(150+(p.t-t0)/(t1-t0)*(W-mr-150)).toFixed(1)}" cy="${YY(p.idx).toFixed(1)}" r="3.2" fill="${PX_COL[s.id]}" fill-opacity=".75"/>`; });
+    const m=moving(ps,60,5); if(m.length>1) s3+=`<path d="${m.map((q,j)=>(j?"L":"M")+(150+(q[0]-t0)/(t1-t0)*(W-mr-150)).toFixed(1)+" "+YY(q[1]).toFixed(1)).join(" ")}" fill="none" stroke="#182430" stroke-width="1.8"/>`; });
+  quarters().forEach(t=>{ s3+=`<text x="${150+(t-t0)/(t1-t0)*(W-mr-150)}" y="${H3-4}" text-anchor="middle" class="px-ax">${new Date(t).toLocaleDateString("en-US",{month:"short",year:"numeric",timeZone:"UTC"})}</text>`; });
+  const chart3=`<svg viewBox="0 0 ${W} ${H3}" role="img" aria-label="One row per state: its prices against its own norm, with its own moving middle.">${s3}</svg>`;
+  /* furthest from the norm */
+  const far=sel.slice().sort((a,b)=>Math.abs(Math.log(b.idx/100))-Math.abs(Math.log(a.idx/100))).slice(0,12);
+  const tbl=far.length?`<div class="px-scroll"><table class="px-t"><thead><tr><th>Letting</th><th>State</th><th>Item</th><th class="r">Quantity</th><th class="r">Winning price</th><th class="r">State norm</th><th class="r">Of norm</th><th class="r">Bidders</th><th>Low bidder</th></tr></thead><tbody>${far.map(p=>`<tr><td>${dstr(p.t)}</td><td>${esc(name(p.st))}</td><td>${esc(nice(p.desc))}</td><td class="r">${num(p.qty)}</td><td class="r">${money(p.low)}</td><td class="r">${money(p.norm)}</td><td class="r"><b>${pct(p.idx)}</b></td><td class="r">${p.nb}</td><td>${esc(p.who)}</td></tr>`).join("")}</tbody></table></div>`:"";
+  const btn=(k,l,on,attr)=>`<button type="button" ${attr}="${k}" aria-pressed="${on?"true":"false"}">${l}</button>`;
+  const cover=STATES.filter(s=>!P.pts.some(p=>p.st===s.id)).map(s=>s.name);
+  host.innerHTML=`<div class="px">
+  <div class="px-h2">Pricing: what lighting hardware is bid at</div>
+  <p class="px-p">Every dot is the winning contractor's unit price for one lighting item, shown as a percent of that state's typical price for the same item. 100% is the state's norm. The dark line is the middle of the market over time.</p>
+  <div class="px-figs"><div class="px-fig"><div class="v">${sel.length}</div><div class="l">Prices charted, from ${new Set(sel.map(p=>p.cid)).size} contracts</div></div><div class="px-fig"><div class="v">${within}%</div><div class="l">Within 25% of the state norm</div></div><div class="px-fig"><div class="v">${gap==null?"n/a":"+"+gap+"%"}</div><div class="l">Typical gap between the highest and lowest bidder on the same item</div></div></div>
+  <div class="px-ctl" id="pxKind">${btn("all","All hardware",S.kind==="all","data-k")}${Object.keys(PX_KIND).map(k=>btn(k,PX_KIND[k],S.kind===k,"data-k")).join("")}<label><input type="checkbox" id="pxRng"${S.rng?" checked":""}> Show every bidder's range</label></div>
+  <div class="px-ctl px-leg" id="pxSt">${btn("ALL","All states",S.st==="ALL","data-s")}${STATES.map(s=>`<button type="button" data-s="${s.id}" aria-pressed="${S.st===s.id?"true":"false"}"${P.pts.some(p=>p.st===s.id)?"":" disabled"}><i style="background:${PX_COL[s.id]}"></i>${esc(s.name)}</button>`).join("")}</div>
+  <div class="px-card">${chart1}<div class="px-info" id="pxInfo">Point at a dot for the item, price and bidders. Click it to open that item below. Hollow dots are low bids not yet awarded.</div></div>
+  <p class="px-note">The scale doubles evenly: twice the norm and half the norm sit the same distance from the 100% line. The market line is drawn only where at least eight prices sit behind it.</p>
+  <div class="px-h3">One item: price against quantity</div>
+  <p class="px-p">Unit prices fall as quantity rises, so a small job can sit far above the norm without being unusual. Each line runs from the lowest to the highest bidder; the dot is the winner.</p>
+  <div class="px-ctl"><label>Item <select id="pxItem">${its.map(i=>`<option value="${esc(i.key)}"${i.key===S.item?" selected":""}>${esc(name(i.st)+": "+nice(i.desc)+" ("+i.n+" prices)")}</option>`).join("")}</select></label></div>
+  <div class="px-card">${chart2||'<div class="px-info">No item has repeated in three contracts yet.</div>'}</div>
+  <div class="px-h3">State by state</div>
+  <p class="px-p">Each state against its own norm, with its own moving middle where there are enough prices.</p>
+  <div class="px-card">${chart3}</div>
+  <div class="px-h3">Furthest from the norm</div>
+  <p class="px-p">The twelve prices in the current selection that sit furthest above or below their state's norm.</p>
+  ${tbl}
+  <p class="px-note">How to read this. Prices are the contractor's installed unit price to the DOT, as bid: hardware, labor and markup together. They are not hardware selling prices. A norm is the middle of every bidder's price for the same item in the same state, and is shown only for items that appear in three or more contracts. States price different bundles under similar names, so dollar figures are compared within a state and only the percentages across states.${cover.length?" No item has repeated in three contracts yet in "+cover.join(", ").replace(/, ([^,]*)$/," or $1")+"; "+(cover.length===1?"it fills":"they fill")+" in as more lettings are read.":""} Prices are as bid, not adjusted for inflation.</p></div>`;
+  const q=(s)=>host.querySelector(s), info=q("#pxInfo"), main=q("#pxMain");
+  const tell=p=>`<b>${esc(name(p.st))}, ${dstr(p.t)}.</b> ${esc(nice(p.desc))}. Quantity ${num(p.qty)}. Winning price ${money(p.low)} each, ${pct(p.idx)} of the state norm of ${money(p.norm)}. ${p.nb===1?"One bidder.":p.nb+" bidders, from "+money(p.all[0])+" to "+money(p.all[p.all.length-1])+"."} Low bidder ${esc(p.who)}${p.award==="awarded"?"":" (not yet awarded)"}.`;
+  if(main&&main.addEventListener){ main.addEventListener("mouseover",e=>{ const i=e.target&&e.target.dataset&&e.target.dataset.i; if(i!=null&&sel[i]) info.innerHTML=tell(sel[i]); });
+    main.addEventListener("click",e=>{ const i=e.target&&e.target.dataset&&e.target.dataset.i; if(i!=null&&sel[i]){ S.item=sel[i].key; renderPricing(); const n=document.getElementById("pxInfo"); if(n) n.innerHTML=tell(sel[i]); } }); }
+  const on=(id,ev,fn)=>{ const n=q(id); if(n&&n.addEventListener) n.addEventListener(ev,fn); };
+  on("#pxKind","click",e=>{ const k=e.target&&e.target.dataset&&e.target.dataset.k; if(k){ S.kind=k; renderPricing(); } });
+  on("#pxSt","click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("button[data-s]"); if(b&&!b.disabled){ S.st=b.dataset.s; renderPricing(); } });
+  on("#pxRng","change",e=>{ S.rng=e.target.checked; renderPricing(); });
+  on("#pxItem","change",e=>{ S.item=e.target.value; renderPricing(); });
+}
+
+function show(id){ if(id==="brief"){ openBrief(CUR_VIEW==="overview"?"overview":CUR_VIEW); return; } CUR_VIEW=id; document.body.dataset.view=id; document.querySelectorAll(".dossier").forEach(x=>x.classList.remove("active")); const t=document.getElementById("view-"+id); if(!t) return; t.classList.add("active"); if(id==="pricing"){ try{ renderPricing(); }catch(e){ console.warn("pricing",e); } }
   document.querySelectorAll(".marker").forEach(m=>m.setAttribute("aria-pressed",m.dataset.view===id?"true":"false")); if(id==="overview") window.scrollTo({top:0}); else window.scrollTo({top:0}); }
 
 /* ---- boot: draw fallback immediately, upgrade to Census geometry when it arrives ---- */
@@ -4604,7 +4745,7 @@ function initNext(){
   const hero=$(".hero"); hero.parentNode.insertBefore(nav,hero.nextSibling);
   const bar=$(".brandbar"); bar.parentNode.insertBefore(el("div","nx-rule"),bar.nextSibling);
   const mk=(parent,id,label,go)=>{ const b=el("button",null,label); b.type="button"; b.dataset.go=id; b.addEventListener("click",go); parent.appendChild(b); };
-  [["timeline","Timeline"],["overview","Overview"],["states","States"],["competition","Contractors"],["refs","Sources"]].forEach(([id,l])=>mk(top,id,l,()=>show(id==="states"?lastState:id)));
+  [["timeline","Timeline"],["overview","Overview"],["states","States"],["competition","Contractors"],["pricing","Pricing"],["refs","Sources"]].forEach(([id,l])=>mk(top,id,l,()=>show(id==="states"?lastState:id)));
   STATES.forEach(s=>mk(sti,s.id,s.name,()=>show(s.id)));
   [["refs","Every source"],["roadmap","Method and coverage"]].forEach(([id,l])=>mk(sri,id,l,()=>show(id)));
   const mark=(box,id)=>$$("button",box).forEach(b=>{ if(b.dataset.go===id) b.setAttribute("aria-current","page"); else b.removeAttribute("aria-current"); });
@@ -4672,7 +4813,7 @@ function initNext(){
   const _show=show; show=function(id){ _show(id); try{ sync(); }catch(e){ console.warn("next",e); } };
   const _rs=renderStateModel; renderStateModel=function(s){ _rs.apply(this,arguments); if(s&&s.id===CUR_VIEW) setTimeout(()=>{ try{ sync(); }catch(e){} },0); };
   const h=(location.hash||"").slice(1).split("-"); if(h[1]==="pipeline") h[1]="lettings"; if(h[1]&&TABS.some(x=>x[0]===h[1])) curTab=h[1];
-  show(isState(h[0])||["overview","competition","refs","roadmap"].includes(h[0])?h[0]:"timeline");
+  show(isState(h[0])||["overview","competition","pricing","refs","roadmap"].includes(h[0])?h[0]:"timeline");
 }
 
 function initReader(){
