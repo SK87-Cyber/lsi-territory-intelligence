@@ -55,3 +55,12 @@ Older lettings read only for the Pricing tab; none of it is in YEAR or in any pu
 ## South Carolina October 13, 2026 at item level (Build 10.2p, read Nov 28, 2026)
 14 certified tabulations (posted Nov 9, 2026) parsed with sc_tab_parse.py; all 14 reconcile for every bidder; no 658/665 item.
 SC_2026-10-13_item_read.json holds the updated contract rows. 4676540 certified total $24,356,034.26 (apparent $24,357,882.26).
+
+## Build 10.2q (read Nov 28, 2026)
+- Kentucky Oct 22, 2026 at item level: ky_ubt_parse.py + ky_emit.py delta on the posted Unit Bid Tabulations; the census rows for that
+  letting were replaced (KY_delta_2026-10-22_item.json). 41 of 44 awarded; no lighting-specific item.
+- Pricing history: Kentucky from ten older Unit Bid Tabulations (items are description-keyed; bidder price keys are 0-based);
+  Alabama from eight older tabulations with al_tab_parse.py. Contracts whose items do not re-add are left out (KY 25-1011, AL 20250530001).
+- Georgia: upcoming lettings 26121701 (Dec 17, special, 1 proposal) and 26121801 (Dec 18, 31 proposals) read from Bid Express with the
+  owner's free account. Tabulation and award PDFs for Aug 21, Sep 18 and Oct 16, 2026 were downloaded to the owner's computer;
+  Nov 20 has none posted yet. Item prices on screen need a paid plan; the PDFs do not.
