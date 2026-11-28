@@ -20,7 +20,7 @@ const document = { body: el(), getElementById:()=>{ const e=el(); MADE.push(e); 
 global.window = { innerWidth: 1200, innerHeight: 800 };
 global.fetch = () => Promise.reject(new Error("offline"));
 try {
-  new Function("document", m[1] + "\n;globalThis.__t={STATES,GEO,FUND,FUND_SHORT,BUDGET_OBJECT,ALTDEL,ALTDEL_RULE,ALTDEL_AHEAD,NC_DIV,NHCCI,PIPE_SNAPSHOT,ladder,pipeJoin,nhFactor,MFR,mfrNote,narrative,briefState,briefOverview,BRIEF_ORDER,CADENCE,SNAPSHOTS,freshness,freshStatus,liveDigest,whatChanged,awardQueue,BX_UPCOMING,recurring,lightingCadence,nextLettings,programmedDue,termOf,recurClass,DIR_CAPTURED,SLA,OWNERS,CONTACT_LOG,LEDGER,contactStatus,slaCounts,slaStatus,buildContacts,COMPETE,PIPELINE,PIPEREAD,ROADMAP_STATUS,NC_DIVISIONS,NC_RUN6,NC_JUNE,NC_JULY,NC_PIPELINE,NC_YEAR,citeIndex,buildContacts,LAYERS,has,coverage,coverageCount,missingCard,TERRITORIES,TERR_COUNTY,OWNERSHIP,OFFICES,PIPELINE,ITEMS,LETSAMPLE,BIDSRC,BID_CHECK,bidScore,parseLetDate,calStrip,YEAR,LIGHTING_TILE_SPLIT,pricingPoints,renderPricing,PRICE_HIST};")(document);
+  new Function("document", m[1] + "\n;globalThis.__t={STATES,GEO,FUND,FUND_SHORT,BUDGET_OBJECT,ALTDEL,ALTDEL_RULE,ALTDEL_AHEAD,NC_DIV,NHCCI,PIPE_SNAPSHOT,ladder,pipeJoin,nhFactor,MFR,mfrNote,narrative,briefState,briefOverview,BRIEF_ORDER,CADENCE,SNAPSHOTS,freshness,freshStatus,liveDigest,whatChanged,awardQueue,BX_UPCOMING,recurring,lightingCadence,nextLettings,programmedDue,termOf,recurClass,DIR_CAPTURED,SLA,OWNERS,CONTACT_LOG,LEDGER,contactStatus,slaCounts,slaStatus,buildContacts,COMPETE,PIPELINE,PIPEREAD,ROADMAP_STATUS,NC_DIVISIONS,NC_RUN6,NC_JUNE,NC_JULY,NC_PIPELINE,NC_YEAR,citeIndex,buildContacts,LAYERS,has,coverage,coverageCount,missingCard,TERRITORIES,TERR_COUNTY,OWNERSHIP,OFFICES,PIPELINE,ITEMS,LETSAMPLE,BIDSRC,BID_CHECK,bidScore,parseLetDate,calStrip,YEAR,LIGHTING_TILE_SPLIT,pricingPoints,renderPricing,PRICE_HIST,PX_NOTES};")(document);
   console.log("script executes: OK");
 } catch (e) { console.log("JS ERROR:", e.stack.split("\n").slice(0, 3).join(" | ")); process.exit(1); }
 const t = globalThis.__t;
@@ -539,9 +539,9 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
   const bad = P.pts.filter(p => !(p.low > 0 && p.norm > 0 && p.nc >= 3 && p.lo <= p.idx + 1e-9 && p.idx <= p.hi + 1e-9));
   const keys = new Set(P.items.map(i => i.key)), orphan = P.pts.filter(p => !keys.has(p.key));
   console.log(`pricing: ${P.rows.length} hardware unit prices read, ${P.pts.length} with a state norm (${P.items.length} items in 3+ contracts); by state ${JSON.stringify(by)}`);
-  const H = t.PRICE_HIST, inYear = Object.keys(H).filter(st => H[st].some(c => t.YEAR[st].all.some(a => a.id === c.id && a.let === c.let)));
+  const H = t.PRICE_HIST, inYear = Object.keys(H).filter(st => H[st].some(c => (t.YEAR[st].all || t.YEAR[st].lighting).some(a => a.id === c.id && a.let === c.let)));
   const hist = P.pts.filter(p => p.hist).length; console.log(`pricing history: ${Object.keys(H).map(st => st + " " + H[st].length + " contracts").join(", ")}; ${hist} charted prices come from it; overlap with the contract record ${inYear.length ? inYear.join(",") : "none"}`);
-  if (inYear.length || !by.TN || !by.MS) { console.log("PRICING HISTORY WRONG"); process.exit(1); }
+  if (inYear.length || t.STATES.some(x => !by[x.id]) || t.STATES.some(x => !t.PX_NOTES[x.id])) { console.log("PRICING HISTORY WRONG"); process.exit(1); }
   if (!P.pts.length || bad.length || orphan.length || !/id="view-pricing"/.test(html) || !/navBtn\("pricing"/.test(html)) { console.log("PRICING WRONG"); process.exit(1); } }
 if (!okC || !okL || !agree || noEv.length || layerFail) process.exit(1);
 if (unread.length || noEvidence.length) process.exit(1);
