@@ -42,3 +42,12 @@ Older lettings read only for the Pricing tab; none of it is in YEAR or in any pu
 - Mississippi: 19 lettings found by probing the bid archive for Tuesdays to Thursdays, Nov 2024 to Aug 2025 (a letting on another weekday
   would be missed); 122 of 123 tabulations fetched (108634301, Jul 31, 2025, not posted). Five contracts carry lighting hardware.
 - Tennessee and Mississippi items are grouped into families in pxFamily() in template.html because their descriptions change job to job.
+
+## Pricing history, second batch (Build 10.2o, read Nov 28, 2026)
+- Arkansas: ar_price_history.py over 13 tabulation files (Oct 2024 to Aug 2025); six contracts with lighting hardware. Older files use
+  U+2010 hyphens. A+C jobs are carried at the bid amount, not the award-consideration total. Awards not checked.
+- North Carolina: nc_price_history.py over 16 central-letting XLS workbooks (Nov 19, 2024 to Aug 19, 2025); two contracts. Unit is column 22.
+- South Carolina: sc_tab_parse.py (the Alabama tabulation parser adapted) over 173 certified tabulations posted Dec 2024 to Sep 2025;
+  six with a light standard or luminaire line; all reconcile. Lump-sum quantities print as (1); very large unit prices wrap to a second line.
+- Noted, not done: SCDOT posted 14 tabulations in November 2026, which should be the October 13, 2026 letting.
+- PRICE_HIST.json is the full history as embedded in template.html.
