@@ -33,3 +33,12 @@ Alabama: al_tab_parse.py (new) parses the Tabulation of Bids; all 13 contracts r
 al_emit_2026-08-28.py adds Section 751 (replace/remove roadway luminaire, replace pole wiring) to the lighting rule: first met on
 20260828008, a lighting-only contract. Earlier lettings were not re-read for Section 751 items.
 Alabama Sep 25 and Nov 6 are on the Low Bid Sheet only (no tabulation posted) and are not in the contract record.
+
+## Pricing history (Build 10.2n, read Nov 28, 2026)
+Older lettings read only for the Pricing tab; none of it is in YEAR or in any published total.
+- Tennessee: Summary of Bids for Nov 1, Dec 6, Dec 18, 2024 and Feb 7, Mar 21, May 9, Jun 6, Jun 27, Jul 25, 2025. Lighting hardware
+  in 11 contracts (Dec 6, Feb 7, Mar 21, May 9, Jun 27). tn_price_history.py keeps 714-08/-09/-14/-71/-74 and 790-70 lines with every
+  bidder's unit price; each low bidder's items re-add to the printed total. CNZ028 was bid A+B and is carried at the cost part.
+- Mississippi: 19 lettings found by probing the bid archive for Tuesdays to Thursdays, Nov 2024 to Aug 2025 (a letting on another weekday
+  would be missed); 122 of 123 tabulations fetched (108634301, Jul 31, 2025, not posted). Five contracts carry lighting hardware.
+- Tennessee and Mississippi items are grouped into families in pxFamily() in template.html because their descriptions change job to job.
