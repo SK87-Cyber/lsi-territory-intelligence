@@ -64,3 +64,16 @@ SC_2026-10-13_item_read.json holds the updated contract rows. 4676540 certified 
 - Georgia: upcoming lettings 26121701 (Dec 17, special, 1 proposal) and 26121801 (Dec 18, 31 proposals) read from Bid Express with the
   owner's free account. Tabulation and award PDFs for Aug 21, Sep 18 and Oct 16, 2026 were downloaded to the owner's computer;
   Nov 20 has none posted yet. Item prices on screen need a paid plan; the PDFs do not.
+
+## Georgia, August 21 to October 16, 2026 (Build 10.2r, read Nov 28, 2026)
+Source: the owner's Bid Express downloads (free account): T260821, A260821, T260918 (+S1), A260918 (+S1), T261016, A261016.
+gdot_tab_parse.py (the tabulation parser with alternate sections keyed apart and blank alternate bids placed by column) and
+gdot_emit.py (Section 680 = lighting, 682 beside it = infrastructure, 682 alone = shared; awards from the announcement and supplements).
+
+| Letting | Tabulated | Low bids | Lighting contracts | Lighting | Awarded |
+|---|---|---|---|---|---|
+| Aug 21 | 22 | $54,762,662.99 | 3 | $432,547.00 | 22 (two calls withdrawn, not tabulated) |
+| Sep 18 | 26 | $64,497,953.64 | 1 | $172,095.00 | 26 (two calls rejected, not tabulated) |
+| Oct 16 | 30 | $106,897,801.55 | 2 | $705,004.10 | 28 (two TIA contracts not on the announcement; one call deferred, not tabulated) |
+
+Georgia's pricing items are now keyed by pay item number, because item descriptions were recorded with and without a trailing unit.
