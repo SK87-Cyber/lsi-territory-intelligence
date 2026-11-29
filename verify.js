@@ -542,7 +542,8 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
    Georgia: every contract has GDOT's line or is one GDOT maps only as a box around the state. Elsewhere the agency's public map holds part of the record, and the counts below say how much. */
 { const t = globalThis.__t, RW = t.ROADWAYS, META = t.ROADWAYS_META; let ok = true;
   const EXPECT = { GA: { rows: 405, drawn: 393, lit: 42, off: 0, districts: 7 }, TN: { rows: 439, drawn: 123, lit: 20, off: 6, districts: 4 }, NC: { rows: 9, drawn: 8, lit: 8, off: 1, districts: 14 },
-                   SC: { rows: 312, drawn: 60, lit: 11, off: 2, districts: 7 }, AR: { rows: 231, drawn: 42, lit: 10, off: 5, districts: 10 }, AL: { rows: 246, drawn: 137, lit: 3, off: 11, districts: 5 } };
+                   SC: { rows: 312, drawn: 60, lit: 11, off: 2, districts: 7 }, AR: { rows: 231, drawn: 42, lit: 10, off: 5, districts: 10 }, AL: { rows: 246, drawn: 137, lit: 3, off: 11, districts: 5 },
+                   KY: { rows: 469, drawn: 412, lit: 25, off: 3, districts: 12 } };   /* Kentucky is placed from KYTC's notices, one project at a time: milepoints, bridge number or plan item */
   if (Object.keys(RW).sort().join() !== Object.keys(EXPECT).sort().join()) { ok = false; console.log("roadways: states", Object.keys(RW).join()); }
   const dec = s => { let i = 0, la = 0, lo = 0; const o = []; while (i < s.length) { for (let k = 0; k < 2; k++) { let sh = 0, r = 0, b; do { b = s.charCodeAt(i++) - 63; r |= (b & 31) << sh; sh += 5; } while (b >= 32); const d = (r & 1) ? ~(r >> 1) : (r >> 1); if (k) lo += d; else la += d; } o.push([la / 1e5, lo / 1e5]); } return o; };
   const inRing = (pt, ring) => { let c = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { const [yi, xi] = ring[i], [yj, xj] = ring[j]; if (((yi > pt[0]) !== (yj > pt[0])) && (pt[1] < (xj - xi) * (pt[0] - yi) / (yj - yi) + xi)) c = !c; } return c; };
@@ -559,13 +560,17 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
     const litD = lit.filter(j => j.d), inDist = litD.filter(j => { const v = [j.c].concat(...j.e.map(dec), j.p || []); return v.some(q => (rings[j.d] || []).some(r => inRing(q, r))); }).length;
     if (inDist < litD.length - (sid === "GA" ? 1 : 0)) good = false;   /* a job on a district line may sit a few yards over it */
     if (pay.districts.length !== E.districts || pay.districts.some((d, i) => !d.eng || !d.role || !d.r.length || !/^#[0-9A-Fa-f]{6}$/.test(d.color))) good = false;
-    if (pay.jobs.some(j => !j.desc || !j.let || !j.low || !(j.amt > 0) || !j.pi.length || j.b.length !== 4 || j.c.length !== 2) || !pay.lineNote || !/^\{[A-Z]{2}-\d+\}$/.test(M.lineSrc) || !pay.unit) good = false;
+    if (pay.jobs.some(j => !j.desc || !j.let || !j.low || !(j.amt > 0) || !(j.pi.length || (j.ref && j.ref.length)) || j.b.length !== 4 || j.c.length !== 2) || !pay.lineNote || !/^\{[A-Z]{2}-\d+\}$/.test(M.lineSrc) || !pay.unit) good = false;
     const cap = t.roadsCaption(S); if (!cap || /undefined|NaN|\{[A-Z]{2}-\d+\}/.test(cap) || !/\[\d+\]/.test(cap)) good = false;   /* every citation in the caption resolves to a numbered source */
     if (sid === "GA") { const all = rows.map(c => c.id), boxed = all.filter(id => G.projects[id] && !G.projects[id].e.length && G.projects[id].nl);
       if (all.some(id => !G.projects[id]) || boxed.length !== 12 || pay.off.length || !pay.projectUrl || !pay.notDrawnWhy || pay.notDrawnText) good = false;
       if (pay.districts.some((d, i) => d.n !== i + 1 || strip(d.eng) !== M.engineers[d.n] || d.role !== "District Engineer") || pay.jobs.some(j => !j.d)) good = false; }
-    else { if (!M.key || !pay.pointNote || (pay.notDrawn && !/not on .+ public project map/.test(pay.notDrawnText)) || pay.jobs.some(j => j.u && !/^https:\/\//.test(j.u))) good = false;
+    else { if (!M.key || !(pay.pointNote || pay.srcNote) || (pay.notDrawn && !(M.offMap ? pay.notDrawnText.includes(M.offMap) : /not on .+ public project map/.test(pay.notDrawnText))) || pay.jobs.some(j => j.u && !/^https:\/\//.test(j.u))) good = false;
       if (pay.districts.some(d => !(d.label || pay.unit))) good = false; }
+    if (sid === "KY") { const kinds = { mp: 0, bridge: 0, plan: 0 };
+      if (pay.jobs.some(j => !j.ref || !j.ref.length || !j.src || !j.src.length || j.src.some(k => !(k in kinds) || !pay.srcNote[k]) || (j.part && !(j.part[0] > 0 && j.part[0] < j.part[1])))) good = false;
+      pay.jobs.forEach(j => j.src.forEach(k => kinds[k]++)); if (kinds.mp !== 334 || kinds.bridge !== 26 || kinds.plan !== 56 || pay.jobs.filter(j => j.part).length !== 23 || !pay.offHead) good = false;
+      console.log(`roadways: KY placed from milepoints ${kinds.mp}, bridge number ${kinds.bridge}, plan item ${kinds.plan}; ${pay.jobs.filter(j => j.part).length} contracts placed in part`); }
     say.push(`${sid} ${pay.jobs.length} of ${rows.length} drawn${pay.jobs.some(j => !j.e.length) ? " (" + pay.jobs.filter(j => !j.e.length).length + " as points)" : ""}, lighting ${lit.length} of ${Y.lighting.length} (${inDist} of ${litD.length} in own ${pay.unit.toLowerCase()}), ${pay.districts.length} ${pay.unit.toLowerCase()}s, ${G.routes.length} routes, ${pts} points${good ? "" : " WRONG"}`);
     if (!good) ok = false; }
   const doc = t.ROADWAYS_DOC, code = (doc.match(/<script>([\s\S]*)<\/script>/) || [])[1]; let compiles = false; try { new Function(code); compiles = true; } catch (e) { console.log("roadways page script:", e.message); }

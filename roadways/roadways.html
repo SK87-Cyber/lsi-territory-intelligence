@@ -271,8 +271,11 @@ function boot(){
     var ids=(j.pi||[]).map(function(p){ return P.projectUrl?'<a class="ext" href="'+P.projectUrl+encodeURIComponent(p)+'" target="_blank" rel="noopener">'+esc(p)+" ↗</a>":esc(p); }).join(" · ");
     var own=!P.projectUrl&&/^https:\/\//.test(j.u||"")?'<small><a class="ext" href="'+esc(j.u)+'" target="_blank" rel="noopener">'+esc(AG)+"'s page for this project ↗</a></small>":"";
     var spot=!j.e.length;
+    var refs=j.ref||[], from=refs.length?refs.slice(0,3).map(esc).join("<br>")+(refs.length>3?"<br>and "+(refs.length-3)+" more":"")+(j.part?"<small>"+j.part[0]+" of this contract's "+j.part[1]+" projects placed</small>":""):"";
+    var sn=(j.src||[]).map(function(k){ return (P.srcNote||{})[k]||""; }).filter(Boolean).join(" ");
     return '<div class="k '+(lt?"lit":"work")+'">'+(lt?(lt.only?"Lighting-only job":"Lighting inside a larger job"):"Let contract")+'</div><h2>'+esc(tidy(j.desc))+'</h2>'+(j.more?'<p class="more">'+esc(tidy(j.more))+'</p>':'')+'<dl>'+
-      row("Where",esc(counties(j.county))+(j.mi?"<small>"+j.mi.toFixed(j.mi<10?1:0)+" miles on "+esc(AG)+"'s project map</small>":spot?"<small>A point on "+esc(AG)+"'s project map</small>":""))+
+      row("Where",esc(counties(j.county))+(j.mi?"<small>"+j.mi.toFixed(j.mi<10?1:0)+" miles "+(refs.length?"drawn":"on "+esc(AG)+"'s project map")+"</small>":spot&&!refs.length?"<small>A point on "+esc(AG)+"'s project map</small>":""))+
+      row("Placed from",from)+
       row("Let",esc(j.let)+"<small>"+award+"</small>")+
       row(esc(UNIT),D?esc(dname(D))+(lt&&lt.area?"<small>"+esc(lt.area)+"</small>":""):"")+
       row(D&&D.role?esc(D.role):"",D&&D.eng?esc(D.eng)+(P.engNote?"<small>"+esc(P.engNote)+"</small>":""):"")+
@@ -280,7 +283,7 @@ function boot(){
       row("Contract",money(j.amt))+
       (lt?row("Lighting",'<b class="amt">'+money(lt.l2)+"</b><small>"+Math.round(100*lt.l2/j.amt)+"% of the contract"+(lt.hw?" · hardware "+money(lt.hw):"")+"</small>"+((lt.lumN||lt.poleN)?"<small>"+[lt.lumN?Math.round(lt.lumN).toLocaleString("en-US")+" luminaires":"",lt.poleN?Math.round(lt.poleN).toLocaleString("en-US")+" poles and arms":""].filter(Boolean).join(" · ")+"</small>":"")):"")+
       row(esc(P.idLabel||AG+" project"),ids?ids+(P.projectUrl?"<small>Opens "+esc(AG)+"'s own project page</small>":own):"")+
-      '</dl><div class="acts"><button class="btn go" id="aZoom">'+(spot?"Zoom to this spot":"Zoom to this road")+'</button><button class="btn" id="aBack">'+(lt?"All lighting jobs":"Close")+'</button></div><p class="note">'+esc(spot&&P.pointNote?P.pointNote:lt?((lt.only?P.onlyNote:P.insideNote)||P.lineNote):P.lineNote)+"</p>"; }
+      '</dl><div class="acts"><button class="btn go" id="aZoom">'+(spot?"Zoom to this spot":"Zoom to this road")+'</button><button class="btn" id="aBack">'+(lt?"All lighting jobs":"Close")+'</button></div><p class="note">'+esc(sn?(lt&&!spot?(lt.only?P.onlyNote:P.insideNote)+" ":"")+sn:spot&&P.pointNote?P.pointNote:lt?((lt.only?P.onlyNote:P.insideNote)||P.lineNote):P.lineNote)+"</p>"; }
   function select(j,fly){ selected=j; selLayer.clearLayers(); hush(); var rec=byId[j.id];
     if(rec.ll.length) L.polyline(rec.ll,{renderer:svgGlow,pane:"glow",className:"sel-halo",color:"#ffffff",weight:j.lit?5:4,opacity:.95,interactive:false,lineCap:"round"}).addTo(selLayer);
     rec.pts.forEach(function(pt){ L.circleMarker(pt,{renderer:svgGlow,pane:"glow",radius:11,color:"#ffffff",weight:2.5,fill:false,interactive:false}).addTo(selLayer); });
@@ -292,7 +295,7 @@ function boot(){
   function showList(){ $("side").hidden=false; $("card").hidden=true; $("list").hidden=false; $("shead").hidden=false; $("bList").setAttribute("aria-pressed","true"); $("app").classList.add("side-on"); }
   function closeSide(){ $("side").hidden=true; $("bList").setAttribute("aria-pressed","false"); $("app").classList.remove("side-on"); }
   $("list").innerHTML=lit.slice().sort(function(a,b){return b.lit.l2-a.lit.l2}).map(function(j){ var D=dOf(j); return '<button class="row" data-id="'+esc(j.id)+'"><span class="t">'+esc(tidy(j.desc))+'</span><span class="m"><span>'+esc(j.county)+(D?" · "+esc(D.label||UNIT+" "+D.n):"")+" · "+esc(j.let)+'</span><b>'+short(j.lit.l2)+"</b></span></button>"; }).join("")+
-    (off.length?'<div class="offh">Not on '+esc(AG)+"'s public project map ("+off.length+")<small>In the record, with no line to draw.</small></div>"+off.slice().sort(function(a,b){return b.l2-a.l2}).map(function(j){ var D=dOf(j);
+    (off.length?'<div class="offh">'+esc(P.offHead||"Not on "+AG+"'s public project map")+" ("+off.length+")<small>"+esc(P.offSub||"In the record, with no line to draw.")+"</small></div>"+off.slice().sort(function(a,b){return b.l2-a.l2}).map(function(j){ var D=dOf(j);
       return '<div class="row off"><span class="t">'+esc(tidy(j.desc))+'</span><span class="m"><span>'+esc(j.county)+(D?" · "+esc(D.label||UNIT+" "+D.n):"")+" · "+esc(j.let)+'</span><b>'+short(j.l2)+"</b></span></div>"; }).join(""):"");
   $("list").addEventListener("click",function(e){ var b=e.target.closest(".row"); if(b&&byId[b.dataset.id]) select(byId[b.dataset.id].j,true); });
   $("bList").onclick=function(){ if($("side").hidden) showList(); else { selLayer.clearLayers(); selected=null; closeSide(); } };
