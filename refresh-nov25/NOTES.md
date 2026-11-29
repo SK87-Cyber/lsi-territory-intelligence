@@ -88,3 +88,19 @@ Source: the owner's Bid Express downloads from the Georgia DOT archive (free acc
 - The May 30, 2025 special letting (SR 316 interchange, Gwinnett, low bid $127,934,000) has no attachments on Bid Express.
 - Sep 26, 2025 special letting: 2 contracts, 4 bids, $361,086,472.00 low, both awarded Oct 3, 2025; no Section 680; Section 682 conduit and pull boxes ($4,931,679.00 and $2,456,086.75) carried as shared. The joint-venture bidder name is written out in full.
 - gdot_emit.py: a low bidder's name that wraps to a second line on the Award Announcement is now matched.
+
+## 2027 letting calendars and the Pricing tab inflation switch (Build 10.2u, Nov 29, 2026)
+Calendars read at the agencies' own pages:
+- NCDOT 2027 PS&E and Central Letting Timelines: Feb 16, Mar 16, Apr 20, May 18, Jun 15, Jul 20, Aug 17, Sep 21, Oct 19, Nov 16, Dec 21, 2027 (Jan 18, 2028). Dec 15, 2026 and Jan 19, 2027 were already on file.
+- SCDOT PCDM-15 (federal fiscal year 2027): Dec 8, 2026; Jan 12, Feb 9, Mar 9, Apr 13, May 11, Jun 8, Aug 10, Sep 14, Oct 12, Nov 9, 2027. No July letting. The memo's table gives day and month only; every date is a second Tuesday.
+- ALDOT Tentative Letting Schedule 2025-2027: Jan 29, Feb 26, Mar 26, Apr 30, May 28, Jun 25, Jul 30, Aug 27, Sep 24, Nov 5, Dec 3, 2027. Tentative; confirmed about four weeks ahead.
+- KYTC Letting Schedule: Jan 28, Feb 18, Mar 18, Apr 22, May 20, Jun 24, Jul 22, Aug 19, Sep 23, Oct 21, Nov 18, Dec 9, 2027.
+- TDOT and ARDOT 2027 schedules were already on file and match the agencies' pages.
+- MDOT: 2026 calendar only; Dec 1, 2 and 8, 2026 are special lettings. No 2027 calendar posted. verify.js no longer requires a future letting for Mississippi (as for Georgia).
+- GDOT: Bid Express only (Dec 17 and 18, 2026).
+
+Inflation switch (PX_PPI, pxFactor in template.html): BLS PPI by commodity, not seasonally adjusted, 1982 = 100, read from FRED.
+- WPU108303, commercial, institutional and industrial electric lighting fixtures: Nov 2024 254.183, Sep 2026 274.551 (table updated Oct 15, 2026).
+- WPU107405, fabricated structural metal: Nov 2024 332.466, Sep 2026 380.544, Oct 2026 390.160 (table updated Nov 13, 2026).
+Base month September 2026, the last month both series have. Each table was read twice and the two reads agree.
+To refresh: re-read both FRED tables, extend the month maps, and move `base` to the latest month both series have.
