@@ -2003,12 +2003,16 @@ const ROADWAYS_META = {
   GA:{ engineers:{1:"Jason Dykes",2:"Corbett Reynolds",3:"Tyler Peek",4:"Jason Willingham",5:"Troy Pittman",6:"Grant Waldrop",7:"Paul DeNard"},   /* as printed on the chart cited below; the map shows the names in GEO and the build checks the two agree */
        engNote:"GDOT organizational chart, effective August 1, 2026", engSrc:"{GA-80}", lineSrc:"{GA-77}",
        projectUrl:"https://www.dot.ga.gov/applications/geopi/Pages/Dashboard.aspx?ProjectID=",
-       lineNote:"Each line is GDOT's own project limit from its public project map. The lighting sits within it.",
+       unit:"District", idLabel:"GDOT project",
+       lineNote:"Each line is GDOT's own project limit from its public project map. On a lighting-only job the line is the lighting work. On any other job the lighting sits somewhere inside it.",
+       onlyNote:"A lighting-only job: the line is the stretch the lighting work covers, as GDOT maps it.",
+       insideNote:"The line is the whole construction project as GDOT maps it. The lighting sits somewhere inside it; the plan sheets, which this site has not read, show where.",
+       notDrawnWhy:"for work at various locations statewide have no single road and are not drawn",
        cities:[["Atlanta",33.749,-84.388],["Savannah",32.081,-81.091],["Augusta",33.471,-81.975],["Macon",32.841,-83.632],["Columbus",32.461,-84.988],["Albany",31.578,-84.156],["Valdosta",30.833,-83.278],["Athens",33.951,-83.357]] }
 };
 function roadsPayload(sid){ const R=ROADWAYS[sid], M=ROADWAYS_META[sid]||{}, Y=YEAR[sid], s=byId[sid], TR=TERRITORIES[sid]; if(!R||!Y) return null;
   const litBy={}; (Y.lighting||[]).forEach(c=>{ litBy[c.id]=c; });
-  const districts=R.districts.map(d=>{ const g=(GEO[sid]||[]).find(x=>String(x[0]).replace(/\D/g,"")===String(d.n)); return {n:d.n,name:d.name,r:d.r,color:TR?TR.colors[d.n-1]:"#2E8AE0",eng:g?g[1]:"",role:g?String(g[2]).split(" · ")[0]:""}; });
+  const districts=R.districts.map((d,i)=>{ const g=(GEO[sid]||[]).find(x=>String(x[0]).replace(/\D/g,"").replace(/^0+/,"")===String(d.n).replace(/^0+/,"")); return {n:d.n,name:d.name,r:d.r,color:TR&&TR.colors?TR.colors[i%TR.colors.length]:"#2E8AE0",eng:g?g[1]:"",role:g?String(g[2]).split(" · ")[0]:""}; });
   const jobs=(Y.all||[]).filter(c=>R.projects[c.id]&&R.projects[c.id].e.length).map(c=>{ const p=R.projects[c.id], L=litBy[c.id];
     const j={id:c.id,pi:p.pi,county:c.county,d:c.div,desc:c.desc,let:c.let,low:c.low,amt:c.lowAmt,aw:c.award,nb:Array.isArray(c.bidders)?c.bidders.length:(c.bidders||0),e:p.e,c:p.c,b:p.b,mi:p.mi};
     if(L) j.lit={l2:L.l2,hw:L.split?L.split.hardware:L.product,lumN:L.lumN||0,poleN:L.poleN||0,awardDate:L.awardDate||"",only:L.cls==="L1",area:String(L.districtLabel||"").split(", ")[1]||""};
@@ -2016,7 +2020,8 @@ function roadsPayload(sid){ const R=ROADWAYS[sid], M=ROADWAYS_META[sid]||{}, Y=Y
     if(p.pi.length>1) p.pi.forEach(n=>{ j.desc=String(j.desc).split(" "+n+",").join("").split(" "+n+" ").join(" "); });   /* a second project number sometimes lands inside the printed description; it is shown on its own line instead */
     return j; });
   const notDrawn=(Y.all||[]).length-jobs.length;   /* contracts the agency maps only as a box around the state: work at various locations */
-  return {sid,state:s.name,span:Y.span,read:R.read,bounds:R.bounds,districts,routes:R.routes,cities:M.cities||[],jobs,notDrawn,lineNote:M.lineNote||"",engNote:M.engNote||"",projectUrl:M.projectUrl||""}; }
+  return {sid,state:s.name,agency:s.agency,unit:M.unit||"District",idLabel:M.idLabel||"",span:Y.span,read:R.read,bounds:R.bounds,districts,routes:R.routes,cities:M.cities||[],jobs,notDrawn,notDrawnWhy:M.notDrawnWhy||"",
+    lineNote:M.lineNote||"",onlyNote:M.onlyNote||"",insideNote:M.insideNote||"",engNote:M.engNote||"",projectUrl:M.projectUrl||""}; }
 function roadsShow(sid,on){ const host=document.getElementById("roads-"+sid), panel=document.getElementById("smp-"+sid); if(!host) return;
   host.hidden=!on; if(panel&&panel.style) panel.style.display=on?"none":"";
   const grid=host.closest?host.closest(".detail-grid"):null; if(grid) grid.classList.toggle("roads-on",on);
