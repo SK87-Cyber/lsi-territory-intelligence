@@ -20,7 +20,7 @@ const document = { body: el(), getElementById:()=>{ const e=el(); MADE.push(e); 
 global.window = { innerWidth: 1200, innerHeight: 800 };
 global.fetch = () => Promise.reject(new Error("offline"));
 try {
-  new Function("document", m[1] + "\n;globalThis.__t={STATES,GEO,FUND,FUND_SHORT,BUDGET_OBJECT,ALTDEL,ALTDEL_RULE,ALTDEL_AHEAD,NC_DIV,NHCCI,PIPE_SNAPSHOT,ladder,pipeJoin,nhFactor,MFR,mfrNote,narrative,briefState,briefOverview,BRIEF_ORDER,CADENCE,SNAPSHOTS,freshness,freshStatus,liveDigest,whatChanged,awardQueue,BX_UPCOMING,recurring,lightingCadence,nextLettings,programmedDue,termOf,recurClass,DIR_CAPTURED,SLA,OWNERS,CONTACT_LOG,LEDGER,contactStatus,slaCounts,slaStatus,buildContacts,COMPETE,PIPELINE,PIPEREAD,ROADMAP_STATUS,NC_DIVISIONS,NC_RUN6,NC_JUNE,NC_JULY,NC_PIPELINE,NC_YEAR,citeIndex,buildContacts,LAYERS,has,coverage,coverageCount,missingCard,TERRITORIES,TERR_COUNTY,OWNERSHIP,OFFICES,PIPELINE,ITEMS,LETSAMPLE,BIDSRC,BID_CHECK,bidScore,parseLetDate,calStrip,YEAR,LIGHTING_TILE_SPLIT,pricingPoints,renderPricing,PRICE_HIST,PX_NOTES,PX_PPI,pxFactor,ROADWAYS,ROADWAYS_DOC,ROADWAYS_META,roadsPayload,mapModeBar};")(document);
+  new Function("document", m[1] + "\n;globalThis.__t={STATES,GEO,FUND,FUND_SHORT,BUDGET_OBJECT,ALTDEL,ALTDEL_RULE,ALTDEL_AHEAD,NC_DIV,NHCCI,PIPE_SNAPSHOT,ladder,pipeJoin,nhFactor,MFR,mfrNote,narrative,briefState,briefOverview,BRIEF_ORDER,CADENCE,SNAPSHOTS,freshness,freshStatus,liveDigest,whatChanged,awardQueue,BX_UPCOMING,recurring,lightingCadence,nextLettings,programmedDue,termOf,recurClass,DIR_CAPTURED,SLA,OWNERS,CONTACT_LOG,LEDGER,contactStatus,slaCounts,slaStatus,buildContacts,COMPETE,PIPELINE,PIPEREAD,ROADMAP_STATUS,NC_DIVISIONS,NC_RUN6,NC_JUNE,NC_JULY,NC_PIPELINE,NC_YEAR,citeIndex,buildContacts,LAYERS,has,coverage,coverageCount,missingCard,TERRITORIES,TERR_COUNTY,OWNERSHIP,OFFICES,PIPELINE,ITEMS,LETSAMPLE,BIDSRC,BID_CHECK,bidScore,parseLetDate,calStrip,YEAR,LIGHTING_TILE_SPLIT,pricingPoints,renderPricing,PRICE_HIST,PX_NOTES,PX_PPI,pxFactor,ROADWAYS,ROADWAYS_DOC,ROADWAYS_META,roadsPayload,roadsCaption,mapModeBar};")(document);
   console.log("script executes: OK");
 } catch (e) { console.log("JS ERROR:", e.stack.split("\n").slice(0, 3).join(" | ")); process.exit(1); }
 const t = globalThis.__t;
@@ -537,26 +537,43 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
 }
 
 /* 10.2m Pricing: every charted price sits inside its own bidders' range, on an item seen in three or more contracts */
-/* Roadways: every contract in a mapped state has the agency's line or is one the agency maps only as a box around the state; every lighting contract is drawn;
-   the lines sit inside the state and, for lighting jobs, inside the district the record gives; the district engineers agree with the directory; the map page compiles. */
-{ const t = globalThis.__t, RW = t.ROADWAYS, G = RW.GA, Y = t.YEAR.GA, M = t.ROADWAYS_META.GA; let ok = Object.keys(RW).join() === "GA" && !!G && !!M;
+/* Roadways: in every mapped state each drawn contract sits on the agency's own geometry, inside the state and, for lighting jobs, inside the district the record gives;
+   every lighting contract is either drawn or listed as not on the agency's map, and the two add up to the record; districts carry the leaders the directory names; the map page compiles.
+   Georgia: every contract has GDOT's line or is one GDOT maps only as a box around the state. Elsewhere the agency's public map holds part of the record, and the counts below say how much. */
+{ const t = globalThis.__t, RW = t.ROADWAYS, META = t.ROADWAYS_META; let ok = true;
+  const EXPECT = { GA: { rows: 405, drawn: 393, lit: 42, off: 0, districts: 7 }, TN: { rows: 439, drawn: 123, lit: 20, off: 6, districts: 4 }, NC: { rows: 9, drawn: 8, lit: 8, off: 1, districts: 14 },
+                   SC: { rows: 312, drawn: 60, lit: 11, off: 2, districts: 7 }, AR: { rows: 231, drawn: 42, lit: 10, off: 5, districts: 10 }, AL: { rows: 246, drawn: 137, lit: 3, off: 11, districts: 5 } };
+  if (Object.keys(RW).sort().join() !== Object.keys(EXPECT).sort().join()) { ok = false; console.log("roadways: states", Object.keys(RW).join()); }
   const dec = s => { let i = 0, la = 0, lo = 0; const o = []; while (i < s.length) { for (let k = 0; k < 2; k++) { let sh = 0, r = 0, b; do { b = s.charCodeAt(i++) - 63; r |= (b & 31) << sh; sh += 5; } while (b >= 32); const d = (r & 1) ? ~(r >> 1) : (r >> 1); if (k) lo += d; else la += d; } o.push([la / 1e5, lo / 1e5]); } return o; };
   const inRing = (pt, ring) => { let c = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { const [yi, xi] = ring[i], [yj, xj] = ring[j]; if (((yi > pt[0]) !== (yj > pt[0])) && (pt[1] < (xj - xi) * (pt[0] - yi) / (yj - yi) + xi)) c = !c; } return c; };
-  const ids = Y.all.map(c => c.id), drawn = ids.filter(id => G.projects[id] && G.projects[id].e.length), boxed = ids.filter(id => G.projects[id] && !G.projects[id].e.length && G.projects[id].nl);
-  if (ids.some(id => !G.projects[id]) || drawn.length !== 393 || boxed.length !== 12 || Y.lighting.some(c => !G.projects[c.id] || !G.projects[c.id].e.length)) ok = false;
-  const pay = t.roadsPayload("GA"), lit = pay.jobs.filter(j => j.lit), B = G.bounds; const sum = a => a.reduce((x, y) => x + y, 0);
-  if (pay.jobs.length !== 393 || pay.notDrawn !== 12 || lit.length !== Y.lighting.length || Math.abs(sum(lit.map(j => j.lit.l2)) - sum(Y.lighting.map(c => c.l2))) > 0.01) ok = false;
-  let out = 0, pts = 0; pay.jobs.forEach(j => j.e.forEach(e => dec(e).forEach(([la, lo]) => { pts++; if (la < B[0] - 0.15 || la > B[2] + 0.15 || lo < B[1] - 0.15 || lo > B[3] + 0.15) out++; }))); if (out || pts < 5000) ok = false;
-  const rings = {}; pay.districts.forEach(d => { rings[d.n] = d.r.map(dec); });
-  const inDist = lit.filter(j => (rings[j.d] || []).some(r => inRing(j.c, r))).length; if (inDist < lit.length - 2) ok = false;   /* a job on a district line may sit a few yards over it */
-  const strip = s => String(s).replace(/,.*$/, "").trim();
-  if (pay.districts.length !== 7 || pay.districts.some((d, i) => d.n !== i + 1 || !d.eng || strip(d.eng) !== M.engineers[d.n] || d.role !== "District Engineer" || !d.r.length)) ok = false;
-  if (pay.jobs.some(j => !j.desc || !j.let || !j.low || !(j.amt > 0) || !j.pi.length || !j.d || j.b.length !== 4) || !pay.projectUrl || !pay.lineNote) ok = false;
+  const sum = a => a.reduce((x, y) => x + y, 0), strip = s => String(s).replace(/,.*$/, "").trim(), say = [];
+  for (const sid of Object.keys(EXPECT)) { const G = RW[sid], Y = t.YEAR[sid], M = META[sid], E = EXPECT[sid], S = t.STATES.find(x => x.id === sid); let good = !!G && !!M && !!Y && !!S; if (!good) { ok = false; continue; }
+    const rows = Y.all || Y.lighting, pay = t.roadsPayload(sid), lit = pay.jobs.filter(j => j.lit), B = G.bounds, ids = new Set(rows.map(c => c.id));
+    if (rows.length !== E.rows || pay.jobs.length !== E.drawn || lit.length !== E.lit || pay.off.length !== E.off || lit.length + pay.off.length !== Y.lighting.length || pay.notDrawn !== E.rows - E.drawn) good = false;
+    if (Math.abs(sum(lit.map(j => j.lit.l2)) + sum(pay.off.map(j => j.l2)) - sum(Y.lighting.map(c => c.l2))) > 0.01) good = false;
+    if (new Set(pay.jobs.map(j => j.id)).size !== pay.jobs.length || pay.jobs.some(j => !ids.has(j.id)) || pay.off.some(o => pay.jobs.some(j => j.id === o.id))) good = false;
+    let out = 0, pts = 0; const far = ([la, lo]) => la < B[0] - 0.15 || la > B[2] + 0.15 || lo < B[1] - 0.15 || lo > B[3] + 0.15;
+    pay.jobs.forEach(j => { j.e.forEach(e => dec(e).forEach(q => { pts++; if (far(q)) out++; })); (j.p || []).forEach(q => { pts++; if (far(q)) out++; }); if (!j.e.length && !(j.p && j.p.length)) good = false; });
+    if (out || pts < (sid === "GA" ? 5000 : 20)) good = false;
+    const rings = {}; pay.districts.forEach(d => { rings[d.n] = d.r.map(dec); });
+    const litD = lit.filter(j => j.d), inDist = litD.filter(j => { const v = [j.c].concat(...j.e.map(dec), j.p || []); return v.some(q => (rings[j.d] || []).some(r => inRing(q, r))); }).length;
+    if (inDist < litD.length - (sid === "GA" ? 1 : 0)) good = false;   /* a job on a district line may sit a few yards over it */
+    if (pay.districts.length !== E.districts || pay.districts.some((d, i) => !d.eng || !d.role || !d.r.length || !/^#[0-9A-Fa-f]{6}$/.test(d.color))) good = false;
+    if (pay.jobs.some(j => !j.desc || !j.let || !j.low || !(j.amt > 0) || !j.pi.length || j.b.length !== 4 || j.c.length !== 2) || !pay.lineNote || !/^\{[A-Z]{2}-\d+\}$/.test(M.lineSrc) || !pay.unit) good = false;
+    const cap = t.roadsCaption(S); if (!cap || /undefined|NaN|\{[A-Z]{2}-\d+\}/.test(cap) || !/\[\d+\]/.test(cap)) good = false;   /* every citation in the caption resolves to a numbered source */
+    if (sid === "GA") { const all = rows.map(c => c.id), boxed = all.filter(id => G.projects[id] && !G.projects[id].e.length && G.projects[id].nl);
+      if (all.some(id => !G.projects[id]) || boxed.length !== 12 || pay.off.length || !pay.projectUrl || !pay.notDrawnWhy || pay.notDrawnText) good = false;
+      if (pay.districts.some((d, i) => d.n !== i + 1 || strip(d.eng) !== M.engineers[d.n] || d.role !== "District Engineer") || pay.jobs.some(j => !j.d)) good = false; }
+    else { if (!M.key || !pay.pointNote || (pay.notDrawn && !/not on .+ public project map/.test(pay.notDrawnText)) || pay.jobs.some(j => j.u && !/^https:\/\//.test(j.u))) good = false;
+      if (pay.districts.some(d => !(d.label || pay.unit))) good = false; }
+    say.push(`${sid} ${pay.jobs.length} of ${rows.length} drawn${pay.jobs.some(j => !j.e.length) ? " (" + pay.jobs.filter(j => !j.e.length).length + " as points)" : ""}, lighting ${lit.length} of ${Y.lighting.length} (${inDist} of ${litD.length} in own ${pay.unit.toLowerCase()}), ${pay.districts.length} ${pay.unit.toLowerCase()}s, ${G.routes.length} routes, ${pts} points${good ? "" : " WRONG"}`);
+    if (!good) ok = false; }
   const doc = t.ROADWAYS_DOC, code = (doc.match(/<script>([\s\S]*)<\/script>/) || [])[1]; let compiles = false; try { new Function(code); compiles = true; } catch (e) { console.log("roadways page script:", e.message); }
-  if (!compiles || doc.split("__ROADS_PAYLOAD__").length !== 2 || !/sha384-cxOPjt7s7Iz04uaHJceBmS\+qpjv2JkIHNVcuOrM\+YHwZOmJGBXI00mdUXEq65HTH/.test(doc) || !/sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H/.test(doc) || !/basemap\.nationalmap\.gov/.test(doc) || !/function onRoad\(/.test(doc) || !/var at=onRoad\(ll\)/.test(doc) || !/It is not the lights/.test(doc)) ok = false;   /* the marker sits on the job's own line, never at the middle of its bounding box */
-  const pills = t.STATES.map(s => /data-mode="roads"/.test(t.mapModeBar(s)) ? s.id : "").filter(Boolean).join(); if (pills !== "GA") ok = false;
+  if (!compiles || doc.split("__ROADS_PAYLOAD__").length !== 2 || !/sha384-cxOPjt7s7Iz04uaHJceBmS\+qpjv2JkIHNVcuOrM\+YHwZOmJGBXI00mdUXEq65HTH/.test(doc) || !/sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H/.test(doc) || !/basemap\.nationalmap\.gov/.test(doc) || !/function onRoad\(/.test(doc) || !/var at=ll\.length\?onRoad\(ll\):pts\[0\]/.test(doc) || !/It is not the lights/.test(doc)) ok = false;   /* the marker sits on the job's own line, never at the middle of its bounding box */
+  const pills = t.STATES.map(s => /data-mode="roads"/.test(t.mapModeBar(s)) ? s.id : "").filter(Boolean).sort().join(); if (pills !== Object.keys(EXPECT).sort().join()) ok = false;
   if (!/\.roads-host\{/.test(html) || /<script type="application\/json" id="payload">/.test(html)) ok = false;   /* the map page travels as a string; its tags must not appear in the built page */
-  console.log(`roadways: GA ${drawn.length} of ${ids.length} contracts drawn (${boxed.length} statewide, not drawn), ${lit.length} lighting jobs, ${pts} points, ${out} outside the state; ${inDist} of ${lit.length} lighting jobs fall inside their own district; ${pay.districts.length} districts with engineers; ${G.routes.length} routes; map page ${doc.length} chars, script ${compiles ? "compiles" : "DOES NOT COMPILE"}; pill on ${pills}`);
+  say.forEach(x => console.log("roadways: " + x));
+  console.log(`roadways: map page ${doc.length} chars, script ${compiles ? "compiles" : "DOES NOT COMPILE"}; pill on ${pills}; no pill on ${t.STATES.filter(s => !EXPECT[s.id]).map(s => s.id).join(",")}`);
   if (!ok) { console.log("ROADWAYS WRONG"); process.exit(1); } }
 /* Inflation switch: the as-bid view is untouched; the adjusted view charts the same prices, every factor sits in a plausible band, the base month is 1, a letting after the last published month uses that month, and both index sources resolve. */
 { const t = globalThis.__t, A = t.pricingPoints(false), R = t.pricingPoints(true), I = t.PX_PPI; let ok = A.pts.length === R.pts.length && A.rows.length === R.rows.length;
@@ -565,7 +582,7 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
   const base = Date.parse(I.base + "-15T00:00:00Z"); if (Math.abs(t.pxFactor("luminaire", base) - 1) > 1e-12 || Math.abs(t.pxFactor("pole", base) - 1) > 1e-12 || Math.abs(t.pxFactor("assembly", base) - 1) > 1e-12) ok = false;
   if (t.pxFactor("luminaire", Date.parse("2027-06-15T00:00:00Z")) !== 1 || Math.abs(t.pxFactor("pole", Date.parse("2024-11-15T00:00:00Z")) - 380.544 / 332.466) > 1e-9 || Math.abs(t.pxFactor("luminaire", Date.parse("2024-11-15T00:00:00Z")) - 274.551 / 254.183) > 1e-9) ok = false;
   const months = k => Object.keys(I[k].v).sort(); ["luminaire", "pole"].forEach(k => { const m = months(k); for (let i = 1; i < m.length; i++) { const [y0, m0] = m[i - 1].split("-").map(Number), [y1, m1] = m[i].split("-").map(Number); if ((y1 - y0) * 12 + (m1 - m0) !== 1) ok = false; } if (!(I[k].v[I.base] > 0) || !/\{FH-[12]\}/.test(I[k].cite)) ok = false; });
-  if (!/id="pxReal"/.test(html) && !/pxReal/.test(html)) ok = false; if (!/Federal indices — FHWA and BLS/.test(html) || !/WPU108303/.test(html) || !/WPU107405/.test(html)) ok = false;
+  if (!/id="pxReal"/.test(html) && !/pxReal/.test(html)) ok = false; if (!/Federal indices and map layers — FHWA, BLS, Census Bureau and BTS/.test(html) || !/WPU108303/.test(html) || !/WPU107405/.test(html)) ok = false;
   const moved = A.pts.filter((p, i) => Math.abs(p.idx - R.pts[i].idx) > 0.5).length;
   console.log(`pricing inflation switch: factors ${lo.toFixed(3)} to ${hi.toFixed(3)} over ${R.rows.length} prices; ${moved} of ${R.pts.length} charted prices move by more than half a point of norm; base ${I.base}`);
   if (!ok) { console.log("PRICING INFLATION WRONG"); process.exit(1); } }

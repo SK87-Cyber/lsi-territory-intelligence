@@ -74,9 +74,15 @@ button{font:inherit;color:var(--ink);cursor:pointer}
 #list{overflow:auto;flex:1;scrollbar-width:thin;scrollbar-color:#2c4a6b transparent}
 .row{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid rgba(39,64,92,.6);padding:9px 14px}
 .row:hover,.row:focus-visible{background:#10294780;outline:none}
-.row .t{display:block;font-weight:600;font-size:13px;line-height:1.3}
+.row .t{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-weight:600;font-size:13px;line-height:1.3}
 .row .m{display:flex;justify-content:space-between;gap:10px;color:var(--mute);font-size:12px;margin-top:2px}
 .row .m b{color:var(--amber-hi);font-weight:700}
+#card .more{font-size:12.5px;color:var(--mute);line-height:1.4;margin:6px 0 2px;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.row.off{cursor:default;opacity:.66}
+.row.off:hover{background:none}
+.row.off .m b{color:var(--mute)}
+.offh{padding:11px 14px 7px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);border-bottom:1px solid rgba(39,64,92,.6);background:#0a1a2e}
+.offh small{display:block;text-transform:none;letter-spacing:0;font-size:11.5px;margin-top:2px}
 #card{overflow:auto;flex:1;padding:12px 14px 14px;scrollbar-width:thin;scrollbar-color:#2c4a6b transparent;animation:rise .28s ease}
 @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 #card[hidden],#list[hidden],#side header[hidden]{display:none}
@@ -165,16 +171,17 @@ function onRoad(parts){ var best=null,bl=-1; parts.forEach(function(l){ var s=0,
   var half=bl/2,run=0,i,d; for(i=1;i<best.length;i++){ d=seg(best[i-1],best[i]); if(run+d>=half&&d>0){ var t=(half-run)/d; return [best[i-1][0]+t*(best[i][0]-best[i-1][0]),best[i-1][1]+t*(best[i][1]-best[i-1][1])]; } run+=d; } return best[0]; }
 
 var lit=P.jobs.filter(function(j){return j.lit}), work=P.jobs.filter(function(j){return !j.lit});
-var litSum=lit.reduce(function(a,j){return a+j.lit.l2},0);
+var off=P.off||[];   /* lighting jobs in the record that the agency's public map does not hold: listed, never drawn */
+var litSum=lit.reduce(function(a,j){return a+j.lit.l2},0), offSum=off.reduce(function(a,j){return a+j.l2},0), litAll=lit.length+off.length;
 $("ttl").textContent=P.state+" roadways";
-$("sub").textContent=lit.length+" lighting job"+(lit.length===1?" glows":"s glow")+". "+(work.length?work.length+" other contracts let, ":"Lettings ")+P.span+".";
-$("lLit").textContent="Lighting jobs ("+lit.length+", "+short(litSum)+" of lighting)";
+$("sub").textContent=(off.length?lit.length+" of "+litAll+" lighting jobs glow":lit.length+" lighting job"+(lit.length===1?" glows":"s glow"))+". "+(work.length?work.length+" other contracts drawn, let ":"Lettings ")+P.span+".";
+$("lLit").textContent="Lighting jobs ("+lit.length+(off.length?" on the map":"")+", "+short(litSum)+" of lighting)";
 $("lDot").textContent="A dot marks each lighting job on its own road, so short jobs can be found. Bigger dot, more lighting dollars. It is not the lights.";
 $("lWork").textContent="Other let work ("+work.length+")"; if(!work.length) $("rowWork").style.display="none";
 $("lDist").textContent=UNIT+" boundaries";
-$("lnote").textContent=P.lineNote+(P.notDrawn?" "+P.notDrawn+" contract"+(P.notDrawn===1?"":"s")+" "+(P.notDrawnWhy||"with no single road are not drawn")+".":"");
-$("sttl").textContent=lit.length+" lighting jobs";
-$("ssub").textContent=short(litSum)+" of lighting identified, largest first";
+$("lnote").textContent=P.lineNote+(P.notDrawnText?" "+P.notDrawnText:P.notDrawn?" "+P.notDrawn+" contract"+(P.notDrawn===1?"":"s")+" "+(P.notDrawnWhy||"with no single road are not drawn")+".":"");
+$("sttl").textContent=litAll+" lighting job"+(litAll===1?"":"s");
+$("ssub").textContent=short(litSum+offSum)+" of lighting identified, largest first";
 var IDLE="Point at a "+UNIT.toLowerCase()+" or a road."; $("where").textContent=IDLE;
 
 function boot(){
@@ -205,13 +212,14 @@ function boot(){
   /* districts */
   var dists=P.districts.map(function(d){ var rings=d.r.map(dec); var poly=L.polygon(rings,{renderer:svgDist,pane:"dist",className:"dfill",color:"#78a9d8",weight:1.3,dashArray:"5 5",fillColor:d.color,fillOpacity:.12,interactive:false}).addTo(map);
     var big=rings.reduce(function(a,r){return r.length>a.length?r:a},rings[0]); var c=centroid(big);
-    var lab=L.marker(c,{pane:"labels",interactive:false,keyboard:false,icon:L.divIcon({className:"dlabel",html:esc(UNIT)+" "+esc(d.n)+(d.name?"<small>"+esc(d.name)+"</small>":""),iconSize:[130,28],iconAnchor:[65,14]})}).addTo(map);
+    var lab=L.marker(c,{pane:"labels",interactive:false,keyboard:false,icon:L.divIcon({className:"dlabel",html:esc(d.label||UNIT+" "+d.n)+(d.name?"<small>"+esc(d.name)+"</small>":""),iconSize:[130,28],iconAnchor:[65,14]})}).addTo(map);
     return {d:d,rings:rings,poly:poly,lab:lab}; });
-  function dname(d){ return UNIT+" "+d.n+(d.name?" · "+d.name:""); }
+  function dname(d){ return (d.label||UNIT+" "+d.n)+(d.name?" · "+d.name:""); }
   function dOf(j){ for(var i=0;i<P.districts.length;i++) if(String(P.districts[i].n)===String(j.d)) return P.districts[i]; return null; }
   function districtAt(ll){ for(var i=0;i<dists.length;i++){ var D=dists[i]; for(var k=0;k<D.rings.length;k++) if(inRing([ll.lat,ll.lng],D.rings[k])) return D.d; } return null; }
-  function whereHtml(d){ if(!d) return esc(IDLE); var n=lit.filter(function(j){return String(j.d)===String(d.n)}), s=n.reduce(function(a,j){return a+j.lit.l2},0);
-    return "<b>"+esc(dname(d))+"</b>"+(d.eng?" · "+esc(d.role||"")+" <b>"+esc(d.eng)+"</b>":"")+" · "+(n.length?n.length+" lighting job"+(n.length===1?"":"s")+", "+short(s):"no lighting job in the record"); }
+  function whereHtml(d){ if(!d) return esc(IDLE); var n=lit.filter(function(j){return String(j.d)===String(d.n)}), o=off.filter(function(j){return String(j.d)===String(d.n)}), k=n.length+o.length,
+      s=n.reduce(function(a,j){return a+j.lit.l2},0)+o.reduce(function(a,j){return a+j.l2},0);
+    return "<b>"+esc(dname(d))+"</b>"+(d.eng?" · "+esc(d.role||"")+" <b>"+esc(d.eng)+"</b>":"")+" · "+(k?k+" lighting job"+(k===1?"":"s")+", "+short(s)+(o.length?" ("+o.length+" not on the map)":""):"no lighting job in the record"); }
   var lastD=null; map.on("mousemove",function(e){ var d=districtAt(e.latlng); if(d!==lastD){ lastD=d; $("where").innerHTML=whereHtml(d); } });
 
   /* the route network, drawn only while zoomed out */
@@ -228,17 +236,20 @@ function boot(){
       (D?'<div class="tr">'+esc(dname(D))+(D.eng?' · <b>'+esc(D.eng)+'</b>':"")+'</div>':"")+
       '<div class="tr">'+(j.aw==="awarded"?"Contractor":"Low bidder")+' <b>'+esc(j.low)+'</b></div>'+
       (j.lit?'<div class="ta">'+money(j.lit.l2)+' of lighting</div>':'<div class="tr">'+money(j.amt)+' contract</div>')+'<div class="th">Click for details</div>'; }
-  function addJob(j){ var ll=j.e.map(dec), grp=j.lit?gLit:gWork, parts=[];
-    if(j.lit){ parts.push(L.polyline(ll,{renderer:svgGlow,pane:"glow",className:"halo",color:"#ffb000",weight:12,opacity:.3,interactive:false,lineCap:"round"}));
+  function addJob(j){ var ll=j.e.map(dec), pts=j.p||[], grp=j.lit?gLit:gWork, parts=[];
+    function tipOn(m){ m.bindTooltip(function(){return tipHtml(j)},{sticky:true,direction:"top",offset:[0,-10],className:"tip",opacity:1}); m.on("click",function(){ select(j,false); }); return m; }
+    if(j.lit&&ll.length){ parts.push(L.polyline(ll,{renderer:svgGlow,pane:"glow",className:"halo",color:"#ffb000",weight:12,opacity:.3,interactive:false,lineCap:"round"}));
       parts.push(L.polyline(ll,{renderer:svgGlow,pane:"glow",className:"core",color:"#ffe9a8",weight:3.2,opacity:1,interactive:false,lineCap:"round"})); }
-    else parts.push(L.polyline(ll,{renderer:svgWork,pane:"work",color:"#57b8ff",weight:2,opacity:.8,interactive:false,lineCap:"round"}));
-    var hit=L.polyline(ll,{renderer:j.lit?svgGlow:svgWork,pane:j.lit?"glow":"work",color:"#000",opacity:0,weight:j.lit?20:12}); parts.push(hit);
-    hit.bindTooltip(function(){return tipHtml(j)},{sticky:true,direction:"top",offset:[0,-10],className:"tip",opacity:1}); hit.on("click",function(){ select(j,false); });
-    var at=onRoad(ll);
+    else if(ll.length) parts.push(L.polyline(ll,{renderer:svgWork,pane:"work",color:"#57b8ff",weight:2,opacity:.8,interactive:false,lineCap:"round"}));
+    if(ll.length) parts.push(tipOn(L.polyline(ll,{renderer:j.lit?svgGlow:svgWork,pane:j.lit?"glow":"work",color:"#000",opacity:0,weight:j.lit?20:12})));
+    /* a job the agency maps as a point (an intersection, a bridge) is a ring at that point */
+    pts.forEach(function(pt,i){ if(j.lit&&!ll.length&&i===0) return;
+      parts.push(tipOn(L.circleMarker(pt,{renderer:j.lit?svgGlow:svgWork,pane:j.lit?"glow":"work",radius:j.lit?6:5,color:j.lit?"#ffe9a8":"#57b8ff",weight:2,fillColor:j.lit?"#ffb000":"#57b8ff",fillOpacity:.35}))); });
+    var at=ll.length?onRoad(ll):pts[0];
     if(j.lit){ var sz=Math.round(12+16*Math.min(1,Math.sqrt(j.lit.l2/4e6)));
       var bk=L.marker(at,{pane:"beacon",keyboard:false,icon:L.divIcon({className:"beacon",html:"<i></i>",iconSize:[sz,sz],iconAnchor:[sz/2,sz/2]})});
       bk.bindTooltip(function(){return tipHtml(j)},{direction:"top",offset:[0,-sz/2],className:"tip",opacity:1}); bk.on("click",function(){ select(j,true); }); parts.push(bk); }
-    parts.forEach(function(p){ p.addTo(grp); }); byId[j.id]={j:j,ll:ll,parts:parts,at:at}; }
+    parts.forEach(function(p){ p.addTo(grp); }); byId[j.id]={j:j,ll:ll,pts:pts,parts:parts,at:at}; }
   work.forEach(addJob); lit.forEach(addJob);
 
   /* flights: lines are redrawn several times a second on the way, so they never thicken or pop in; the far end's imagery is asked for at take-off */
@@ -258,18 +269,21 @@ function boot(){
   function cardHtml(j){ var D=dOf(j), lt=j.lit;
     var award=j.aw==="awarded"?"Awarded"+(lt&&lt.awardDate?" "+esc(lt.awardDate):""):j.aw==="rejected"?"Bids rejected":"Low bid; award not yet posted";
     var ids=(j.pi||[]).map(function(p){ return P.projectUrl?'<a class="ext" href="'+P.projectUrl+encodeURIComponent(p)+'" target="_blank" rel="noopener">'+esc(p)+" ↗</a>":esc(p); }).join(" · ");
-    return '<div class="k '+(lt?"lit":"work")+'">'+(lt?(lt.only?"Lighting-only job":"Lighting inside a larger job"):"Let contract")+'</div><h2>'+esc(tidy(j.desc))+'</h2><dl>'+
-      row("Where",esc(counties(j.county))+(j.mi?"<small>"+j.mi.toFixed(j.mi<10?1:0)+" miles on "+esc(AG)+"'s project map</small>":""))+
+    var own=!P.projectUrl&&/^https:\/\//.test(j.u||"")?'<small><a class="ext" href="'+esc(j.u)+'" target="_blank" rel="noopener">'+esc(AG)+"'s page for this project ↗</a></small>":"";
+    var spot=!j.e.length;
+    return '<div class="k '+(lt?"lit":"work")+'">'+(lt?(lt.only?"Lighting-only job":"Lighting inside a larger job"):"Let contract")+'</div><h2>'+esc(tidy(j.desc))+'</h2>'+(j.more?'<p class="more">'+esc(tidy(j.more))+'</p>':'')+'<dl>'+
+      row("Where",esc(counties(j.county))+(j.mi?"<small>"+j.mi.toFixed(j.mi<10?1:0)+" miles on "+esc(AG)+"'s project map</small>":spot?"<small>A point on "+esc(AG)+"'s project map</small>":""))+
       row("Let",esc(j.let)+"<small>"+award+"</small>")+
       row(esc(UNIT),D?esc(dname(D))+(lt&&lt.area?"<small>"+esc(lt.area)+"</small>":""):"")+
       row(D&&D.role?esc(D.role):"",D&&D.eng?esc(D.eng)+(P.engNote?"<small>"+esc(P.engNote)+"</small>":""):"")+
       row(j.aw==="awarded"?"Contractor":"Low bidder",esc(j.low)+(j.nb?"<small>"+j.nb+" bidder"+(j.nb===1?"":"s")+"</small>":""))+
       row("Contract",money(j.amt))+
       (lt?row("Lighting",'<b class="amt">'+money(lt.l2)+"</b><small>"+Math.round(100*lt.l2/j.amt)+"% of the contract"+(lt.hw?" · hardware "+money(lt.hw):"")+"</small>"+((lt.lumN||lt.poleN)?"<small>"+[lt.lumN?Math.round(lt.lumN).toLocaleString("en-US")+" luminaires":"",lt.poleN?Math.round(lt.poleN).toLocaleString("en-US")+" poles and arms":""].filter(Boolean).join(" · ")+"</small>":"")):"")+
-      row(esc(P.idLabel||AG+" project"),ids?ids+(P.projectUrl?"<small>Opens "+esc(AG)+"'s own project page</small>":""):"")+
-      '</dl><div class="acts"><button class="btn go" id="aZoom">Zoom to this road</button><button class="btn" id="aBack">'+(lt?"All lighting jobs":"Close")+'</button></div><p class="note">'+esc(lt?((lt.only?P.onlyNote:P.insideNote)||P.lineNote):P.lineNote)+"</p>"; }
+      row(esc(P.idLabel||AG+" project"),ids?ids+(P.projectUrl?"<small>Opens "+esc(AG)+"'s own project page</small>":own):"")+
+      '</dl><div class="acts"><button class="btn go" id="aZoom">'+(spot?"Zoom to this spot":"Zoom to this road")+'</button><button class="btn" id="aBack">'+(lt?"All lighting jobs":"Close")+'</button></div><p class="note">'+esc(spot&&P.pointNote?P.pointNote:lt?((lt.only?P.onlyNote:P.insideNote)||P.lineNote):P.lineNote)+"</p>"; }
   function select(j,fly){ selected=j; selLayer.clearLayers(); hush(); var rec=byId[j.id];
-    L.polyline(rec.ll,{renderer:svgGlow,pane:"glow",className:"sel-halo",color:"#ffffff",weight:j.lit?5:4,opacity:.95,interactive:false,lineCap:"round"}).addTo(selLayer);
+    if(rec.ll.length) L.polyline(rec.ll,{renderer:svgGlow,pane:"glow",className:"sel-halo",color:"#ffffff",weight:j.lit?5:4,opacity:.95,interactive:false,lineCap:"round"}).addTo(selLayer);
+    rec.pts.forEach(function(pt){ L.circleMarker(pt,{renderer:svgGlow,pane:"glow",radius:11,color:"#ffffff",weight:2.5,fill:false,interactive:false}).addTo(selLayer); });
     $("side").hidden=false; $("app").classList.add("side-on"); $("list").hidden=true; $("shead").hidden=true; $("card").hidden=true; $("card").innerHTML=cardHtml(j); $("card").hidden=false; $("card").scrollTop=0; $("bList").setAttribute("aria-pressed","true");
     $("aZoom").onclick=function(){ zoomTo(j); }; $("aBack").onclick=function(){ selLayer.clearLayers(); selected=null; if(j.lit) showList(); else closeSide(); };
     if(fly) zoomTo(j); }
@@ -277,7 +291,9 @@ function boot(){
   function zoomTo(j){ var b=j.b, o=pads(); o.maxZoom=17; flyBounds([[b[0],b[1]],[b[2],b[3]]],o); }
   function showList(){ $("side").hidden=false; $("card").hidden=true; $("list").hidden=false; $("shead").hidden=false; $("bList").setAttribute("aria-pressed","true"); $("app").classList.add("side-on"); }
   function closeSide(){ $("side").hidden=true; $("bList").setAttribute("aria-pressed","false"); $("app").classList.remove("side-on"); }
-  $("list").innerHTML=lit.slice().sort(function(a,b){return b.lit.l2-a.lit.l2}).map(function(j){ var D=dOf(j); return '<button class="row" data-id="'+esc(j.id)+'"><span class="t">'+esc(tidy(j.desc))+'</span><span class="m"><span>'+esc(j.county)+(D?" · "+esc(UNIT)+" "+esc(D.n):"")+" · "+esc(j.let)+'</span><b>'+short(j.lit.l2)+"</b></span></button>"; }).join("");
+  $("list").innerHTML=lit.slice().sort(function(a,b){return b.lit.l2-a.lit.l2}).map(function(j){ var D=dOf(j); return '<button class="row" data-id="'+esc(j.id)+'"><span class="t">'+esc(tidy(j.desc))+'</span><span class="m"><span>'+esc(j.county)+(D?" · "+esc(D.label||UNIT+" "+D.n):"")+" · "+esc(j.let)+'</span><b>'+short(j.lit.l2)+"</b></span></button>"; }).join("")+
+    (off.length?'<div class="offh">Not on '+esc(AG)+"'s public project map ("+off.length+")<small>In the record, with no line to draw.</small></div>"+off.slice().sort(function(a,b){return b.l2-a.l2}).map(function(j){ var D=dOf(j);
+      return '<div class="row off"><span class="t">'+esc(tidy(j.desc))+'</span><span class="m"><span>'+esc(j.county)+(D?" · "+esc(D.label||UNIT+" "+D.n):"")+" · "+esc(j.let)+'</span><b>'+short(j.l2)+"</b></span></div>"; }).join(""):"");
   $("list").addEventListener("click",function(e){ var b=e.target.closest(".row"); if(b&&byId[b.dataset.id]) select(byId[b.dataset.id].j,true); });
   $("bList").onclick=function(){ if($("side").hidden) showList(); else { selLayer.clearLayers(); selected=null; closeSide(); } };
   function homeOpts(){ var side=!$("side").hidden&&window.innerWidth>820; return {paddingTopLeft:[20,window.innerWidth>820?70:60],paddingBottomRight:[side?350:20,30]}; }
@@ -301,7 +317,7 @@ function boot(){
   if(window.innerWidth>1000) showList();
   fitHome(false); mode();
   var rs=0; window.addEventListener("resize",function(){ map.invalidateSize(); clearTimeout(rs); rs=setTimeout(function(){ if(selected) zoomTo(selected); else if(map.getZoom()<NEAR) fitHome(true); },120); });
-  window.__roads={map:map,home:fitHome,select:function(id){ if(byId[id]) select(byId[id].j,true); },dot:function(id){ return byId[id]?byId[id].at:null; },isFlying:function(){ return flying; },bench:function(){ var t=performance.now(),i; for(i=0;i<10;i++) redraw(); return (performance.now()-t)/10; },count:function(){ return {lit:lit.length,work:work.length,districts:dists.length,routes:P.routes.length}; }};
+  window.__roads={map:map,home:fitHome,select:function(id){ if(byId[id]) select(byId[id].j,true); },dot:function(id){ return byId[id]?byId[id].at:null; },isFlying:function(){ return flying; },bench:function(){ var t=performance.now(),i; for(i=0;i<10;i++) redraw(); return (performance.now()-t)/10; },count:function(){ return {lit:lit.length,off:off.length,work:work.length,districts:dists.length,routes:P.routes.length}; }};
 }
 /* the map library, from either of two public CDNs, checked against a published hash */
 var SRC=[["https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css","https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"],["https://unpkg.com/leaflet@1.9.4/dist/leaflet.css","https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"]];
