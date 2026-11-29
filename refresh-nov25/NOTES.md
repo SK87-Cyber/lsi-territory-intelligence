@@ -104,3 +104,12 @@ Inflation switch (PX_PPI, pxFactor in template.html): BLS PPI by commodity, not 
 - WPU107405, fabricated structural metal: Nov 2024 332.466, Sep 2026 380.544, Oct 2026 390.160 (table updated Nov 13, 2026).
 Base month September 2026, the last month both series have. Each table was read twice and the two reads agree.
 To refresh: re-read both FRED tables, extend the month maps, and move `base` to the latest month both series have.
+
+
+## Build 10.2w — Roadways markers and smoothing (Nov 29, 2026)
+
+- Marker position: `onRoad(parts)` in `roadways/roadways.html` places each lighting job's marker at the midpoint along the longest part of its own line. The earlier bounding-box centre left 10 of 42 Georgia markers more than 0.1 mile off their line (largest 2.8 miles).
+- Legend row added to say the marker is a locator, sized by lighting dollars, and is not the lights.
+- Smoothing: tiles for the destination are requested before a flight; panes cross-fade (CSS opacity) rather than switch; `vector-effect:non-scaling-stroke`; SVG renderers are reset at most every 60 ms in flight; flight time follows path length (1.1–3.2 s); resize refits with animation.
+- Wording on the map page now takes the agency, unit name and id label from the payload, ready for other states.
+- No record figure changes; verify gate extended to require the on-road marker.
