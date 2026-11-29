@@ -113,3 +113,14 @@ To refresh: re-read both FRED tables, extend the month maps, and move `base` to 
 - Smoothing: tiles for the destination are requested before a flight; panes cross-fade (CSS opacity) rather than switch; `vector-effect:non-scaling-stroke`; SVG renderers are reset at most every 60 ms in flight; flight time follows path length (1.1–3.2 s); resize refits with animation.
 - Wording on the map page now takes the agency, unit name and id label from the payload, ready for other states.
 - No record figure changes; verify gate extended to require the on-road marker.
+
+
+## Build 10.2x — Roadways in five more states (Nov 29, 2026)
+
+- Sources found and joined (all public, no account): TDOT Projects Public Viewer (`CONTRACT_ID`), NCDOT STIP map (`TIP`, lines and points), SCDOT programmed projects (`ProjectID`, three layers, last updated June 12, 2025), ARDOT STIP 2025-2028 (`Job_No` inside the layer's popup text, lines and points), ALDOT GeoGIS projects (`PROJECT_CODE`, lines flagged with a location error left out).
+- Join results: TN 123/439 (lighting 20/26), NC 8/9 lighting, SC 60/312 (lighting 11/13), AR 42/231 with 21 as points (lighting 10/15), AL 137/246 (lighting 3/14). County agreement 121/121, 8/8, 59/59, 42/42, 137/137 (contracts with one testable county); every drawn lighting job falls in the district the record gives.
+- Not joined: TN lighting CN261064 and CN263009 are on TDOT's layer with no geometry; CN262007, CN263056, CNZ303, CNZ903 are not on it. AL: 11 of 14 lighting project numbers are not on the GeoGIS layer (checked by exact number; nine of them also by route and agreement number). NC C205187 has no STIP number in the record.
+- Outlines: Census TIGERweb counties dissolved by `TERRITORIES` / `NC_DIVISIONS`. Road network: NTAD National Highway System, grouped by posted route; Interstate labels from the layer's own signing.
+- Map page: jobs an agency maps as a point are drawn as a ring; lighting contracts off the agency's map are listed greyed under the drawn ones; Alabama's regions show by name.
+- Kentucky: KYTC Active Highway Plan layers are keyed by district-item number; the record holds federal and state project numbers, so no join. Mississippi: MDOT PATH project map carries no project numbers in its page; no REST layer found.
+- Tools added: `roadways/tools/pull_common.py`, `pull_state_projects.py`, `process_state.py`.
