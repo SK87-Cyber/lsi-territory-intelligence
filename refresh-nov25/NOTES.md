@@ -124,3 +124,16 @@ To refresh: re-read both FRED tables, extend the month maps, and move `base` to 
 - Map page: jobs an agency maps as a point are drawn as a ring; lighting contracts off the agency's map are listed greyed under the drawn ones; Alabama's regions show by name.
 - Kentucky: KYTC Active Highway Plan layers are keyed by district-item number; the record holds federal and state project numbers, so no join. Mississippi: MDOT PATH project map carries no project numbers in its page; no REST layer found.
 - Tools added: `roadways/tools/pull_common.py`, `pull_state_projects.py`, `process_state.py`.
+
+
+## Build 10.2y — Roadways in Kentucky (Nov 29, 2026)
+
+- Read: KYTC Notice to Contractors for the fifteen lettings Sep 25, 2025 to Nov 19, 2026 (every part and revision each letting page links). 511 contract IDs printed; all 469 contracts in the record are among them. 196 record contracts print a Highway Plan item number ("SYP NO."); 47 distinct bridge numbers printed.
+- KYTC Active Highway Plan map (awarded, current, previous plan layers): 86 of the 196 contracts have a line. Many item numbers are not on the plan map at all (safety and bridge-programme items).
+- Method, one project at a time (`roadways/tools/ky_build.py`): road project = milepoint cut on the measured road network, else plan line; bridge project = bridge number in the bridge inventory, else plan line. Plan lines only from the current plan or the latest earlier plan year, and only when KYTC files the line under the project's county.
+- Why bridges do not use milepoints: contract 25-5397 (Hickman, US 51, bridge 053B00029N) prints MP 9.813 to 9.940 while the bridge inventory and the plan line put the bridge at MP 2.399; contract 25-5398 (McCreary, bridge 074C00020N) prints CR 1127 MP 0.00 while the inventory and plan line put it on CR 1190 at MP 2.723. Two of 26 checkable bridge projects.
+- Why plan lines are county-checked and latest-year only: item 04-80350.00 printed under contract 26-5416 (Green County, KY 61, bridge 044B00008N) is a Washington County bridge on the plan map; item 02-10135.00 carries a stale Webster County line 15 miles from the bridge in the previous-plan layer.
+- Parser guard: the route must sit in brackets right after the road name or open the text; "PW" parkway numbers are looked up by number. (An early pass read a cross-road, KY 1682, as the route of the Breathitt Parkway contract; caught by the check against the plan line.)
+- Result: 412 of 469 drawn (389 in full, 23 in part); lighting 25 of 28. Not placed: 26-1117 (Warren, US 31W/KY 240 roundabout: no milepoints, item not on the plan map), 26-1126 and 26-1127 (I-75 rest area truck parking: no milepoints, items not on the plan map).
+- Rejected rather than drawn: 15 projects whose cut length did not agree with the printed distance; 23 bridge projects with no bridge number in the inventory and no plan line; 16 contracts printed with no single county ("VARIOUS").
+- Mississippi remains unmapped.

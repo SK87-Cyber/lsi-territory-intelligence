@@ -1,11 +1,11 @@
 # Roadways
 
 The Roadways view on a state page: the agency's own map line for every contract in the record, drawn on a road map
-that turns to satellite imagery when zoomed in. Georgia was the first state (Build 10.2v, Nov 29, 2026); five more followed in Build 10.2x.
+that turns to satellite imagery when zoomed in. Georgia was the first state (Build 10.2v, Nov 29, 2026); five more followed in Build 10.2x and Kentucky in Build 10.2y.
 
 ## Files
 - `roadways.html` — the map page. It runs in a frame on the state page. `build.py` puts it into the main script as a string.
-- `GA.json`, `TN.json`, `NC.json`, `SC.json`, `AR.json`, `AL.json` — each state's lines, outlines and route network, as encoded polylines. `build.py` injects them as `ROADWAYS.<ST>`.
+- `GA.json`, `TN.json`, `NC.json`, `SC.json`, `AR.json`, `AL.json`, `KY.json` — each state's lines, outlines and route network, as encoded polylines. `build.py` injects them as `ROADWAYS.<ST>`.
 - `tools/` — how the files were made.
 
 Contract details (description, letting date, contractor, dollars, district) are not stored here. The page reads them
@@ -61,8 +61,39 @@ Rebuilding one of these states, from a work folder that holds `<ST>_YEAR.json` (
 
 `process_state.py` needs the `shapely` package. Then update the state's expected counts in the Roadways gate in `verify.js`.
 
-Not yet mapped: Kentucky (KYTC's public map is keyed by Highway Plan item number, which the bid tabulations do not print)
-and Mississippi (no public MDOT layer keyed by project number was found).
+Not yet mapped: Mississippi (no public MDOT layer keyed by project number was found).
+
+## Kentucky (Build 10.2y, Nov 29, 2026)
+KYTC's public project map is keyed by Highway Plan item number and holds only part of what is let (86 of the 469
+contracts). So Kentucky is placed from what KYTC prints in its Notice to Contractors, one project at a time. A notice
+prints each project with its county, route and two milepoints, and where it has one, a Highway Plan item number and a
+bridge number. Three KYTC layers turn those into geometry:
+
+- **Milepoints** on KYTC's measured road network. The line is cut between the two printed milepoints and kept only when
+  its length agrees with the distance the notice prints and the state project number names the same county, route and
+  mile range.
+- **Bridge number** in KYTC's bridge inventory, for bridge projects. The notices' milepoints are not used for bridges:
+  in 2 of the 26 bridge projects that could be checked they sat miles from the bridge, and the inventory sided with
+  KYTC's plan line both times.
+- **Highway Plan item** on KYTC's plan map, where a project prints no usable milepoints or bridge number. The line is
+  taken from the current plan, else the latest earlier one, and only when KYTC files it under the same county.
+
+A road project uses its milepoints, else its plan line. A bridge project uses its bridge number, else its plan line.
+Nothing is placed from a road name or a description.
+
+Result: 412 of 469 contracts drawn (389 in full, 23 in part); 25 of 28 lighting contracts. Contracts use milepoints (334),
+a bridge number (26) and a plan item (56). Checks: on road projects with both a plan line and printed milepoints, the plan
+line lies on the milepoint cut in 15 of 16 (the other is 0.18 mile off); the drawn geometry falls in the record's county on
+406 of 407 contracts (the exception is a two-county contract the record files under one county).
+
+Rebuilding Kentucky, from a work folder that holds `KY_YEAR.json`, `territories.json` and the county table:
+
+    python3 -I <repo>/roadways/tools/ky_fetch_notices.py <work> <letting dates>
+    python3 -I <repo>/roadways/tools/ky_parse_notices.py <work> <work>/ky_ntc.json
+    python3 -I <repo>/roadways/tools/ky_pull_plan.py <work>/ky_ntc.json <work>/KY_YEAR.json <work>/ky_plan.json
+    python3 -I <repo>/roadways/tools/ky_build.py <work>/ky_ntc.json <work>/KY_YEAR.json <work>/ky_plan_raw.json <work>/ky_counties_tbl.json <work>/ky_projects.json
+    python3 -I <repo>/roadways/tools/pull_common.py <work> KY
+    python3 -I <repo>/roadways/tools/process_state.py <work> KY <repo>/roadways/KY.json <read date>
 
 ## Adding a state
 Write `XX.json` in the same shape (`read`, `bounds`, `districts`, `routes`, `projects`; a project may carry `p`, a list

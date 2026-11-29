@@ -133,6 +133,9 @@ for c in (Y.get("all") or Y["lighting"]):
         rec["p"] = [[round(p[1], 5), round(p[0], 5)] for p in pts]
     if j.get("u"):
         rec["u"] = j["u"]
+    for k in ("ref", "src", "part"):   # Kentucky: the printed reference each project was placed from, which kind it is, and how many of the contract's projects were placed
+        if j.get(k):
+            rec[k] = j[k]
     P[c["id"]] = rec
     stats["lit" if c["id"] in lit else "other"] += 1; stats["pointonly"] += 0 if S else 1; stats["pts"] += sum(len(l) for l in S)
 drawn = [k for k, v in P.items() if v["e"] or v.get("p")]
