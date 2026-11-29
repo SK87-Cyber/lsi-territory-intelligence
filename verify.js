@@ -20,7 +20,7 @@ const document = { body: el(), getElementById:()=>{ const e=el(); MADE.push(e); 
 global.window = { innerWidth: 1200, innerHeight: 800 };
 global.fetch = () => Promise.reject(new Error("offline"));
 try {
-  new Function("document", m[1] + "\n;globalThis.__t={STATES,GEO,FUND,FUND_SHORT,BUDGET_OBJECT,ALTDEL,ALTDEL_RULE,ALTDEL_AHEAD,NC_DIV,NHCCI,PIPE_SNAPSHOT,ladder,pipeJoin,nhFactor,MFR,mfrNote,narrative,briefState,briefOverview,BRIEF_ORDER,CADENCE,SNAPSHOTS,freshness,freshStatus,liveDigest,whatChanged,awardQueue,BX_UPCOMING,recurring,lightingCadence,nextLettings,programmedDue,termOf,recurClass,DIR_CAPTURED,SLA,OWNERS,CONTACT_LOG,LEDGER,contactStatus,slaCounts,slaStatus,buildContacts,COMPETE,PIPELINE,PIPEREAD,ROADMAP_STATUS,NC_DIVISIONS,NC_RUN6,NC_JUNE,NC_JULY,NC_PIPELINE,NC_YEAR,citeIndex,buildContacts,LAYERS,has,coverage,coverageCount,missingCard,TERRITORIES,TERR_COUNTY,OWNERSHIP,OFFICES,PIPELINE,ITEMS,LETSAMPLE,BIDSRC,BID_CHECK,bidScore,parseLetDate,calStrip,YEAR,LIGHTING_TILE_SPLIT,pricingPoints,renderPricing,PRICE_HIST,PX_NOTES};")(document);
+  new Function("document", m[1] + "\n;globalThis.__t={STATES,GEO,FUND,FUND_SHORT,BUDGET_OBJECT,ALTDEL,ALTDEL_RULE,ALTDEL_AHEAD,NC_DIV,NHCCI,PIPE_SNAPSHOT,ladder,pipeJoin,nhFactor,MFR,mfrNote,narrative,briefState,briefOverview,BRIEF_ORDER,CADENCE,SNAPSHOTS,freshness,freshStatus,liveDigest,whatChanged,awardQueue,BX_UPCOMING,recurring,lightingCadence,nextLettings,programmedDue,termOf,recurClass,DIR_CAPTURED,SLA,OWNERS,CONTACT_LOG,LEDGER,contactStatus,slaCounts,slaStatus,buildContacts,COMPETE,PIPELINE,PIPEREAD,ROADMAP_STATUS,NC_DIVISIONS,NC_RUN6,NC_JUNE,NC_JULY,NC_PIPELINE,NC_YEAR,citeIndex,buildContacts,LAYERS,has,coverage,coverageCount,missingCard,TERRITORIES,TERR_COUNTY,OWNERSHIP,OFFICES,PIPELINE,ITEMS,LETSAMPLE,BIDSRC,BID_CHECK,bidScore,parseLetDate,calStrip,YEAR,LIGHTING_TILE_SPLIT,pricingPoints,renderPricing,PRICE_HIST,PX_NOTES,PX_PPI,pxFactor};")(document);
   console.log("script executes: OK");
 } catch (e) { console.log("JS ERROR:", e.stack.split("\n").slice(0, 3).join(" | ")); process.exit(1); }
 const t = globalThis.__t;
@@ -416,7 +416,7 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
     const cad = t.lightingCadence("GA"); if (!cad || cad.l1.length !== 5 || cad.withLighting !== 16 || cad.lettings !== 18 || !cad.medGap) ok = false;
     if (t.lightingCadence("SC").l1.length !== 0 || t.lightingCadence("AL").l1.length !== 4 || t.lightingCadence("TN").l1.length !== 3) ok = false;
     const today = localISO(); let nextOk = true, nx = {};
-    t.STATES.forEach(s => { const L = t.nextLettings(s.id); nx[s.id] = L.length ? L[0].date : null; if (L.some(x => x.date < today || !x.basis)) nextOk = false; if (!L.length && s.id !== "GA") nextOk = false; });   /* 10.1a rule restored: a state with no posted future letting says so — GDOT publishes no public schedule (Bid Express only) */
+    t.STATES.forEach(s => { const L = t.nextLettings(s.id); nx[s.id] = L.length ? L[0].date : null; if (L.some(x => x.date < today || !x.basis)) nextOk = false; if (!L.length && s.id !== "GA" && s.id !== "MS") nextOk = false; });   /* Nov 29, 2026: MDOT posts special lettings as they come and had no 2027 calendar up; the page says "not yet posted" there, as it does for Georgia */   /* 10.1a rule restored: a state with no posted future letting says so — GDOT publishes no public schedule (Bid Express only) */
     const due = t.programmedDue("AL"); if (due.some(x => x.tip === "DEMO A211 (948)")) ok = false;   // let Sep 26, 2025 — never "ahead"
     if (due.filter(x => !x.past).some(x => +String(x.when).slice(-4) < new Date().getFullYear())) ok = false;
     const ms = t.programmedDue("MS"); if (ms.some(x => /October 2026/.test(x.when)) || !ms.some(x => /January 2027/.test(x.when))) ok = false;   /* the October 2026 programme entry (I-55 Madison) was let Oct 27, 2026 — no longer ahead */
@@ -537,6 +537,17 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
 }
 
 /* 10.2m Pricing: every charted price sits inside its own bidders' range, on an item seen in three or more contracts */
+/* Inflation switch: the as-bid view is untouched; the adjusted view charts the same prices, every factor sits in a plausible band, the base month is 1, a letting after the last published month uses that month, and both index sources resolve. */
+{ const t = globalThis.__t, A = t.pricingPoints(false), R = t.pricingPoints(true), I = t.PX_PPI; let ok = A.pts.length === R.pts.length && A.rows.length === R.rows.length;
+  const fs = R.rows.map(r => r.f), lo = Math.min(...fs), hi = Math.max(...fs);
+  if (!(lo >= 0.95 && hi <= 1.2) || A.rows.some(r => r.f !== 1) || R.rows.some(r => Math.abs(r.low - r.raw * r.f) > 1e-6 || r.all[0] > r.low + 1e-6)) ok = false;
+  const base = Date.parse(I.base + "-15T00:00:00Z"); if (Math.abs(t.pxFactor("luminaire", base) - 1) > 1e-12 || Math.abs(t.pxFactor("pole", base) - 1) > 1e-12 || Math.abs(t.pxFactor("assembly", base) - 1) > 1e-12) ok = false;
+  if (t.pxFactor("luminaire", Date.parse("2027-06-15T00:00:00Z")) !== 1 || Math.abs(t.pxFactor("pole", Date.parse("2024-11-15T00:00:00Z")) - 380.544 / 332.466) > 1e-9 || Math.abs(t.pxFactor("luminaire", Date.parse("2024-11-15T00:00:00Z")) - 274.551 / 254.183) > 1e-9) ok = false;
+  const months = k => Object.keys(I[k].v).sort(); ["luminaire", "pole"].forEach(k => { const m = months(k); for (let i = 1; i < m.length; i++) { const [y0, m0] = m[i - 1].split("-").map(Number), [y1, m1] = m[i].split("-").map(Number); if ((y1 - y0) * 12 + (m1 - m0) !== 1) ok = false; } if (!(I[k].v[I.base] > 0) || !/\{FH-[12]\}/.test(I[k].cite)) ok = false; });
+  if (!/id="pxReal"/.test(html) && !/pxReal/.test(html)) ok = false; if (!/Federal indices — FHWA and BLS/.test(html) || !/WPU108303/.test(html) || !/WPU107405/.test(html)) ok = false;
+  const moved = A.pts.filter((p, i) => Math.abs(p.idx - R.pts[i].idx) > 0.5).length;
+  console.log(`pricing inflation switch: factors ${lo.toFixed(3)} to ${hi.toFixed(3)} over ${R.rows.length} prices; ${moved} of ${R.pts.length} charted prices move by more than half a point of norm; base ${I.base}`);
+  if (!ok) { console.log("PRICING INFLATION WRONG"); process.exit(1); } }
 { const t = globalThis.__t, P = t.pricingPoints(), by = {}; P.pts.forEach(p => { by[p.st] = (by[p.st] || 0) + 1; });
   const bad = P.pts.filter(p => !(p.low > 0 && p.norm > 0 && p.nc >= 3 && p.lo <= p.idx + 1e-9 && p.idx <= p.hi + 1e-9));
   const keys = new Set(P.items.map(i => i.key)), orphan = P.pts.filter(p => !keys.has(p.key));
