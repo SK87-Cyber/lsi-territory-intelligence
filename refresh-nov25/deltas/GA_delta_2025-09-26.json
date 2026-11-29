@@ -1,0 +1,87 @@
+{
+ "letting": {
+  "id": "L250926",
+  "date": "Sep 26, 2025",
+  "iso": "2025-09-26",
+  "n": 2,
+  "low": 361086472.0,
+  "bids": 4,
+  "awarded": 2,
+  "awardArtifact": true,
+  "tc": "GA-74",
+  "ac": "GA-75"
+ },
+ "all": [
+  {
+   "id": "B1CBA2502722-0",
+   "call": "001",
+   "reconciled": true,
+   "tip": "0018191, 0018192",
+   "county": "Fulton",
+   "div": 7,
+   "desc": "11.470 MILES OF PAVEMENT RECONSTRUCTION, REHABILITATION AND RESURFACING ON I-285/SR 407 BEGINNING AT ROOSEVELT HWY AND EXTENDING TO MT GILEAD RD; AND ",
+   "let": "Sep 26, 2025",
+   "low": "WEBBER, LLC.",
+   "lowAmt": 205794800.0,
+   "bidders": [
+    [
+     "WEBBER, LLC.",
+     205794800.0
+    ],
+    [
+     "C W MATTHEWS CONTRACTING CO, INC & E R SNELL CONTRACTOR, INC",
+     211765465.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "B1CBA2502703-1",
+   "call": "002",
+   "reconciled": true,
+   "tip": "0018193",
+   "county": "Cobb, Fulton",
+   "div": 7,
+   "desc": "6.727 MILES OF PAVEMENT RECONSTRUCTION ON I-285/SR 407 BEGINNING AT US 78/US 278/SR 8 (DL HOLLOWELL PKWY) AND EXTENDING TO PACES FERRY RD (CR 2838). (",
+   "let": "Sep 26, 2025",
+   "low": "C W MATTHEWS CONTRACTING CO, INC & E R SNELL CONTRACTOR, INC",
+   "lowAmt": 155291672.0,
+   "bidders": [
+    [
+     "C W MATTHEWS CONTRACTING CO, INC & E R SNELL CONTRACTOR, INC",
+     155291672.0
+    ],
+    [
+     "WEBBER, LLC.",
+     166067409.13
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  }
+ ],
+ "lighting": [],
+ "shared": [
+  {
+   "id": "B1CBA2502722-0",
+   "tip": "0018191, 0018192",
+   "county": "Fulton",
+   "div": 7,
+   "let": "Sep 26, 2025",
+   "low": "WEBBER, LLC.",
+   "amount": 4931679.0,
+   "what": "Section 682 wire, cable, conduit and pull boxes"
+  },
+  {
+   "id": "B1CBA2502703-1",
+   "tip": "0018193",
+   "county": "Cobb, Fulton",
+   "div": 7,
+   "let": "Sep 26, 2025",
+   "low": "C W MATTHEWS CONTRACTING CO, INC & E R SNELL CONTRACTOR, INC",
+   "amount": 2456086.75,
+   "what": "Section 682 wire, cable, conduit and pull boxes"
+  }
+ ]
+}
