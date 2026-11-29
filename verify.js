@@ -20,7 +20,7 @@ const document = { body: el(), getElementById:()=>{ const e=el(); MADE.push(e); 
 global.window = { innerWidth: 1200, innerHeight: 800 };
 global.fetch = () => Promise.reject(new Error("offline"));
 try {
-  new Function("document", m[1] + "\n;globalThis.__t={STATES,GEO,FUND,FUND_SHORT,BUDGET_OBJECT,ALTDEL,ALTDEL_RULE,ALTDEL_AHEAD,NC_DIV,NHCCI,PIPE_SNAPSHOT,ladder,pipeJoin,nhFactor,MFR,mfrNote,narrative,briefState,briefOverview,BRIEF_ORDER,CADENCE,SNAPSHOTS,freshness,freshStatus,liveDigest,whatChanged,awardQueue,BX_UPCOMING,recurring,lightingCadence,nextLettings,programmedDue,termOf,recurClass,DIR_CAPTURED,SLA,OWNERS,CONTACT_LOG,LEDGER,contactStatus,slaCounts,slaStatus,buildContacts,COMPETE,PIPELINE,PIPEREAD,ROADMAP_STATUS,NC_DIVISIONS,NC_RUN6,NC_JUNE,NC_JULY,NC_PIPELINE,NC_YEAR,citeIndex,buildContacts,LAYERS,has,coverage,coverageCount,missingCard,TERRITORIES,TERR_COUNTY,OWNERSHIP,OFFICES,PIPELINE,ITEMS,LETSAMPLE,BIDSRC,BID_CHECK,bidScore,parseLetDate,calStrip,YEAR,LIGHTING_TILE_SPLIT,pricingPoints,renderPricing,PRICE_HIST,PX_NOTES,PX_PPI,pxFactor};")(document);
+  new Function("document", m[1] + "\n;globalThis.__t={STATES,GEO,FUND,FUND_SHORT,BUDGET_OBJECT,ALTDEL,ALTDEL_RULE,ALTDEL_AHEAD,NC_DIV,NHCCI,PIPE_SNAPSHOT,ladder,pipeJoin,nhFactor,MFR,mfrNote,narrative,briefState,briefOverview,BRIEF_ORDER,CADENCE,SNAPSHOTS,freshness,freshStatus,liveDigest,whatChanged,awardQueue,BX_UPCOMING,recurring,lightingCadence,nextLettings,programmedDue,termOf,recurClass,DIR_CAPTURED,SLA,OWNERS,CONTACT_LOG,LEDGER,contactStatus,slaCounts,slaStatus,buildContacts,COMPETE,PIPELINE,PIPEREAD,ROADMAP_STATUS,NC_DIVISIONS,NC_RUN6,NC_JUNE,NC_JULY,NC_PIPELINE,NC_YEAR,citeIndex,buildContacts,LAYERS,has,coverage,coverageCount,missingCard,TERRITORIES,TERR_COUNTY,OWNERSHIP,OFFICES,PIPELINE,ITEMS,LETSAMPLE,BIDSRC,BID_CHECK,bidScore,parseLetDate,calStrip,YEAR,LIGHTING_TILE_SPLIT,pricingPoints,renderPricing,PRICE_HIST,PX_NOTES,PX_PPI,pxFactor,ROADWAYS,ROADWAYS_DOC,ROADWAYS_META,roadsPayload,mapModeBar};")(document);
   console.log("script executes: OK");
 } catch (e) { console.log("JS ERROR:", e.stack.split("\n").slice(0, 3).join(" | ")); process.exit(1); }
 const t = globalThis.__t;
@@ -537,6 +537,27 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
 }
 
 /* 10.2m Pricing: every charted price sits inside its own bidders' range, on an item seen in three or more contracts */
+/* Roadways: every contract in a mapped state has the agency's line or is one the agency maps only as a box around the state; every lighting contract is drawn;
+   the lines sit inside the state and, for lighting jobs, inside the district the record gives; the district engineers agree with the directory; the map page compiles. */
+{ const t = globalThis.__t, RW = t.ROADWAYS, G = RW.GA, Y = t.YEAR.GA, M = t.ROADWAYS_META.GA; let ok = Object.keys(RW).join() === "GA" && !!G && !!M;
+  const dec = s => { let i = 0, la = 0, lo = 0; const o = []; while (i < s.length) { for (let k = 0; k < 2; k++) { let sh = 0, r = 0, b; do { b = s.charCodeAt(i++) - 63; r |= (b & 31) << sh; sh += 5; } while (b >= 32); const d = (r & 1) ? ~(r >> 1) : (r >> 1); if (k) lo += d; else la += d; } o.push([la / 1e5, lo / 1e5]); } return o; };
+  const inRing = (pt, ring) => { let c = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { const [yi, xi] = ring[i], [yj, xj] = ring[j]; if (((yi > pt[0]) !== (yj > pt[0])) && (pt[1] < (xj - xi) * (pt[0] - yi) / (yj - yi) + xi)) c = !c; } return c; };
+  const ids = Y.all.map(c => c.id), drawn = ids.filter(id => G.projects[id] && G.projects[id].e.length), boxed = ids.filter(id => G.projects[id] && !G.projects[id].e.length && G.projects[id].nl);
+  if (ids.some(id => !G.projects[id]) || drawn.length !== 393 || boxed.length !== 12 || Y.lighting.some(c => !G.projects[c.id] || !G.projects[c.id].e.length)) ok = false;
+  const pay = t.roadsPayload("GA"), lit = pay.jobs.filter(j => j.lit), B = G.bounds; const sum = a => a.reduce((x, y) => x + y, 0);
+  if (pay.jobs.length !== 393 || pay.notDrawn !== 12 || lit.length !== Y.lighting.length || Math.abs(sum(lit.map(j => j.lit.l2)) - sum(Y.lighting.map(c => c.l2))) > 0.01) ok = false;
+  let out = 0, pts = 0; pay.jobs.forEach(j => j.e.forEach(e => dec(e).forEach(([la, lo]) => { pts++; if (la < B[0] - 0.15 || la > B[2] + 0.15 || lo < B[1] - 0.15 || lo > B[3] + 0.15) out++; }))); if (out || pts < 5000) ok = false;
+  const rings = {}; pay.districts.forEach(d => { rings[d.n] = d.r.map(dec); });
+  const inDist = lit.filter(j => (rings[j.d] || []).some(r => inRing(j.c, r))).length; if (inDist < lit.length - 2) ok = false;   /* a job on a district line may sit a few yards over it */
+  const strip = s => String(s).replace(/,.*$/, "").trim();
+  if (pay.districts.length !== 7 || pay.districts.some((d, i) => d.n !== i + 1 || !d.eng || strip(d.eng) !== M.engineers[d.n] || d.role !== "District Engineer" || !d.r.length)) ok = false;
+  if (pay.jobs.some(j => !j.desc || !j.let || !j.low || !(j.amt > 0) || !j.pi.length || !j.d || j.b.length !== 4) || !pay.projectUrl || !pay.lineNote) ok = false;
+  const doc = t.ROADWAYS_DOC, code = (doc.match(/<script>([\s\S]*)<\/script>/) || [])[1]; let compiles = false; try { new Function(code); compiles = true; } catch (e) { console.log("roadways page script:", e.message); }
+  if (!compiles || doc.split("__ROADS_PAYLOAD__").length !== 2 || !/sha384-cxOPjt7s7Iz04uaHJceBmS\+qpjv2JkIHNVcuOrM\+YHwZOmJGBXI00mdUXEq65HTH/.test(doc) || !/sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H/.test(doc) || !/basemap\.nationalmap\.gov/.test(doc)) ok = false;
+  const pills = t.STATES.map(s => /data-mode="roads"/.test(t.mapModeBar(s)) ? s.id : "").filter(Boolean).join(); if (pills !== "GA") ok = false;
+  if (!/\.roads-host\{/.test(html) || /<script type="application\/json" id="payload">/.test(html)) ok = false;   /* the map page travels as a string; its tags must not appear in the built page */
+  console.log(`roadways: GA ${drawn.length} of ${ids.length} contracts drawn (${boxed.length} statewide, not drawn), ${lit.length} lighting jobs, ${pts} points, ${out} outside the state; ${inDist} of ${lit.length} lighting jobs fall inside their own district; ${pay.districts.length} districts with engineers; ${G.routes.length} routes; map page ${doc.length} chars, script ${compiles ? "compiles" : "DOES NOT COMPILE"}; pill on ${pills}`);
+  if (!ok) { console.log("ROADWAYS WRONG"); process.exit(1); } }
 /* Inflation switch: the as-bid view is untouched; the adjusted view charts the same prices, every factor sits in a plausible band, the base month is 1, a letting after the last published month uses that month, and both index sources resolve. */
 { const t = globalThis.__t, A = t.pricingPoints(false), R = t.pricingPoints(true), I = t.PX_PPI; let ok = A.pts.length === R.pts.length && A.rows.length === R.rows.length;
   const fs = R.rows.map(r => r.f), lo = Math.min(...fs), hi = Math.max(...fs);
