@@ -264,10 +264,11 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
       const lit = G.lighting, aw = lit.filter(c => c.award === "awarded"), id = lit.reduce((a, c) => a + c.l2, 0), hw = lit.reduce((a, c) => a + c.split.hardware, 0);
       const splitOk = lit.every(c => Math.abs(c.split.hardware + c.split.infrastructure + c.split.work - c.l2) < 0.01);
       const allAw = G.all.filter(c => c.award === "awarded").length;
-      console.log(`GA seventeen lettings: ${G.contracts} contracts, ${bids} bids, $${low.toFixed(2)} low bids — ${n === G.contracts && Math.abs(low - G.lowBids) < 0.01 ? "RECONCILED" : "MISMATCH"}; lighting ${lit.length} contracts $${id.toFixed(2)} (hardware $${hw.toFixed(2)}), ${aw.length} awarded; ${allAw}/${G.all.length} contracts awarded; split ${splitOk ? "sums" : "DOES NOT SUM"}`);
+      console.log(`GA eighteen lettings: ${G.contracts} contracts, ${bids} bids, $${low.toFixed(2)} low bids — ${n === G.contracts && Math.abs(low - G.lowBids) < 0.01 ? "RECONCILED" : "MISMATCH"}; lighting ${lit.length} contracts $${id.toFixed(2)} (hardware $${hw.toFixed(2)}), ${aw.length} awarded; ${allAw}/${G.all.length} contracts awarded; split ${splitOk ? "sums" : "DOES NOT SUM"}`);
       // fourteen consecutive lettings (Jun 2025 – Jul 2026): 325 contracts, 1,396 bids; 36 lighting contracts, 34 awarded; 297 of 325 awarded overall (April 2026 main announcement outstanding)
       /* Nov 28, 2026: Aug 21, Sep 18 and Oct 16, 2026 added from the owner's Bid Express downloads — 78 contracts, 357 bids, six lighting contracts, all six awarded */
-      if (n !== 403 || G.contracts !== 403 || bids !== 1753 || Math.abs(low - G.lowBids) > 0.01 || lit.length !== 42 || aw.length !== 40 || allAw !== 375 || !splitOk || aw.some(c => !/\{GA-\d+\}/.test(c.awardNote))) { console.log("GA READ WRONG"); bidFail++; }
+      /* Nov 29, 2026: the September 26, 2025 special letting added (2 contracts, 4 bids, both awarded, no lighting) */
+      if (n !== 405 || G.contracts !== 405 || bids !== 1757 || Math.abs(low - G.lowBids) > 0.01 || lit.length !== 42 || aw.length !== 40 || allAw !== 377 || !splitOk || aw.some(c => !/\{GA-\d+\}/.test(c.awardNote))) { console.log("GA READ WRONG"); bidFail++; }
       const LSS = t.LETSAMPLE; if (!LSS.SC || LSS.SC.length !== 14 || LSS.SC.find(l => l.iso === "2026-08-11").rows.length !== 15 || LSS.SC.find(l => l.iso === "2026-06-09").rows.length !== 26 || !LSS.KY || LSS.KY.length !== 15 || !LSS.KY.find(l => l.iso === "2026-08-20") || LSS.KY.find(l => l.iso === "2026-08-20").rows.length !== 47 || LSS.KY.find(l => l.iso === "2026-08-20").rows.reduce((a, r) => a + r.bidders.length, 0) !== 105 || !LSS.NC || LSS.NC.length !== 227 || LSS.NC.reduce((a, l) => a + l.rows.length, 0) !== 414) { console.log("SC / KY / NC DIVISION SAMPLES WRONG"); bidFail++; } } }
   /* 3.10 — Kentucky, twelve lettings at item level from the Cabinet's own PDFs: internal consistency and the award rule. */
   { const K = t.YEAR.KY; if (!K) { console.log("KY YEAR MISSING"); bidFail++; }
@@ -412,7 +413,7 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
     const tm = t.termOf("FY '26 & FY '27 Statewide Cable Barrier Repair"); if (!tm || tm.rebid !== "FY 2028") ok = false; if (t.termOf("MILLING AND RESURFACING")) ok = false; if (t.termOf("2025 Florence CTC resurfacing").rebid !== "2026") ok = false;
     const exp = { GA: 45, TN: 141, SC: 148, AL: 11, MS: 13, KY: 34, AR: 7, NC: 4 }; const got = {};
     for (const id in exp) { const R = t.recurring(id); got[id] = R.rows.length; if (R.rows.length !== exp[id]) ok = false; if (R.rows.some(r => !r.kinds.length || (r.lowAmt && !r.low))) ok = false; }
-    const cad = t.lightingCadence("GA"); if (!cad || cad.l1.length !== 5 || cad.withLighting !== 16 || cad.lettings !== 17 || !cad.medGap) ok = false;
+    const cad = t.lightingCadence("GA"); if (!cad || cad.l1.length !== 5 || cad.withLighting !== 16 || cad.lettings !== 18 || !cad.medGap) ok = false;
     if (t.lightingCadence("SC").l1.length !== 0 || t.lightingCadence("AL").l1.length !== 4 || t.lightingCadence("TN").l1.length !== 3) ok = false;
     const today = localISO(); let nextOk = true, nx = {};
     t.STATES.forEach(s => { const L = t.nextLettings(s.id); nx[s.id] = L.length ? L[0].date : null; if (L.some(x => x.date < today || !x.basis)) nextOk = false; if (!L.length && s.id !== "GA") nextOk = false; });   /* 10.1a rule restored: a state with no posted future letting says so — GDOT publishes no public schedule (Bid Express only) */

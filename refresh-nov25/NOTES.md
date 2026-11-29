@@ -79,3 +79,12 @@ gdot_emit.py (Section 680 = lighting, 682 beside it = infrastructure, 682 alone 
 Georgia's pricing items are now keyed by pay item number, because item descriptions were recorded with and without a trailing unit.
 
 Correction, Build 10.2s: the first run matched only contract numbers of the form B#CBA…; the two B3TIA contracts in the October 16 letting are on the Award Announcement and are awarded. gdot_emit.py now matches any three-letter series.
+
+## Georgia price history and the September 26, 2025 special letting (Build 10.2t, read Nov 29, 2026)
+Source: the owner's Bid Express downloads from the Georgia DOT archive (free account).
+- Tabulations parsed with gdot_tab_parse.py, all contracts re-add: Nov 22, 2024 (22), Dec 20, 2024 (23), Jan 17, 2025 (8), Feb 21, 2025 supplement (1), Mar 21, 2025 (13), Apr 18, 2025 (17), May 16, 2025 (11).
+- Section 680 hardware in nine contracts (Jan 17: Monroe, Newton, Jackson; Mar 21: Dawson/Forsyth, Hall; Apr 18: Newton, Wilkinson; May 16: Barrow, Colquitt/Worth). ga_price_history.py writes them to PRICE_HIST.GA.
+- The Feb 21, 2025 main tabulation (12 contracts, 274 pages) has no text layer that reads (Type 3 fonts). Read with tesseract; no 680 pay item appears, so nothing was needed from it. It was not parsed or re-added.
+- The May 30, 2025 special letting (SR 316 interchange, Gwinnett, low bid $127,934,000) has no attachments on Bid Express.
+- Sep 26, 2025 special letting: 2 contracts, 4 bids, $361,086,472.00 low, both awarded Oct 3, 2025; no Section 680; Section 682 conduit and pull boxes ($4,931,679.00 and $2,456,086.75) carried as shared. The joint-venture bidder name is written out in full.
+- gdot_emit.py: a low bidder's name that wraps to a second line on the Award Announcement is now matched.

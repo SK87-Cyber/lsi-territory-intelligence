@@ -30,7 +30,7 @@ for f in A['--awards'].split(','):
     for i in range(1,len(parts),2):
         b=parts[i+1]; cm=re.search(r'(B\d[A-Z]{3}\d+-\d)',b)
         if not cm: continue
-        lm=re.search(r'LOW BIDDER\s+(\S.*?)\s*\n\s*AMOUNT \$([\d,]+\.\d{2})',b)
+        lm=re.search(r'LOW BIDDER\s+(\S.*?)\s*\n(?:\s+\S.*\n)?\s*AMOUNT \$([\d,]+\.\d{2})',b)  # a long bidder name wraps to a second line
         if lm: aw[cm.group(1)]=dict(status='awarded',name=lm.group(1).strip(),amt=float(lm.group(2).replace(',','')),date=adate,call=parts[i])
         else:
             sm=re.search(r'^\s+(REJECTED|DEFERRED|WITHDRAWN)\s*$',b,re.M)
