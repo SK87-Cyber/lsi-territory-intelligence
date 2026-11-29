@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roadways</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Semi+Condensed:wght@500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#06111f;--ink:#e8f0f8;--mute:#9fb4c9;--line:#27405c;--amber:#ffb000;--amber-hi:#ffe9a8;--work:#57b8ff;--panel:rgba(8,22,38,.92)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--night);color:var(--ink);font:14px/1.45 "Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+#app{position:absolute;inset:0;overflow:hidden}
+#map{position:absolute;inset:0;background:radial-gradient(ellipse at 45% 40%,#0d2440 0%,#06111f 72%)}
+.leaflet-container{background:transparent;font:inherit;color:var(--ink)}
+.leaflet-control-attribution{background:rgba(6,17,31,.72)!important;color:#8fa6bd!important;font-size:10.5px}
+.leaflet-control-attribution a{color:#b8cde2!important}
+.leaflet-bar a{background:var(--panel);color:var(--ink);border-color:var(--line)}
+.leaflet-bar a:hover{background:#12304f;color:#fff}
+.leaflet-bar{border:1px solid var(--line)!important;box-shadow:0 2px 10px rgba(0,0,0,.4)!important}
+.sat{filter:brightness(.8) saturate(.92)}
+/* lines */
+.halo{filter:drop-shadow(0 0 5px rgba(255,176,0,.95)) drop-shadow(0 0 14px rgba(255,150,0,.75))}
+.core{filter:drop-shadow(0 0 2px rgba(255,220,130,.9))}
+.sel-halo{filter:drop-shadow(0 0 6px #fff) drop-shadow(0 0 18px rgba(255,200,80,.95))}
+.beacon{position:relative}
+.beacon i{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,#fff3c8 0%,#ffc23d 38%,rgba(255,170,0,.0) 72%);box-shadow:0 0 10px 2px rgba(255,176,0,.75)}
+.beacon i::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1.5px solid rgba(255,190,60,.75);animation:ring 2.6s ease-out infinite}
+@keyframes ring{0%{transform:scale(.55);opacity:.9}100%{transform:scale(1.9);opacity:0}}
+.near2 .beacon{display:none}
+.dlabel{color:#c9dcf0;font:600 11px/1.15 "Saira Semi Condensed","Public Sans",sans-serif;letter-spacing:.09em;text-transform:uppercase;text-align:center;white-space:nowrap;text-shadow:0 1px 3px #000,0 0 8px #06111f;pointer-events:none}
+.dlabel small{display:block;font:500 10.5px "Public Sans",sans-serif;letter-spacing:.02em;text-transform:none;color:#8fa9c4}
+.clabel{color:#7f97b0;font:500 10.5px "Public Sans",sans-serif;white-space:nowrap;text-shadow:0 1px 2px #000;pointer-events:none}
+.clabel::before{content:"";display:inline-block;width:4px;height:4px;border-radius:50%;background:#7f97b0;margin-right:5px;vertical-align:middle}
+.rlabel{font:700 10px "Saira Semi Condensed",sans-serif;color:#0b1f38;background:#8fb3d9;border-radius:3px;padding:1px 4px;white-space:nowrap;pointer-events:none;box-shadow:0 0 0 1px #06111f}
+.near .dlabel,.near .clabel,.near .rlabel{display:none}
+/* chrome */
+.chip{background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.45);backdrop-filter:blur(6px)}
+#top{position:absolute;left:12px;top:12px;z-index:800;padding:10px 14px;max-width:min(520px,calc(100% - 150px))}
+#top h1{margin:0;font:700 19px/1.1 "Saira Semi Condensed","Public Sans",sans-serif;letter-spacing:.01em}
+#top p{margin:3px 0 0;color:var(--mute);font-size:12.5px}
+#where{margin-top:6px;padding-top:6px;border-top:1px solid var(--line);font-size:12.5px;color:#cfe0f1;min-height:19px}
+#where b{color:#fff}
+#btns{position:absolute;right:12px;top:12px;z-index:800;display:flex;gap:6px}
+button{font:inherit;color:var(--ink);cursor:pointer}
+.btn{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 11px;font-weight:600;font-size:12.5px;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+.btn:hover{background:#12304f}
+.btn[aria-pressed="true"]{background:#1a4674;border-color:#3f79b5}
+#legend{position:absolute;left:12px;bottom:26px;z-index:800;padding:10px 12px;font-size:12.5px;max-width:300px}
+#legend label{display:flex;align-items:center;gap:8px;cursor:pointer;padding:2px 0}
+#legend input{accent-color:#ffb000;margin:0}
+.sw{display:inline-block;width:26px;height:0;border-top:3px solid;border-radius:2px}
+.sw.lit{border-color:var(--amber-hi);box-shadow:0 0 8px 2px rgba(255,176,0,.8)}
+.sw.work{border-color:var(--work)}
+.sw.dist{border-top:1.5px dashed #78a9d8}
+#legend p{margin:7px 0 0;color:var(--mute);font-size:11.5px;line-height:1.4}
+#mode{margin-top:7px;padding-top:7px;border-top:1px solid var(--line);color:#cfe0f1;font-size:12px}
+#side{position:absolute;right:12px;top:56px;bottom:34px;width:330px;z-index:800;display:flex;flex-direction:column;overflow:hidden}
+#side[hidden]{display:none}
+#side header{padding:10px 14px 8px;border-bottom:1px solid var(--line)}
+#side header b{font:700 15px "Saira Semi Condensed",sans-serif}
+#side header span{display:block;color:var(--mute);font-size:12px}
+#list{overflow:auto;flex:1;scrollbar-width:thin;scrollbar-color:#2c4a6b transparent}
+.row{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid rgba(39,64,92,.6);padding:9px 14px}
+.row:hover,.row:focus-visible{background:#10294780;outline:none}
+.row .t{display:block;font-weight:600;font-size:13px;line-height:1.3}
+.row .m{display:flex;justify-content:space-between;gap:10px;color:var(--mute);font-size:12px;margin-top:2px}
+.row .m b{color:var(--amber-hi);font-weight:700}
+#card{overflow:auto;flex:1;padding:12px 14px 14px;scrollbar-width:thin;scrollbar-color:#2c4a6b transparent}
+#card[hidden],#list[hidden],#side header[hidden]{display:none}
+.k{font:700 11px "Saira Semi Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.k.lit{color:var(--amber)} .k.work{color:var(--work)}
+#card h2{margin:4px 0 10px;font:700 16.5px/1.25 "Saira Semi Condensed","Public Sans",sans-serif}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 12px;font-size:13px}
+dt{color:var(--mute);white-space:nowrap}
+dd{margin:0}
+dd small{display:block;color:var(--mute);font-size:11.5px}
+dd b.amt{color:var(--amber-hi)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.acts .btn{box-shadow:none}
+.acts .go{background:#ffb000;border-color:#ffb000;color:#1a1200}
+.acts .go:hover{background:#ffc437}
+a.ext{color:#9fd0ff;font-weight:600;text-decoration:none}
+a.ext:hover{text-decoration:underline}
+.note{margin-top:12px;color:var(--mute);font-size:11.5px;line-height:1.4}
+/* tooltip */
+.leaflet-tooltip.tip{background:rgba(8,22,38,.96);border:1px solid #35557a;color:var(--ink);border-radius:8px;box-shadow:0 8px 26px rgba(0,0,0,.55);padding:8px 10px;font-size:12.5px;line-height:1.4;white-space:normal;width:270px}
+.leaflet-tooltip.tip::before{display:none}
+.tip .tt{font-weight:700;font-size:13px;line-height:1.25;margin:2px 0 4px}
+.tip .tr{color:#c6d6e6}
+.tip .tr b{color:#fff;font-weight:600}
+.tip .ta{color:var(--amber-hi);font-weight:700}
+.tip .th{color:var(--mute);font-size:11px;margin-top:4px}
+#fail{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;color:var(--mute);z-index:900}
+#fail[hidden]{display:none}
+@media(max-width:820px){
+  #side{left:12px;right:12px;top:auto;bottom:34px;width:auto;max-height:52%}
+  #legend{display:none}
+  #top p{display:none}
+}
+@media(prefers-reduced-motion:reduce){.beacon i::after{animation:none}}
+.side-on .leaflet-bottom.leaflet-right{right:346px}
+@media(max-width:820px){.side-on .leaflet-bottom.leaflet-right{right:0;bottom:54%}}
+</style>
+</head>
+<body>
+<div id="app" class="far">
+  <div id="map" role="application" aria-label="Map of roads with let contracts"></div>
+  <div id="top" class="chip"><h1 id="ttl"></h1><p id="sub"></p><div id="where">Point at a district or a road.</div></div>
+  <div id="btns"><button class="btn" id="bList" aria-pressed="false">Lighting jobs</button><button class="btn" id="bHome">Whole state</button><button class="btn" id="bFull">Full screen</button></div>
+  <div id="legend" class="chip">
+    <label><input type="checkbox" id="cLit" checked><span class="sw lit"></span><span id="lLit"></span></label>
+    <label><input type="checkbox" id="cWork" checked><span class="sw work"></span><span id="lWork"></span></label>
+    <label><input type="checkbox" id="cDist" checked><span class="sw dist"></span><span>District boundaries</span></label>
+    <div id="mode"></div>
+    <p id="lnote"></p>
+  </div>
+  <aside id="side" class="chip" hidden>
+    <header id="shead"><b id="sttl"></b><span id="ssub"></span></header>
+    <div id="list"></div>
+    <div id="card" hidden></div>
+  </aside>
+  <div id="fail" hidden><div><b>The map could not load.</b><br>It needs an internet connection for its map library and imagery.</div></div>
+</div>
+<script type="application/json" id="payload">__ROADS_PAYLOAD__</script>
+<script>
+(function(){
+"use strict";
+var P=JSON.parse(document.getElementById("payload").textContent);
+var $=function(id){return document.getElementById(id)};
+var esc=function(s){return String(s==null?"":s).replace(/[&<>"]/g,function(m){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]})};
+var money=function(v){return "$"+Math.round(v).toLocaleString("en-US")};
+var short=function(v){return v>=1e9?"$"+(v/1e9).toFixed(2)+"B":v>=1e6?"$"+(v/1e6).toFixed(v>=1e7?1:2)+"M":v>=1e3?"$"+Math.round(v/1e3)+"K":"$"+Math.round(v)};
+/* GDOT writes descriptions and company names in capitals; show them in title case and keep route and trade abbreviations */
+var KEEP={SR:1,US:1,CR:1,CS:1,LED:1,ITS:1,CCTV:1,TIA:1,ADA:1,MLK:1,CSX:1,NS:1,NE:1,NW:1,SE:1,SW:1,II:1,III:1,IV:1,PODI:1,AWSC:1,HMA:1,GDOT:1,MARTA:1,HOV:1,HOT:1,EB:1,WB:1,NB:1,SB:1,RR:1,GA:1,FL:1,AL:1,SC:1,NC:1,TN:1,DMS:1,RRFB:1,PHB:1,CST:1};
+function counties(c){ c=String(c||""); if(/^all counties$/i.test(c)) return "All counties"; var a=c.split(/\s*,\s*/).filter(Boolean); return a.length>1?a.slice(0,-1).join(", ")+" and "+a[a.length-1]+" counties":c+" County"; }
+var SMALL={OF:1,ON:1,AT:1,AND:1,TO:1,THE:1,IN:1,FOR:1,FROM:1,WITH:1,OVER:1,BY:1,OR:1,A:1,AN:1};
+function tidy(s){ s=String(s||"").replace(/\s+/g," ").replace(/\s*\(E\)\s*$/,"").trim(); if(s!==s.toUpperCase()) return s;
+  return s.split(" ").map(function(w,i){ var core=w.replace(/[^A-Z0-9&'.\-\/]/g,""); var bare=core.replace(/[.,]/g,"");
+    if(/\d/.test(w)||/^I-/.test(w)) return w.split("/").map(function(p){ var b=p.replace(/[^A-Z]/g,""); return (KEEP[b]||/^I-\d/.test(p)||/\d/.test(p))?p:p.charAt(0)+p.slice(1).toLowerCase(); }).join("/");
+    if(KEEP[bare]) return w;
+    if(i>0&&SMALL[bare]) return w.toLowerCase();
+    return w.split(/([\-\/])/).map(function(p){ var b=p.replace(/[^A-Z]/g,""); if(KEEP[b]) return p; var k=p.search(/[A-Z]/); return k<0?p:p.slice(0,k+1)+p.slice(k+1).toLowerCase(); }).join(""); }).join(" "); }
+function dec(s){ var i=0,lat=0,lng=0,o=[],b,sh,r; while(i<s.length){ sh=0;r=0; do{b=s.charCodeAt(i++)-63; r|=(b&31)<<sh; sh+=5;}while(b>=32); lat+=(r&1)?~(r>>1):(r>>1);
+  sh=0;r=0; do{b=s.charCodeAt(i++)-63; r|=(b&31)<<sh; sh+=5;}while(b>=32); lng+=(r&1)?~(r>>1):(r>>1); o.push([lat/1e5,lng/1e5]); } return o; }
+function centroid(ring){ var A=0,cx=0,cy=0,n=ring.length,i,f; for(i=0;i<n;i++){ var p=ring[i],q=ring[(i+1)%n]; f=p[1]*q[0]-q[1]*p[0]; A+=f; cx+=(p[1]+q[1])*f; cy+=(p[0]+q[0])*f; } A*=.5; return A?[cy/(6*A),cx/(6*A)]:ring[0]; }
+function inRing(pt,ring){ var x=pt[1],y=pt[0],c=false,i,j; for(i=0,j=ring.length-1;i<ring.length;j=i++){ var xi=ring[i][1],yi=ring[i][0],xj=ring[j][1],yj=ring[j][0]; if(((yi>y)!==(yj>y))&&(x<(xj-xi)*(y-yi)/(yj-yi)+xi)) c=!c; } return c; }
+
+var lit=P.jobs.filter(function(j){return j.lit}), work=P.jobs.filter(function(j){return !j.lit});
+var litSum=lit.reduce(function(a,j){return a+j.lit.l2},0);
+$("ttl").textContent=P.state+" roadways";
+$("sub").textContent=lit.length+" lighting jobs glow. "+work.length+" other contracts let, "+P.span+".";
+$("lLit").textContent="Lighting jobs ("+lit.length+", "+short(litSum)+" of lighting)";
+$("lWork").textContent="Other let work ("+work.length+")";
+$("lnote").textContent=P.lineNote+(P.notDrawn?" "+P.notDrawn+" contracts for work at various locations statewide have no single road and are not drawn.":"");
+$("sttl").textContent=lit.length+" lighting jobs";
+$("ssub").textContent=short(litSum)+" of lighting identified, largest first";
+
+function boot(){
+  var L=window.L, B=P.bounds, home=[[B[0],B[1]],[B[2],B[3]]];
+  var map=L.map("map",{zoomControl:false,minZoom:6,maxZoom:19,zoomSnap:.25,zoomDelta:.5,wheelPxPerZoomLevel:90,maxBounds:[[B[0]-2.5,B[1]-4],[B[2]+2.5,B[3]+4]],maxBoundsViscosity:.6,attributionControl:true});
+  map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
+  L.control.zoom({position:"bottomright"}).addTo(map);
+  var panes={dist:340,net:360,work:410,glow:430,beacon:610,labels:620};
+  Object.keys(panes).forEach(function(k){ map.createPane(k).style.zIndex=panes[k]; }); map.getPane("labels").style.pointerEvents="none";
+  var svgNet=L.svg({pane:"net"}), svgDist=L.svg({pane:"dist"}), svgWork=L.svg({pane:"work"}), svgGlow=L.svg({pane:"glow"});
+
+  /* imagery: USGS cached tiles to level 16, USGS/USDA aerial photography on request closer in */
+  var img=L.tileLayer("https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}",{minZoom:10.5,maxZoom:19,maxNativeZoom:16,className:"sat",attribution:'Imagery: <a href="https://www.usgs.gov/programs/national-geospatial-program/national-map" target="_blank" rel="noopener">USGS The National Map</a>'}).addTo(map);
+  var Close=L.TileLayer.extend({getTileUrl:function(c){ var R=20037508.342789244,s=2*R/Math.pow(2,c.z),x0=-R+c.x*s,y1=R-c.y*s; return "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer/exportImage?bbox="+[x0,y1-s,x0+s,y1].join(",")+"&bboxSR=3857&imageSR=3857&size=256,256&format=jpg&f=image"; }});
+  var close=new Close("",{minZoom:16.5,maxZoom:19,className:"sat",crossOrigin:"anonymous",attribution:"Close-up: USGS and USDA aerial photography"}).addTo(map);
+  /* now and then the photo service returns part of a tile in false colour (magenta). Such a tile is hidden, and the cached imagery under it shows instead. */
+  var probe=document.createElement("canvas"); probe.width=probe.height=16; var pctx=probe.getContext("2d",{willReadFrequently:true});
+  close.on("tileload",function(e){ try{ pctx.drawImage(e.tile,0,0,16,16); var d=pctx.getImageData(0,0,16,16).data,bad=0,i; for(i=0;i<d.length;i+=4) if(d[i]-d[i+1]>45&&d[i+2]-d[i+1]>45) bad++; if(bad>12) e.tile.style.visibility="hidden"; }catch(err){} });
+
+  /* districts */
+  var dists=P.districts.map(function(d){ var rings=d.r.map(dec); var poly=L.polygon(rings,{renderer:svgDist,pane:"dist",color:"#78a9d8",weight:1.3,dashArray:"5 5",fillColor:d.color,fillOpacity:.12,interactive:false}).addTo(map);
+    var big=rings.reduce(function(a,r){return r.length>a.length?r:a},rings[0]); var c=centroid(big);
+    var lab=L.marker(c,{pane:"labels",interactive:false,keyboard:false,icon:L.divIcon({className:"dlabel",html:"District "+d.n+"<small>"+esc(d.name)+"</small>",iconSize:[120,28],iconAnchor:[60,14]})}).addTo(map);
+    return {d:d,rings:rings,poly:poly,lab:lab}; });
+  function districtAt(ll){ for(var i=0;i<dists.length;i++){ var D=dists[i]; for(var k=0;k<D.rings.length;k++) if(inRing([ll.lat,ll.lng],D.rings[k])) return D.d; } return null; }
+  function whereHtml(d){ if(!d) return "Point at a district or a road."; var n=lit.filter(function(j){return j.d===d.n}), s=n.reduce(function(a,j){return a+j.lit.l2},0);
+    return "<b>District "+d.n+" · "+esc(d.name)+"</b>"+(d.eng?" · "+esc(d.role||"District Engineer")+" <b>"+esc(d.eng)+"</b>":"")+" · "+(n.length?n.length+" lighting job"+(n.length===1?"":"s")+", "+short(s):"no lighting job in the record"); }
+  var lastD=null; map.on("mousemove",function(e){ var d=districtAt(e.latlng); if(d!==lastD){ lastD=d; $("where").innerHTML=whereHtml(d); } });
+
+  /* the state route network, drawn only while zoomed out */
+  var net=L.layerGroup().addTo(map);
+  P.routes.forEach(function(r){ var I=r.k==="I"; r.e.forEach(function(e){ L.polyline(dec(e),{renderer:svgNet,pane:"net",color:I?"#4d77a6":"#223f61",weight:I?2:1,opacity:I?.95:.9,interactive:false}).addTo(net); });
+    if(r.l&&r.at) L.marker(r.at,{pane:"labels",interactive:false,keyboard:false,icon:L.divIcon({className:"rlabel",html:esc(r.l),iconSize:null})}).addTo(net); });
+  (P.cities||[]).forEach(function(c){ L.marker([c[1],c[2]],{pane:"labels",interactive:false,keyboard:false,icon:L.divIcon({className:"clabel",html:esc(c[0]),iconSize:null,iconAnchor:[2,7]})}).addTo(net); });
+
+  /* contracts */
+  var gLit=L.layerGroup().addTo(map), gWork=L.layerGroup().addTo(map), byId={}, selected=null;
+  function tipHtml(j){ var D=P.districts.filter(function(d){return d.n===j.d})[0];
+    return '<div class="k '+(j.lit?"lit":"work")+'">'+(j.lit?"Lighting job":"Let contract")+'</div><div class="tt">'+esc(tidy(j.desc))+'</div>'+
+      '<div class="tr">'+esc(counties(j.county))+' · let <b>'+esc(j.let)+'</b></div>'+
+      (D?'<div class="tr">District '+D.n+" · "+esc(D.name)+(D.eng?' · <b>'+esc(D.eng)+'</b>':"")+'</div>':"")+
+      '<div class="tr">'+(j.aw==="awarded"?"Contractor":"Low bidder")+' <b>'+esc(j.low)+'</b></div>'+
+      (j.lit?'<div class="ta">'+money(j.lit.l2)+' of lighting</div>':'<div class="tr">'+money(j.amt)+' contract</div>')+'<div class="th">Click for details</div>'; }
+  function addJob(j){ var ll=j.e.map(dec), grp=j.lit?gLit:gWork, parts=[];
+    if(j.lit){ parts.push(L.polyline(ll,{renderer:svgGlow,pane:"glow",className:"halo",color:"#ffb000",weight:12,opacity:.3,interactive:false,lineCap:"round"}));
+      parts.push(L.polyline(ll,{renderer:svgGlow,pane:"glow",className:"core",color:"#ffe9a8",weight:3.2,opacity:1,interactive:false,lineCap:"round"})); }
+    else parts.push(L.polyline(ll,{renderer:svgWork,pane:"work",color:"#57b8ff",weight:2,opacity:.8,interactive:false,lineCap:"round"}));
+    var hit=L.polyline(ll,{renderer:j.lit?svgGlow:svgWork,pane:j.lit?"glow":"work",color:"#000",opacity:0,weight:j.lit?20:12}); parts.push(hit);
+    hit.bindTooltip(function(){return tipHtml(j)},{sticky:true,direction:"top",offset:[0,-10],className:"tip",opacity:1}); hit.on("click",function(){ select(j,false); });
+    if(j.lit){ var sz=Math.round(12+16*Math.min(1,Math.sqrt(j.lit.l2/4e6)));
+      var bk=L.marker(j.c,{pane:"beacon",keyboard:false,icon:L.divIcon({className:"beacon",html:"<i></i>",iconSize:[sz,sz],iconAnchor:[sz/2,sz/2]})});
+      bk.bindTooltip(function(){return tipHtml(j)},{direction:"top",offset:[0,-sz/2],className:"tip",opacity:1}); bk.on("click",function(){ select(j,true); }); parts.push(bk); }
+    parts.forEach(function(p){ p.addTo(grp); }); byId[j.id]={j:j,ll:ll,parts:parts}; }
+  work.forEach(addJob); lit.forEach(addJob);
+
+  /* selection, card and list */
+  var selLayer=L.layerGroup().addTo(map);
+  function row(dt,dd){ return dd?"<dt>"+dt+"</dt><dd>"+dd+"</dd>":""; }
+  function cardHtml(j){ var D=P.districts.filter(function(d){return d.n===j.d})[0], lt=j.lit;
+    var award=j.aw==="awarded"?"Awarded"+(lt&&lt.awardDate?" "+esc(lt.awardDate):""):j.aw==="rejected"?"Bids rejected":"Low bid; award not yet posted";
+    var h='<div class="k '+(lt?"lit":"work")+'">'+(lt?(lt.only?"Lighting-only job":"Lighting inside a larger job"):"Let contract")+'</div><h2>'+esc(tidy(j.desc))+'</h2><dl>'+
+      row("Where",esc(counties(j.county))+(j.mi?"<small>"+j.mi.toFixed(j.mi<10?1:0)+" miles on GDOT's project map</small>":""))+
+      row("Let",esc(j.let)+"<small>"+award+"</small>")+
+      row("District",D?"District "+D.n+" · "+esc(D.name)+(lt&&lt.area?"<small>"+esc(lt.area)+"</small>":""):"")+
+      row(D&&D.role?esc(D.role):"District Engineer",D&&D.eng?esc(D.eng)+"<small>"+esc(P.engNote)+"</small>":"")+
+      row(j.aw==="awarded"?"Contractor":"Low bidder",esc(j.low)+(j.nb?"<small>"+j.nb+" bidder"+(j.nb===1?"":"s")+"</small>":""))+
+      row("Contract",money(j.amt))+
+      (lt?row("Lighting",'<b class="amt">'+money(lt.l2)+"</b><small>"+Math.round(100*lt.l2/j.amt)+"% of the contract"+(lt.hw?" · hardware "+money(lt.hw):"")+"</small>"+((lt.lumN||lt.poleN)?"<small>"+[lt.lumN?Math.round(lt.lumN).toLocaleString("en-US")+" luminaires":"",lt.poleN?Math.round(lt.poleN).toLocaleString("en-US")+" poles and arms":""].filter(Boolean).join(" · ")+"</small>":"")):"")+
+      row("GDOT project",j.pi.map(function(p){return '<a class="ext" href="'+P.projectUrl+encodeURIComponent(p)+'" target="_blank" rel="noopener">'+esc(p)+" ↗</a>"}).join(" · ")+"<small>Opens GDOT's own project page</small>")+
+      '</dl><div class="acts"><button class="btn go" id="aZoom">Zoom to this road</button><button class="btn" id="aBack">'+(lt?"All lighting jobs":"Close")+'</button></div><p class="note">'+esc(P.lineNote)+"</p>";
+    return h; }
+  function hush(){ Object.keys(byId).forEach(function(k){ byId[k].parts.forEach(function(p){ if(p.closeTooltip) p.closeTooltip(); }); }); }
+  function select(j,fly){ selected=j; selLayer.clearLayers(); hush(); var rec=byId[j.id];
+    L.polyline(rec.ll,{renderer:svgGlow,pane:"glow",className:"sel-halo",color:"#ffffff",weight:j.lit?5:4,opacity:.95,interactive:false,lineCap:"round"}).addTo(selLayer);
+    $("side").hidden=false; $("app").classList.add("side-on"); $("list").hidden=true; $("shead").hidden=true; $("card").hidden=false; $("card").innerHTML=cardHtml(j); $("card").scrollTop=0; $("bList").setAttribute("aria-pressed","true");
+    $("aZoom").onclick=function(){ zoomTo(j); }; $("aBack").onclick=function(){ selLayer.clearLayers(); selected=null; if(j.lit) showList(); else closeSide(); };
+    if(fly) zoomTo(j); }
+  function zoomTo(j){ var b=j.b; map.flyToBounds([[b[0],b[1]],[b[2],b[3]]],{maxZoom:17,paddingTopLeft:[40,90],paddingBottomRight:[window.innerWidth>820&&!$("side").hidden?370:40,60],duration:1.4}); }
+  function showList(){ $("side").hidden=false; $("card").hidden=true; $("list").hidden=false; $("shead").hidden=false; $("bList").setAttribute("aria-pressed","true"); $("app").classList.add("side-on"); }
+  function closeSide(){ $("side").hidden=true; $("bList").setAttribute("aria-pressed","false"); $("app").classList.remove("side-on"); }
+  $("list").innerHTML=lit.slice().sort(function(a,b){return b.lit.l2-a.lit.l2}).map(function(j){ return '<button class="row" data-id="'+esc(j.id)+'"><span class="t">'+esc(tidy(j.desc))+'</span><span class="m"><span>'+esc(j.county)+" · District "+j.d+" · "+esc(j.let)+'</span><b>'+short(j.lit.l2)+"</b></span></button>"; }).join("");
+  $("list").addEventListener("click",function(e){ var b=e.target.closest(".row"); if(b&&byId[b.dataset.id]) select(byId[b.dataset.id].j,true); });
+  $("bList").onclick=function(){ if($("side").hidden) showList(); else { selLayer.clearLayers(); selected=null; closeSide(); } };
+  $("bHome").onclick=function(){ fitHome(true); };
+  $("bFull").onclick=function(){ try{ var host=window.frameElement&&window.frameElement.parentElement, doc=window.parent.document;
+      if(doc.fullscreenElement) doc.exitFullscreen(); else if(host&&host.requestFullscreen) host.requestFullscreen(); else if(host) host.classList.toggle("full"); }catch(err){ if(document.documentElement.requestFullscreen) document.documentElement.requestFullscreen(); } };
+  $("cLit").onchange=function(){ this.checked?gLit.addTo(map):map.removeLayer(gLit); };
+  $("cWork").onchange=function(){ this.checked?gWork.addTo(map):map.removeLayer(gWork); };
+  $("cDist").onchange=function(){ var on=this.checked; dists.forEach(function(D){ on?D.poly.addTo(map):map.removeLayer(D.poly); on?D.lab.addTo(map):map.removeLayer(D.lab); }); };
+
+  /* far view: the drawn road map. near view: imagery, with the network hidden so the photograph shows the road itself */
+  function mode(){ var z=map.getZoom(), near=z>=10.5, app=$("app"); app.classList.toggle("near",near); app.classList.toggle("far",!near); app.classList.toggle("near2",z>=12.5);
+    if(near){ if(map.hasLayer(net)) map.removeLayer(net); } else if(!map.hasLayer(net)) net.addTo(map);
+    dists.forEach(function(D){ D.poly.setStyle({fillOpacity:near?0:.12,opacity:near?.55:1}); });
+    if(z>=12.5) hush();
+    $("mode").textContent=near?(z>=16.5?"Close-up aerial photography. Tiles can take a moment.":"Satellite view. Zoom out for the road map."):"Road map. Zoom in on any road for the satellite view."; }
+  function fitHome(anim){ var side=!$("side").hidden&&window.innerWidth>820; map[anim?"flyToBounds":"fitBounds"](home,{paddingTopLeft:[20,window.innerWidth>820?70:60],paddingBottomRight:[side?350:20,30],duration:1.1}); }
+  if(window.innerWidth>1000) showList();
+  map.on("zoomend",mode); fitHome(false); mode();
+  window.addEventListener("resize",function(){ map.invalidateSize(); if(map.getZoom()<10.5&&!selected) fitHome(false); });
+  window.__roads={map:map,home:fitHome,select:function(id){ if(byId[id]) select(byId[id].j,true); },count:function(){ return {lit:lit.length,work:work.length,districts:dists.length,routes:P.routes.length}; }};
+}
+/* the map library, from either of two public CDNs, checked against a published hash */
+var SRC=[["https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css","https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"],["https://unpkg.com/leaflet@1.9.4/dist/leaflet.css","https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"]];
+var H={css:"sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H",js:"sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH"};
+function load(i){ if(i>=SRC.length){ $("fail").hidden=false; return; }
+  var c=document.createElement("link"); c.rel="stylesheet"; c.href=SRC[i][0]; c.integrity=H.css; c.crossOrigin="anonymous"; document.head.appendChild(c);
+  var s=document.createElement("script"); s.src=SRC[i][1]; s.integrity=H.js; s.crossOrigin="anonymous";
+  s.onload=function(){ try{ boot(); }catch(e){ $("fail").hidden=false; if(window.console) console.error(e); } }; s.onerror=function(){ c.remove(); s.remove(); load(i+1); }; document.head.appendChild(s); }
+load(0);
+})();
+</script>
+</body>
+</html>
