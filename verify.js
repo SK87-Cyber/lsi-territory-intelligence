@@ -381,7 +381,7 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
     const ov = MADE.map(e => e.innerHTML || "").find(h => /What is ahead, where lighting is named/.test(h)) || "";
     const lad = t.STATES.map(s => t.ladder(s.id).let).reduce((a, b) => a + b, 0);
     console.log(`altdel: ${Object.keys(A).length} states, ${nP} contracts, ${nL} name lighting; unresolved cites ${unresolved.length}; state panels ${panels}/8; Overview ${ov ? "rendered" : "MISSING"}; ahead ${t.ALTDEL_AHEAD.length}; ladder let total $${Math.round(lad).toLocaleString()}`);
-    if (!ok || unresolved.length || nP !== 67 || nL !== 16 || panels !== 8 || !ov || Math.round(lad) !== 88619739) { console.log("ALTDEL WRONG" + (unresolved.length ? " — unresolved: " + unresolved.slice(0, 6).join(", ") : "")); bidFail++; } }
+    if (!ok || unresolved.length || nP !== 67 || nL !== 16 || panels !== 8 || !ov || Math.round(lad) !== 88907226) { console.log("ALTDEL WRONG" + (unresolved.length ? " — unresolved: " + unresolved.slice(0, 6).join(", ") : "")); bidFail++; } }
   /* 8.1–8.3 — the brief: every state's brief and the territory brief render with no undefined/NaN/raw token; every tile carries a basis;
      the narrative names the agency, the let figure and the next letting; the walk order is territory then the eight states; the nav and
      every state head carry the Brief control. */
@@ -479,21 +479,21 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
     const acc = MADE.map(e => e.innerHTML || "").find(h => /What a threshold would do/.test(h)) || "";
     const rowsAll = t.STATES.flatMap(s => (t.YEAR[s.id] && t.YEAR[s.id].lighting) || []); const keep50 = rowsAll.filter(c => c.l2 >= 50000).length;
     console.log(`accuracy pass: ${nC} contracts in eight states, ${bad} without a re-adding splitHw; luminaires $${sub.luminaire.toFixed(0)} · poles $${sub.pole.toFixed(0)} · assemblies $${sub.assembly.toFixed(0)} · control $${sub.control.toFixed(0)}; table over ${rowsAll.length} contracts, $50k floor keeps ${keep50}; section ${acc.length} chars`);
-    if (nC !== 156 || bad || rowsAll.length !== 156 || keep50 !== 136 || !/id="accuracyPass"/.test(html) || !acc || !/keep · change · drop/.test(acc) || !/nothing is applied/.test(acc) || (acc.match(/<tr>/g) || []).length < 40) { console.log("ACCURACY PASS WRONG"); bidFail++; } }
+    if (nC !== 156 || bad || rowsAll.length !== 156 || keep50 !== 137 || !/id="accuracyPass"/.test(html) || !acc || !/keep · change · drop/.test(acc) || !/nothing is applied/.test(acc) || (acc.match(/<tr>/g) || []).length < 40) { console.log("ACCURACY PASS WRONG"); bidFail++; } }
   /* 3.18a — the roadmap tab is part of the product: ROADMAP_STATUS must name the build ROADMAP.md §0 names, its next item must be §0's next item,
      and the rendered tab must carry it (the tab had stopped at 3.10 while the file went on to 3.18). */
   { const R = t.ROADMAP_STATUS; let md = ""; try { md = require("fs").readFileSync(require("path").join(__dirname, "ROADMAP.md"), "utf8"); } catch (e) {}
-    const cur = md.match(/\*\*Current build\*\* \| `southeast-dot-lighting-intelligence-build-([0-9.]+[a-z]?)\.html`/);
+    const cur = md.match(/\*\*Current build\*\* \| `southeast-dot-lighting-intelligence-build-([0-9.]+[a-z]{0,2})\.html`/);
     const nextRow = (md.match(/\| \*\*Next milestone\*\* \|([^\n]*)/) || [])[1] || "";
     const staticTab = html.slice(html.indexOf('id="view-roadmap"'), html.indexOf("<script>"));
     const tab = staticTab + (MADE.map(e => e.innerHTML || "").find(h => /Where the roadmap stands/.test(h)) || "");
     const firstNext = R && R.next && R.next[0] ? R.next[0][0] : "";
     const key = firstNext.replace(/^\d+\.\d+\s+/, "").split(" ").slice(0, 3).join(" ").toLowerCase();
     console.log(`roadmap tab: status build ${R ? R.build : "MISSING"} vs ROADMAP.md ${cur ? cur[1] : "?"}; next "${firstNext}"; ${R ? R.delivered.length : 0} delivered listed; tab ${tab.length} chars`);
-    if (!R || !cur || R.build.replace(/[a-z]$/, "") !== cur[1].replace(/[a-z]$/, "")) { console.log("ROADMAP TAB OUT OF DATE — ROADMAP_STATUS.build must equal ROADMAP.md §0's current build"); bidFail++; }
+    if (!R || !cur || R.build.replace(/[a-z]{1,2}$/, "") !== cur[1].replace(/[a-z]{1,2}$/, "")) { console.log("ROADMAP TAB OUT OF DATE — ROADMAP_STATUS.build must equal ROADMAP.md §0's current build"); bidFail++; }
     if (!nextRow || !nextRow.toLowerCase().includes(key)) { console.log(`ROADMAP TAB OUT OF DATE — §0's next-milestone row does not mention "${key}"`); bidFail++; }
     if (!/id="roadmapStatus"/.test(staticTab) || !/Where the roadmap stands/.test(tab) || !tab.includes(R ? R.build : "\u0000") || /next: 3\.11 Arkansas/.test(tab)) { console.log("ROADMAP TAB DID NOT RENDER THE STATUS BLOCK"); bidFail++; }
-    const stamped = (tab.match(/[Bb]uild \d+\.\d+[a-z]?/g) || []).filter(x => /^Build/.test(x) && !x.replace(/[a-z]$/, "").endsWith(R.build.replace(/[a-z]$/, ""))); if (stamped.length) { console.log(`roadmap tab: ${stamped.length} "Build N.N" strings other than the current build — build.py stamps that form; history must say "build N.N"`); } }
+    const stamped = (tab.match(/[Bb]uild \d+\.\d+[a-z]{0,2}/g) || []).filter(x => /^Build/.test(x) && !x.replace(/[a-z]{1,2}$/, "").endsWith(R.build.replace(/[a-z]{1,2}$/, ""))); if (stamped.length) { console.log(`roadmap tab: ${stamped.length} "Build N.N" strings other than the current build — build.py stamps that form; history must say "build N.N"`); } }
   /* 3.18 — the pipeline layer filled for SC, TN, MS and AR: every PIPELINE state has a PM branch (renders a panel), AR is a measured zero. */
   { const exp = { TN: [16, 3], MS: [2, 2], SC: [3, 0], AR: [0, 0] };
     for (const id in exp) { const P = t.PIPELINE[id] || [], pure = P.filter(p => p.kind === "pure").length;
@@ -611,7 +611,14 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
   const A = t.YEAR.AL, have = {}; A.lighting.forEach(c => c.items.forEach(i => { const f = i.code.slice(0, 4); have[f] = (have[f] || 0) + 1; }));
   const fam = L.documents.AL.families, wrong = fam.filter(f => f.ruling === "in" ? have[f.fam] !== f.lines : f.ruling === "out" ? have[f.fam] : (have[f.fam] || 0) !== f.counted);
   const extra = Object.keys(have).filter(f => !fam.some(x => x.fam === f));
-  console.log(`Alabama document sweep (${L.documents.AL.swept}): ${fam.filter(f => f.ruling === "in").reduce((a, f) => a + f.lines, 0)} Section 750/751 lines printed and on record in ${fam.filter(f => f.ruling === "in").length} families, ${fam.filter(f => f.ruling === "out").length} families ruled out; document sweep pending for ${L.documentsPending.join(", ")}`);
+  console.log(`Alabama document sweep (${L.documents.AL.swept}): ${fam.filter(f => f.ruling === "in").reduce((a, f) => a + f.lines, 0)} Section 750/751 lines printed and on record in ${fam.filter(f => f.ruling === "in").length} families, ${fam.filter(f => f.ruling === "out").length} families ruled out; document sweep pending for ${L.documentsPending.join(", ") || "no state"}`);
+  /* 10.2aa document sweep beyond Alabama: every line the sweep ruled "add" is on its contract's record at the printed unit price; no ruled-out line is. */
+  const swept = Object.keys(L.documents).filter(st => st !== "AL" && L.documents[st].added), addBad = [];
+  for (const st of swept) { const D = L.documents[st]; for (const a of D.added) { const c = t.YEAR[st].lighting.find(x => x.id === a.id), it = c && c.items.find(i => i.line === a.line && i.code === a.code);
+      if (!it || Math.abs(it.prices[c.low] * it.qty - a.low) > 0.005) addBad.push(st + " " + a.id + " " + a.code); }
+    for (const o of (D.outLines || [])) { const c = t.YEAR[st].lighting.find(x => x.id === o.id); if (c && c.items.some(i => i.line === o.line && i.code === o.code)) addBad.push(st + " ruled out but on record " + o.id + " " + o.code); } }
+  console.log(`document sweep: ${Object.keys(L.documents).join(", ")} swept; lines added ${swept.map(st => st + " " + L.documents[st].added.length + " ($" + Math.round(L.documents[st].added.reduce((a, x) => a + x.low, 0)).toLocaleString() + ")").join(", ") || "none"}; each on record at the printed price`);
+  if (addBad.length) { console.log("DOCUMENT SWEEP WRONG", addBad.join("; ")); process.exit(1); }
   const typed = Object.keys(t.YEAR).filter(st => t.YEAR[st].callout && !(/\{lit\}/.test(t.YEAR[st].callout) && /\{l2\}/.test(t.YEAR[st].callout)));
   const left = Object.keys(t.YEAR).filter(st => t.YEAR[st].callout && /\{\w+\}/.test(t.fillRead(t.YEAR[st])));
   const al = t.readFigures(A); console.log(`read summaries: ${Object.keys(t.YEAR).filter(st => t.YEAR[st].callout).length} states filled from the record; Alabama ${al.lit} of ${al.read}, ${al.l2} identified, ${al.hw} hardware`);
