@@ -1,0 +1,159 @@
+{
+ "read": "2026-12-02",
+ "words": "LIGHTING|LUMINAIRE|HIGH ?MAST|ILLUMINAT|STREET ?LIGHT|LIGHT (POLE|STANDARD)",
+ "titles": [
+  {
+   "st": "GA",
+   "id": "B1CBA2502084-0",
+   "ruling": "open",
+   "reason": "Titled highway lighting upgrades, five lighting bidders, $2,302,500; no Section 680 line was read. Stated on the Georgia page. Needs the June 13, 2025 tabulation read again."
+  },
+  {
+   "st": "KY",
+   "id": "25-1027",
+   "ruling": "unread",
+   "reason": "Titled LIGHTING; one bidder, never in a Unit Bid Tabulation, so its class is UNKNOWN on the page."
+  },
+  {
+   "st": "KY",
+   "id": "26-4109",
+   "ruling": "open",
+   "reason": "Titled signs, lighting and signals ($90,500); read with no Section 716 line. To confirm against the March 26, 2026 tabulation."
+  }
+ ],
+ "documents": {
+  "AL": {
+   "swept": "13 Tabulations of Bids, Jul 25, 2025 to Aug 28, 2026, 246 contracts",
+   "families": [
+    {
+     "fam": "519A",
+     "lines": 2,
+     "ruling": "out",
+     "reason": "Section 519 bridge item: navigation lights for river traffic, bid as a lump sum; not roadway lighting."
+    },
+    {
+     "fam": "730N",
+     "lines": 19,
+     "ruling": "out",
+     "reason": "Section 730 traffic-signal item: the luminaire extension on a signal pole. It holds a light the contract does not buy."
+    },
+    {
+     "fam": "740K",
+     "lines": 1,
+     "ruling": "out",
+     "reason": "Section 740 traffic control: temporary work-zone lighting, removed when the job ends."
+    },
+    {
+     "fam": "750A",
+     "lines": 9,
+     "ruling": "in"
+    },
+    {
+     "fam": "750B",
+     "lines": 21,
+     "ruling": "in"
+    },
+    {
+     "fam": "750C",
+     "lines": 15,
+     "ruling": "in"
+    },
+    {
+     "fam": "750D",
+     "lines": 13,
+     "ruling": "in"
+    },
+    {
+     "fam": "750E",
+     "lines": 17,
+     "ruling": "in"
+    },
+    {
+     "fam": "750F",
+     "lines": 19,
+     "ruling": "in"
+    },
+    {
+     "fam": "750G",
+     "lines": 20,
+     "ruling": "in"
+    },
+    {
+     "fam": "750H",
+     "lines": 8,
+     "ruling": "in"
+    },
+    {
+     "fam": "750I",
+     "lines": 10,
+     "ruling": "in"
+    },
+    {
+     "fam": "750J",
+     "lines": 1,
+     "ruling": "in"
+    },
+    {
+     "fam": "750Z",
+     "lines": 2,
+     "ruling": "in"
+    },
+    {
+     "fam": "751D",
+     "lines": 2,
+     "ruling": "in"
+    },
+    {
+     "fam": "751G",
+     "lines": 1,
+     "ruling": "in"
+    },
+    {
+     "fam": "751I",
+     "lines": 1,
+     "ruling": "in"
+    },
+    {
+     "fam": "751J",
+     "lines": 8,
+     "ruling": "in"
+    },
+    {
+     "fam": "751K",
+     "lines": 2,
+     "ruling": "in"
+    },
+    {
+     "fam": "751L",
+     "lines": 14,
+     "ruling": "in"
+    },
+    {
+     "fam": "751M",
+     "lines": 3,
+     "ruling": "in"
+    },
+    {
+     "fam": "751N",
+     "lines": 1,
+     "ruling": "in"
+    },
+    {
+     "fam": "756A",
+     "lines": 35,
+     "counted": 18,
+     "ruling": "in beside a 750 or 751 item, otherwise listed as shared"
+    }
+   ]
+  }
+ },
+ "documentsPending": [
+  "NC",
+  "SC",
+  "GA",
+  "MS",
+  "TN",
+  "KY",
+  "AR"
+ ]
+}

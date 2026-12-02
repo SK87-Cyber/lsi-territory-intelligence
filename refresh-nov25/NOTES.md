@@ -137,3 +137,18 @@ To refresh: re-read both FRED tables, extend the month maps, and move `base` to 
 - Result: 412 of 469 drawn (389 in full, 23 in part); lighting 25 of 28. Not placed: 26-1117 (Warren, US 31W/KY 240 roundabout: no milepoints, item not on the plan map), 26-1126 and 26-1127 (I-75 rest area truck parking: no milepoints, items not on the plan map).
 - Rejected rather than drawn: 15 projects whose cut length did not agree with the printed distance; 23 bridge projects with no bridge number in the inventory and no plan line; 16 contracts printed with no single county ("VARIOUS").
 - Mississippi remains unmapped.
+
+## Build 10.2z, Dec 2, 2026: accuracy pass (scripts and data in accuracy-dec02/)
+- Alabama re-read. Fetch the thirteen tabulations (URLs are the AL tabulation sources in the template), `pdftotext -layout`, then
+  `python3 -I refresh-nov25/scripts/al_tab_parse.py txt/<l...>.txt parsed/<l...>.json` for each and
+  `python3 -I accuracy-dec02/scripts/al_reread_751.py parsed AL_YEAR.cur.json AL_YEAR.new.json accuracy-dec02/data/AL_reread_report.json`.
+  Gates: every contract re-adds to the printed Contract Total; quantity x unit = printed extension on every lighting line; a contract with no new line must reproduce its published row.
+- Parser fixes in al_tab_parse.py: item code "999 000" (Trainee Hours At 80 Cents Per Hour) and "Counties:" for multi-county contracts. Before the fix 17 contracts were skipped and 13 failed to add up, always by the trainee line.
+- Section 751 families: D infrastructure, K luminaire (hardware), G/I/J/L/M/N work. 751M lump sums are removal work, so "work", not the 750Z "lump" bucket.
+- 756A conduit beside a 750/751 item is counted (as in the year read). The Aug 28 emit skipped it; 20260828030 regains two lines.
+- Ruled out, with reasons in accuracy-dec02/data/sweep_ledger.json: 730N luminaire extension assembly (19 contracts, 5 with no lighting item at all), 740K temporary area lighting, 519A navigation lighting system.
+- `python3 -I accuracy-dec02/scripts/apply_template.py AL_YEAR.new.json AL_hist_new.json sweep.json` writes the template and the ledger. It is a one-time patch; it asserts on the old text.
+- `python3 -I accuracy-dec02/scripts/hist_line_check.py refresh-nov25/deltas/PRICE_HIST.json accuracy-dec02/data/hist_line_check.json ST=<dir> ...` is the line check for the older Pricing-only contracts.
+- verify.js constants moved: ladder let total 87974619 -> 88619739; $50k floor keeps 135 -> 136 (Tuscaloosa 20250725029 crossed $50,000).
+- Open: Georgia B1CBA2502084-0 needs the Jun 13, 2025 tabulation (Bid Express, sign-in). Kentucky 26-4109 to confirm against the Mar 26, 2026 Unit Bid Tabulations. Document-level sweeps for the other seven states. Other states' price histories were not re-run for contracts dropped by a failed add-up.
+- ALDOT had not posted tabulations for Sep 25 or Nov 6, 2026 as of Dec 2 (both addresses return 404).
