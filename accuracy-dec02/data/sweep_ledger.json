@@ -550,15 +550,62 @@
     }
    ],
    "unread": "The Nov 19, 2026 letting's tabulation is posted and not yet read; its 18 contracts are class UNKNOWN. 26-1133 (high-mast poles, luminaires, bases, control equipment) and 26-1521 (one pole base) carry the remaining lighting-named lines."
+  },
+  "MS": {
+   "swept": "195 per-contract tabulations, Aug 26, 2025 to Nov 24, 2026 (three contracts have none posted)",
+   "basis": "Restated from the sweep record of December 2, 2026 (project document ACCURACY-SWEEP-10.2ab-2026-12-02.md). The sweep's own output was lost with the session workspace before it could be published; this state was not swept again when the build was rebuilt.",
+   "linesNamed": 90,
+   "onRecord": 31,
+   "added": [],
+   "out": [
+    {
+     "lines": 57,
+     "reason": "barricade warning lights"
+    },
+    {
+     "lines": 2,
+     "reason": "temporary lighting assemblies"
+    }
+   ]
+  },
+  "SC": {
+   "swept": "278 certified Tabulations of Bids, every contract that has been read",
+   "basis": "Restated from the sweep record of December 2, 2026 (project document ACCURACY-SWEEP-10.2ab-2026-12-02.md). The sweep's own output was lost with the session workspace before it could be published; this state was not swept again when the build was rebuilt. The one added line was read again from SCDOT's certified tabulation for contract 2669121, which re-adds to both bidders' printed Contract Totals to the cent.",
+   "linesNamed": 39,
+   "onRecord": 29,
+   "added": [
+    {
+     "id": "2669121",
+     "line": "0970",
+     "code": "6888165",
+     "desc": "FURNISH & INSTALL SINGLE LUMINAIRE INCLDNG ARMS AND HARDWARE",
+     "qty": 2.0,
+     "low": 7320.0,
+     "doc": "2669121.pdf, page 22 of 31"
+    }
+   ],
+   "out": [
+    {
+     "lines": 6,
+     "reason": "light-duty turbidity barriers"
+    },
+    {
+     "lines": 2,
+     "reason": "a light on an overhead sign structure"
+    },
+    {
+     "lines": 1,
+     "reason": "an internally illuminated street-name sign"
+    }
+   ]
   }
  },
  "documentsPending": [
   "NC",
-  "SC",
-  "GA",
-  "MS"
+  "GA"
  ],
  "rules": [
-  "Removing or moving an existing light counts as lighting work only inside a contract that also builds or buys lighting. A contract whose only lighting-named line removes or transfers an existing light is not a lighting contract (Arkansas 090672; Tennessee CN261044, CN261057, CNZ267)."
+  "Removing or moving an existing light counts as lighting work only inside a contract that also builds or buys lighting. A contract whose only lighting-named line removes or transfers an existing light is not a lighting contract (Arkansas 090672; Tennessee CN261044, CN261057, CNZ267).",
+  "A luminaire on a signal pole counts when the contract buys the luminaire (South Carolina 6888165). It does not count when the contract buys only the arm that will hold one (Alabama 730N, Georgia 639-3014)."
  ]
 }

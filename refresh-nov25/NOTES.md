@@ -161,3 +161,8 @@ To refresh: re-read both FRED tables, extend the month maps, and move `base` to 
 - verify.js constants moved: ladder let total 88619739 -> 88907226; $50k floor keeps 136 -> 137 (Benton 090433 crossed $50,000). New gate: every line the ledger says was added is on record at the printed price, and no ruled-out line is.
 - Build numbers may carry two letters (build.py, verify.js).
 - This build was rebuilt after the first session's workspace was lost. Arkansas was swept again and matched. Tennessee and Kentucky are restated from the sweep record (tn.gov refuses requests from this environment). The first build's correction of the Tennessee Jan 9, 2026 Summary of Bids link was not recoverable and is open.
+
+## Build 10.2ab, Dec 2, 2026: document sweep, Mississippi, South Carolina
+- South Carolina: `python3 -I accuracy-dec02/scripts/apply_sweep.py SC accuracy-dec02/data/sc_sweep.json` adds line 0970 (6888165) to contract 2669121 and moves the contract into the lighting list. The line and both bidders' prices are from info2.scdot.org/bidtabs/BidTabsDocuments/2669121.pdf.
+- verify.js constants moved: ladder let total 88907226 -> 88914546; lighting contracts 156 -> 157; South Carolina lighting 13 -> 14; award queue 18 -> 19 (South Carolina 13 -> 14, every one apparent). Roadways: South Carolina lighting contracts drawn 11 -> 12 (2669121 was already on the map as a road job).
+- Rebuilt after the first session's workspace was lost. Mississippi and the South Carolina exclusions are restated from the sweep record, not run again.
