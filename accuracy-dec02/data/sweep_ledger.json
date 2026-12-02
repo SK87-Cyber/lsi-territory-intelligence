@@ -17,8 +17,8 @@
   {
    "st": "KY",
    "id": "26-4109",
-   "ruling": "open",
-   "reason": "Titled signs, lighting and signals ($90,500); read with no Section 716 line. To confirm against the March 26, 2026 tabulation."
+   "ruling": "out",
+   "reason": "Titled signs, lighting and signals ($90,500). The document sweep of December 2, 2026 found no lighting line in its tabulation; ruling restated from the sweep record."
   }
  ],
  "documents": {
@@ -145,15 +145,467 @@
      "ruling": "in beside a 750 or 751 item, otherwise listed as shared"
     }
    ]
+  },
+  "AR": {
+   "swept": "20 Bid Tabulation Summaries, Sep 17, 2025 to Nov 4, 2026, 230 of 231 jobs (061938 is not in the posted September 2026 tabulations)",
+   "basis": "Swept again from ARDOT's posted tabulations when the build was rebuilt (accuracy-dec02/scripts/doc_sweep.py); same lines found as the first sweep.",
+   "linesNamed": 116,
+   "added": [
+    {
+     "id": "090433",
+     "line": "0091",
+     "code": "904999",
+     "desc": "LED ROADWAY ILLUMINATION POLE (20,000 LUMENS, COBRA HEAD, SHOE BASE, 30’)",
+     "qty": 16.0,
+     "low": 117544.0,
+     "doc": "Nov-25-Bid-Tabs_AM.pdf"
+    },
+    {
+     "id": "061922",
+     "line": "0124",
+     "code": "905504",
+     "desc": "LED ROADWAY ILLUMINATION POLE (17,714 LUMENS, COBRA HEAD, T-BASE, 20')",
+     "qty": 3.0,
+     "low": 36572.46,
+     "doc": "Nov-26-Bid-Tabs_AM.pdf"
+    },
+    {
+     "id": "061922",
+     "line": "0125",
+     "code": "905505",
+     "desc": "LED ROADWAY ILLUMINATION POLE (16,800 LUMENS, COBRA HEAD, T-BASE, 30')",
+     "qty": 2.0,
+     "low": 28120.24,
+     "doc": "Nov-26-Bid-Tabs_AM.pdf"
+    },
+    {
+     "id": "061922",
+     "line": "0126",
+     "code": "905506",
+     "desc": "LED ROADWAY ILLUMINATION POLE (17,714 LUMENS, COBRA HEAD, T-BASE, 30')",
+     "qty": 7.0,
+     "low": 98422.59,
+     "doc": "Nov-26-Bid-Tabs_AM.pdf"
+    },
+    {
+     "id": "040746",
+     "line": "0163",
+     "code": "714732",
+     "desc": "SUBMERSIBLE LUMINAIRE (1,500 LUMENS, LED)",
+     "qty": 6.0,
+     "low": 6828.0,
+     "doc": "Oct-25-Bid-Tabs.pdf"
+    }
+   ],
+   "out": [
+    {
+     "lines": 53,
+     "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series"
+    },
+    {
+     "lines": 2,
+     "reason": "portable construction lighting, removed when the job ends"
+    },
+    {
+     "lines": 1,
+     "reason": "removal only, in a job that builds no lighting"
+    },
+    {
+     "lines": 1,
+     "reason": "metal grating for a high-mast service platform, structure and not a light"
+    },
+    {
+     "lines": 1,
+     "reason": "in-road crosswalk lighting system (Section 707), a pedestrian warning device"
+    }
+   ],
+   "outLines": [
+    {
+     "id": "030531",
+     "line": "0056",
+     "code": "604096"
+    },
+    {
+     "id": "061371",
+     "line": "0183",
+     "code": "714003"
+    },
+    {
+     "id": "061371",
+     "line": "0184",
+     "code": "714030"
+    },
+    {
+     "id": "061371",
+     "line": "0185",
+     "code": "714032"
+    },
+    {
+     "id": "061371",
+     "line": "0186",
+     "code": "714038"
+    },
+    {
+     "id": "061371",
+     "line": "0187",
+     "code": "714052"
+    },
+    {
+     "id": "061371",
+     "line": "0188",
+     "code": "714062"
+    },
+    {
+     "id": "100881",
+     "line": "0127",
+     "code": "714003"
+    },
+    {
+     "id": "100881",
+     "line": "0128",
+     "code": "714030"
+    },
+    {
+     "id": "100881",
+     "line": "0129",
+     "code": "714056"
+    },
+    {
+     "id": "100881",
+     "line": "0130",
+     "code": "714060"
+    },
+    {
+     "id": "100881",
+     "line": "0131",
+     "code": "714062"
+    },
+    {
+     "id": "100881",
+     "line": "0132",
+     "code": "714068"
+    },
+    {
+     "id": "100881",
+     "line": "0133",
+     "code": "714615"
+    },
+    {
+     "id": "101189",
+     "line": "0062",
+     "code": "714062"
+    },
+    {
+     "id": "101189",
+     "line": "0063",
+     "code": "714064"
+    },
+    {
+     "id": "101189",
+     "line": "0064",
+     "code": "714066"
+    },
+    {
+     "id": "090593",
+     "line": "0054",
+     "code": "714032"
+    },
+    {
+     "id": "090593",
+     "line": "0055",
+     "code": "714190"
+    },
+    {
+     "id": "090593",
+     "line": "0056",
+     "code": "714600"
+    },
+    {
+     "id": "090651",
+     "line": "0111",
+     "code": "714036"
+    },
+    {
+     "id": "090651",
+     "line": "0112",
+     "code": "714042"
+    },
+    {
+     "id": "090651",
+     "line": "0113",
+     "code": "714044"
+    },
+    {
+     "id": "090651",
+     "line": "0114",
+     "code": "714048"
+    },
+    {
+     "id": "090672",
+     "line": "0011",
+     "code": "202153"
+    },
+    {
+     "id": "040904",
+     "line": "0064",
+     "code": "604096"
+    },
+    {
+     "id": "040904",
+     "line": "0150",
+     "code": "714689"
+    },
+    {
+     "id": "061922",
+     "line": "0081",
+     "code": "707225"
+    },
+    {
+     "id": "061922",
+     "line": "0098",
+     "code": "714018"
+    },
+    {
+     "id": "061922",
+     "line": "0099",
+     "code": "714030"
+    },
+    {
+     "id": "061922",
+     "line": "0100",
+     "code": "714032"
+    },
+    {
+     "id": "061922",
+     "line": "0101",
+     "code": "714036"
+    },
+    {
+     "id": "061922",
+     "line": "0102",
+     "code": "714042"
+    },
+    {
+     "id": "101141",
+     "line": "0091",
+     "code": "714003"
+    },
+    {
+     "id": "101141",
+     "line": "0092",
+     "code": "714040"
+    },
+    {
+     "id": "101141",
+     "line": "0093",
+     "code": "714042"
+    },
+    {
+     "id": "101141",
+     "line": "0094",
+     "code": "714046"
+    },
+    {
+     "id": "101141",
+     "line": "0095",
+     "code": "714066"
+    },
+    {
+     "id": "040746",
+     "line": "0161",
+     "code": "714052"
+    },
+    {
+     "id": "061921",
+     "line": "0067",
+     "code": "714026"
+    },
+    {
+     "id": "061921",
+     "line": "0068",
+     "code": "714048"
+    },
+    {
+     "id": "012559",
+     "line": "0069",
+     "code": "714024"
+    },
+    {
+     "id": "012559",
+     "line": "0070",
+     "code": "714026"
+    },
+    {
+     "id": "012559",
+     "line": "0071",
+     "code": "714028"
+    },
+    {
+     "id": "012559",
+     "line": "0072",
+     "code": "714030"
+    },
+    {
+     "id": "061510",
+     "line": "0083",
+     "code": "714030"
+    },
+    {
+     "id": "061510",
+     "line": "0084",
+     "code": "714034"
+    },
+    {
+     "id": "061510",
+     "line": "0085",
+     "code": "714044"
+    },
+    {
+     "id": "061510",
+     "line": "0086",
+     "code": "714046"
+    },
+    {
+     "id": "061510",
+     "line": "0087",
+     "code": "714054"
+    },
+    {
+     "id": "061510",
+     "line": "0089",
+     "code": "714912"
+    },
+    {
+     "id": "040889",
+     "line": "0106",
+     "code": "714018"
+    },
+    {
+     "id": "040889",
+     "line": "0107",
+     "code": "714024"
+    },
+    {
+     "id": "040889",
+     "line": "0108",
+     "code": "714034"
+    },
+    {
+     "id": "040889",
+     "line": "0109",
+     "code": "714036"
+    },
+    {
+     "id": "040889",
+     "line": "0110",
+     "code": "714044"
+    },
+    {
+     "id": "040889",
+     "line": "0111",
+     "code": "714050"
+    },
+    {
+     "id": "040889",
+     "line": "0112",
+     "code": "714054"
+    }
+   ]
+  },
+  "TN": {
+   "swept": "12 Summaries of Bids, Aug 15, 2025 to Nov 6, 2026, 424 of 439 contracts (the other 15 were never tabulated)",
+   "basis": "Restated from the sweep record of December 2, 2026 (project document ACCURACY-SWEEP-10.2aa-2026-12-02.md). The sweep's own output was lost with the session workspace before it could be published; this state was not swept again when the build was rebuilt.",
+   "linesNamed": 297,
+   "onRecord": 118,
+   "added": [],
+   "out": [
+    {
+     "lines": 172,
+     "reason": "barricade warning lights"
+    },
+    {
+     "lines": 4,
+     "reason": "transfer of an existing utility light to a new pole, in three contracts that build no lighting (CN261044, CN261057, CNZ267)"
+    },
+    {
+     "lines": 2,
+     "reason": "overhead guy, light construction (light-duty)"
+    },
+    {
+     "lines": 1,
+     "reason": "removal of a sign that has lights"
+    }
+   ]
+  },
+  "KY": {
+   "swept": "15 Bid Tabs of Awarded Projects, Sep 25, 2025 to Nov 19, 2026, 440 of 469 contracts",
+   "basis": "Restated from the sweep record of December 2, 2026 (project document ACCURACY-SWEEP-10.2aa-2026-12-02.md). The sweep's own output was lost with the session workspace before it could be published; this state was not swept again when the build was rebuilt.",
+   "linesNamed": 168,
+   "onRecord": 159,
+   "added": [],
+   "out": [
+    {
+     "lines": 1,
+     "reason": "26-1522: a lighting regulator on an airport approach-light replacement"
+    }
+   ],
+   "unread": "The Nov 19, 2026 letting's tabulation is posted and not yet read; its 18 contracts are class UNKNOWN. 26-1133 (high-mast poles, luminaires, bases, control equipment) and 26-1521 (one pole base) carry the remaining lighting-named lines."
+  },
+  "MS": {
+   "swept": "195 per-contract tabulations, Aug 26, 2025 to Nov 24, 2026 (three contracts have none posted)",
+   "basis": "Restated from the sweep record of December 2, 2026 (project document ACCURACY-SWEEP-10.2ab-2026-12-02.md). The sweep's own output was lost with the session workspace before it could be published; this state was not swept again when the build was rebuilt.",
+   "linesNamed": 90,
+   "onRecord": 31,
+   "added": [],
+   "out": [
+    {
+     "lines": 57,
+     "reason": "barricade warning lights"
+    },
+    {
+     "lines": 2,
+     "reason": "temporary lighting assemblies"
+    }
+   ]
+  },
+  "SC": {
+   "swept": "278 certified Tabulations of Bids, every contract that has been read",
+   "basis": "Restated from the sweep record of December 2, 2026 (project document ACCURACY-SWEEP-10.2ab-2026-12-02.md). The sweep's own output was lost with the session workspace before it could be published; this state was not swept again when the build was rebuilt. The one added line was read again from SCDOT's certified tabulation for contract 2669121, which re-adds to both bidders' printed Contract Totals to the cent.",
+   "linesNamed": 39,
+   "onRecord": 29,
+   "added": [
+    {
+     "id": "2669121",
+     "line": "0970",
+     "code": "6888165",
+     "desc": "FURNISH & INSTALL SINGLE LUMINAIRE INCLDNG ARMS AND HARDWARE",
+     "qty": 2.0,
+     "low": 7320.0,
+     "doc": "2669121.pdf, page 22 of 31"
+    }
+   ],
+   "out": [
+    {
+     "lines": 6,
+     "reason": "light-duty turbidity barriers"
+    },
+    {
+     "lines": 2,
+     "reason": "a light on an overhead sign structure"
+    },
+    {
+     "lines": 1,
+     "reason": "an internally illuminated street-name sign"
+    }
+   ]
   }
  },
  "documentsPending": [
   "NC",
-  "SC",
-  "GA",
-  "MS",
-  "TN",
-  "KY",
-  "AR"
+  "GA"
+ ],
+ "rules": [
+  "Removing or moving an existing light counts as lighting work only inside a contract that also builds or buys lighting. A contract whose only lighting-named line removes or transfers an existing light is not a lighting contract (Arkansas 090672; Tennessee CN261044, CN261057, CNZ267).",
+  "A luminaire on a signal pole counts when the contract buys the luminaire (South Carolina 6888165). It does not count when the contract buys only the arm that will hold one (Alabama 730N, Georgia 639-3014)."
  ]
 }

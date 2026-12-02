@@ -1,0 +1,1009 @@
+{
+ "add": [
+  {
+   "job": "090433",
+   "line": "0091",
+   "code": "904999",
+   "desc": "LED ROADWAY ILLUMINATION POLE (20,000 LUMENS, COBRA HEAD, SHOE BASE, 30’)",
+   "qty": 16.0,
+   "unit": "EACH",
+   "prices": {
+    "GRANT GARRETT EXCAVATING, INC.": 7346.5,
+    "APAC-CENTRAL, INC.": 9150.0,
+    "EMERY SAPP & SONS, INC.": 10122.17,
+    "ROBINSON CONSTRUCTION, LLC": 11255.0
+   },
+   "ruling": "ADD",
+   "reason": "",
+   "doc": "Nov-25-Bid-Tabs_AM.txt"
+  },
+  {
+   "job": "061922",
+   "line": "0124",
+   "code": "905504",
+   "desc": "LED ROADWAY ILLUMINATION POLE (17,714 LUMENS, COBRA HEAD, T-BASE, 20')",
+   "qty": 3.0,
+   "unit": "EACH",
+   "prices": {
+    "TI-ZACK CONCRETE, LLC": 12190.82,
+    "REDSTONE CONSTRUCTION GROUP, LLC": 13200.0
+   },
+   "ruling": "ADD",
+   "reason": "",
+   "doc": "Nov-26-Bid-Tabs_AM.txt"
+  },
+  {
+   "job": "061922",
+   "line": "0125",
+   "code": "905505",
+   "desc": "LED ROADWAY ILLUMINATION POLE (16,800 LUMENS, COBRA HEAD, T-BASE, 30')",
+   "qty": 2.0,
+   "unit": "EACH",
+   "prices": {
+    "TI-ZACK CONCRETE, LLC": 14060.12,
+    "REDSTONE CONSTRUCTION GROUP, LLC": 15100.0
+   },
+   "ruling": "ADD",
+   "reason": "",
+   "doc": "Nov-26-Bid-Tabs_AM.txt"
+  },
+  {
+   "job": "061922",
+   "line": "0126",
+   "code": "905506",
+   "desc": "LED ROADWAY ILLUMINATION POLE (17,714 LUMENS, COBRA HEAD, T-BASE, 30')",
+   "qty": 7.0,
+   "unit": "EACH",
+   "prices": {
+    "TI-ZACK CONCRETE, LLC": 14060.37,
+    "REDSTONE CONSTRUCTION GROUP, LLC": 15100.0
+   },
+   "ruling": "ADD",
+   "reason": "",
+   "doc": "Nov-26-Bid-Tabs_AM.txt"
+  },
+  {
+   "job": "040746",
+   "line": "0163",
+   "code": "714732",
+   "desc": "SUBMERSIBLE LUMINAIRE (1,500 LUMENS, LED)",
+   "qty": 6.0,
+   "unit": "EACH",
+   "prices": {
+    "APAC-CENTRAL, INC.": 1138.0,
+    "CROSSLAND CONSTRUCTION CO., INC.": 1154.0,
+    "EMERY SAPP & SONS, INC.": 2430.9
+   },
+   "ruling": "ADD",
+   "reason": "",
+   "doc": "Oct-25-Bid-Tabs.txt"
+  }
+ ],
+ "out": [
+  {
+   "job": "030531",
+   "line": "0056",
+   "code": "604096",
+   "desc": "PORTABLE CONSTRUCTION LIGHTING",
+   "qty": 1456.0,
+   "unit": "DAY",
+   "prices": {
+    "MCGEORGE CONTRACTING CO., INC.": 60.55,
+    "GRANT GARRETT EXCAVATING, INC.": 44.3,
+    "CAPITAL PAVING & CONSTRUCTION, LLC": 122.54,
+    "REDSTONE CONSTRUCTION GROUP, INC.": 160.0,
+    "ROBINSON CONSTRUCTION, LLC": 52.0,
+    "WL BASS CONSTRUCTION, INC.": 50.0
+   },
+   "ruling": "out",
+   "reason": "portable construction lighting, removed when the job ends",
+   "doc": "Aug-26-Bid-Tabs.txt"
+  },
+  {
+   "job": "061371",
+   "line": "0183",
+   "code": "714003",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (0')",
+   "qty": 2.0,
+   "unit": "EACH",
+   "prices": {
+    "WEAVER-BAILEY CONTRACTORS, INC.": 14035.47,
+    "MCMILLEN, INC.": 13500.0,
+    "WEBBER, LLC": 13900.0,
+    "MCGEORGE CONTRACTING CO., INC.": 13367.11
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Jan-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "061371",
+   "line": "0184",
+   "code": "714030",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (30')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "WEAVER-BAILEY CONTRACTORS, INC.": 29135.81,
+    "MCMILLEN, INC.": 28000.0,
+    "WEBBER, LLC": 28850.0,
+    "MCGEORGE CONTRACTING CO., INC.": 27748.39
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Jan-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "061371",
+   "line": "0185",
+   "code": "714032",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (32')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "WEAVER-BAILEY CONTRACTORS, INC.": 29583.55,
+    "MCMILLEN, INC.": 29000.0,
+    "WEBBER, LLC": 29290.0,
+    "MCGEORGE CONTRACTING CO., INC.": 28174.81
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Jan-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "061371",
+   "line": "0186",
+   "code": "714038",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (38')",
+   "qty": 3.0,
+   "unit": "EACH",
+   "prices": {
+    "WEAVER-BAILEY CONTRACTORS, INC.": 32618.31,
+    "MCMILLEN, INC.": 32000.0,
+    "WEBBER, LLC": 32300.0,
+    "MCGEORGE CONTRACTING CO., INC.": 31065.06
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Jan-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "061371",
+   "line": "0187",
+   "code": "714052",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (52')",
+   "qty": 2.0,
+   "unit": "EACH",
+   "prices": {
+    "WEAVER-BAILEY CONTRACTORS, INC.": 46897.24,
+    "MCMILLEN, INC.": 48000.0,
+    "WEBBER, LLC": 46440.0,
+    "MCGEORGE CONTRACTING CO., INC.": 44664.04
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Jan-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "061371",
+   "line": "0188",
+   "code": "714062",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (62')",
+   "qty": 2.0,
+   "unit": "EACH",
+   "prices": {
+    "WEAVER-BAILEY CONTRACTORS, INC.": 52567.49,
+    "MCMILLEN, INC.": 55000.0,
+    "WEBBER, LLC": 52100.0,
+    "MCGEORGE CONTRACTING CO., INC.": 50064.27
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Jan-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "100881",
+   "line": "0127",
+   "code": "714003",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (0')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "ROGERS GROUP, INC.": 23500.0,
+    "WHITE RIVER MATERIALS, INC.": 16400.0,
+    "DELTA ASPHALT OF ARKANSAS, INC.": 16400.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Jan-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "100881",
+   "line": "0128",
+   "code": "714030",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (30')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "ROGERS GROUP, INC.": 42000.0,
+    "WHITE RIVER MATERIALS, INC.": 24640.0,
+    "DELTA ASPHALT OF ARKANSAS, INC.": 24640.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Jan-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "100881",
+   "line": "0129",
+   "code": "714056",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (56')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "ROGERS GROUP, INC.": 49000.0,
+    "WHITE RIVER MATERIALS, INC.": 40460.0,
+    "DELTA ASPHALT OF ARKANSAS, INC.": 40460.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Jan-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "100881",
+   "line": "0130",
+   "code": "714060",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (60')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "ROGERS GROUP, INC.": 51000.0,
+    "WHITE RIVER MATERIALS, INC.": 46340.0,
+    "DELTA ASPHALT OF ARKANSAS, INC.": 46340.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Jan-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "100881",
+   "line": "0131",
+   "code": "714062",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (62')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "ROGERS GROUP, INC.": 53000.0,
+    "WHITE RIVER MATERIALS, INC.": 48502.5,
+    "DELTA ASPHALT OF ARKANSAS, INC.": 48502.5
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Jan-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "100881",
+   "line": "0132",
+   "code": "714068",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (68')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "ROGERS GROUP, INC.": 59000.0,
+    "WHITE RIVER MATERIALS, INC.": 53070.0,
+    "DELTA ASPHALT OF ARKANSAS, INC.": 53070.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Jan-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "100881",
+   "line": "0133",
+   "code": "714615",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (34'-42')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "ROGERS GROUP, INC.": 55000.0,
+    "WHITE RIVER MATERIALS, INC.": 51280.0,
+    "DELTA ASPHALT OF ARKANSAS, INC.": 51280.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Jan-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "101189",
+   "line": "0062",
+   "code": "714062",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (62')",
+   "qty": 2.0,
+   "unit": "EACH",
+   "prices": {
+    "WHITE RIVER MATERIALS, INC.": 44000.0,
+    "ROGERS GROUP, INC.": 55000.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Jun-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "101189",
+   "line": "0063",
+   "code": "714064",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (64')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "WHITE RIVER MATERIALS, INC.": 48000.0,
+    "ROGERS GROUP, INC.": 60000.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Jun-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "101189",
+   "line": "0064",
+   "code": "714066",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (66')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "WHITE RIVER MATERIALS, INC.": 50000.0,
+    "ROGERS GROUP, INC.": 62000.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Jun-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "090593",
+   "line": "0054",
+   "code": "714032",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (32')",
+   "qty": 2.0,
+   "unit": "EACH",
+   "prices": {
+    "CROUSE CONSTRUCTION CO.": 31450.0,
+    "L. E. DAVIS CONSTRUCTION, INC.": 31500.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Mar-26-Bid-Tabs_AM.txt"
+  },
+  {
+   "job": "090593",
+   "line": "0055",
+   "code": "714190",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (32'-32')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "CROUSE CONSTRUCTION CO.": 43500.0,
+    "L. E. DAVIS CONSTRUCTION, INC.": 43500.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Mar-26-Bid-Tabs_AM.txt"
+  },
+  {
+   "job": "090593",
+   "line": "0056",
+   "code": "714600",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (32'-36')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "CROUSE CONSTRUCTION CO.": 43830.0,
+    "L. E. DAVIS CONSTRUCTION, INC.": 44000.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Mar-26-Bid-Tabs_AM.txt"
+  },
+  {
+   "job": "090651",
+   "line": "0111",
+   "code": "714036",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (36')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "GRANT GARRETT EXCAVATING, INC.": 48579.0,
+    "APAC-CENTRAL, INC.": 40317.0,
+    "HARRIS UNITED, LLC": 36971.0,
+    "ROBINSON CONSTRUCTION, LLC": 51300.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Nov-25-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "090651",
+   "line": "0112",
+   "code": "714042",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (42')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "GRANT GARRETT EXCAVATING, INC.": 53692.0,
+    "APAC-CENTRAL, INC.": 44561.0,
+    "HARRIS UNITED, LLC": 41338.0,
+    "ROBINSON CONSTRUCTION, LLC": 56700.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Nov-25-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "090651",
+   "line": "0113",
+   "code": "714044",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (44')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "GRANT GARRETT EXCAVATING, INC.": 56249.0,
+    "APAC-CENTRAL, INC.": 46683.0,
+    "HARRIS UNITED, LLC": 41525.0,
+    "ROBINSON CONSTRUCTION, LLC": 59400.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Nov-25-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "090651",
+   "line": "0114",
+   "code": "714048",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (48')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "GRANT GARRETT EXCAVATING, INC.": 61363.0,
+    "APAC-CENTRAL, INC.": 50927.0,
+    "HARRIS UNITED, LLC": 44968.0,
+    "ROBINSON CONSTRUCTION, LLC": 64800.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Nov-25-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "090672",
+   "line": "0011",
+   "code": "202153",
+   "desc": "202 - REMOVAL AND DISPOSAL OF LUMINAIRE POLE AND FOUNDATION",
+   "qty": 3.0,
+   "unit": "EACH",
+   "prices": {
+    "CROUSE CONSTRUCTION CO.": 1500.0,
+    "L. E. DAVIS CONSTRUCTION, INC.": 1000.0,
+    "WEST PLAINS BR. & GRADING, LLC": 750.0,
+    "GRAYLEE CONSTRUCTION & DEMOLITION, LLC": 2100.0,
+    "MOBLEY CONTRACTORS, INC.": 1636.44,
+    "ROBERTSON CONTRACTORS, INC.": 1500.0
+   },
+   "ruling": "out",
+   "reason": "removal only, in a job that builds no lighting",
+   "doc": "Nov-25-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "040904",
+   "line": "0064",
+   "code": "604096",
+   "desc": "PORTABLE CONSTRUCTION LIGHTING",
+   "qty": 90.0,
+   "unit": "DAY",
+   "prices": {
+    "CROSSLAND CONSTRUCTION CO., INC.": 87.0,
+    "EMERY SAPP & SONS, INC.": 85.55,
+    "MCGEORGE CONTRACTING CO., INC.": 80.0,
+    "WEAVER-BAILEY CONTRACTORS, INC.": 86.87
+   },
+   "ruling": "out",
+   "reason": "portable construction lighting, removed when the job ends",
+   "doc": "Nov-26-Bid-Tabs_AM.txt"
+  },
+  {
+   "job": "040904",
+   "line": "0150",
+   "code": "714689",
+   "desc": "METAL GRATING FOR PLATFORM",
+   "qty": 886.2,
+   "unit": "SQFT",
+   "prices": {
+    "CROSSLAND CONSTRUCTION CO., INC.": 70.52,
+    "EMERY SAPP & SONS, INC.": 69.5,
+    "MCGEORGE CONTRACTING CO., INC.": 65.0,
+    "WEAVER-BAILEY CONTRACTORS, INC.": 70.58
+   },
+   "ruling": "out",
+   "reason": "metal grating for a high-mast service platform, structure and not a light",
+   "doc": "Nov-26-Bid-Tabs_AM.txt"
+  },
+  {
+   "job": "061922",
+   "line": "0081",
+   "code": "707225",
+   "desc": "IN-ROAD LIGHTING SYSTEM",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "TI-ZACK CONCRETE, LLC": 61232.6,
+    "REDSTONE CONSTRUCTION GROUP, LLC": 55500.0
+   },
+   "ruling": "out",
+   "reason": "in-road crosswalk lighting system (Section 707), a pedestrian warning device",
+   "doc": "Nov-26-Bid-Tabs_AM.txt"
+  },
+  {
+   "job": "061922",
+   "line": "0098",
+   "code": "714018",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (18')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "TI-ZACK CONCRETE, LLC": 32851.94,
+    "REDSTONE CONSTRUCTION GROUP, LLC": 55000.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Nov-26-Bid-Tabs_AM.txt"
+  },
+  {
+   "job": "061922",
+   "line": "0099",
+   "code": "714030",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (30')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "TI-ZACK CONCRETE, LLC": 31954.18,
+    "REDSTONE CONSTRUCTION GROUP, LLC": 60000.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Nov-26-Bid-Tabs_AM.txt"
+  },
+  {
+   "job": "061922",
+   "line": "0100",
+   "code": "714032",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (32')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "TI-ZACK CONCRETE, LLC": 34047.2,
+    "REDSTONE CONSTRUCTION GROUP, LLC": 61000.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Nov-26-Bid-Tabs_AM.txt"
+  },
+  {
+   "job": "061922",
+   "line": "0101",
+   "code": "714036",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (36')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "TI-ZACK CONCRETE, LLC": 41260.57,
+    "REDSTONE CONSTRUCTION GROUP, LLC": 62000.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Nov-26-Bid-Tabs_AM.txt"
+  },
+  {
+   "job": "061922",
+   "line": "0102",
+   "code": "714042",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (42')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "TI-ZACK CONCRETE, LLC": 42474.3,
+    "REDSTONE CONSTRUCTION GROUP, LLC": 65000.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Nov-26-Bid-Tabs_AM.txt"
+  },
+  {
+   "job": "101141",
+   "line": "0091",
+   "code": "714003",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (0')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "BLUFF CITY CONSTRUCTION CO., LLC": 23625.0,
+    "WHITE RIVER MATERIALS, INC.": 23042.61,
+    "DELTA ASPHALT OF ARKANSAS, INC.": 21500.0,
+    "RL PERSONS CONSTRUCTION, INC.": 31000.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Nov-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "101141",
+   "line": "0092",
+   "code": "714040",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (40')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "BLUFF CITY CONSTRUCTION CO., LLC": 36225.0,
+    "WHITE RIVER MATERIALS, INC.": 39956.01,
+    "DELTA ASPHALT OF ARKANSAS, INC.": 37500.0,
+    "RL PERSONS CONSTRUCTION, INC.": 54000.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Nov-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "101141",
+   "line": "0093",
+   "code": "714042",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (42')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "BLUFF CITY CONSTRUCTION CO., LLC": 48300.0,
+    "WHITE RIVER MATERIALS, INC.": 43330.98,
+    "DELTA ASPHALT OF ARKANSAS, INC.": 37750.0,
+    "RL PERSONS CONSTRUCTION, INC.": 58250.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Nov-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "101141",
+   "line": "0094",
+   "code": "714046",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (46')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "BLUFF CITY CONSTRUCTION CO., LLC": 48300.0,
+    "WHITE RIVER MATERIALS, INC.": 44437.25,
+    "DELTA ASPHALT OF ARKANSAS, INC.": 42250.0,
+    "RL PERSONS CONSTRUCTION, INC.": 59700.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Nov-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "101141",
+   "line": "0095",
+   "code": "714066",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (66')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "BLUFF CITY CONSTRUCTION CO., LLC": 62422.5,
+    "WHITE RIVER MATERIALS, INC.": 59911.64,
+    "DELTA ASPHALT OF ARKANSAS, INC.": 51270.0,
+    "RL PERSONS CONSTRUCTION, INC.": 80500.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Nov-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "040746",
+   "line": "0161",
+   "code": "714052",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (52')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "APAC-CENTRAL, INC.": 46033.0,
+    "CROSSLAND CONSTRUCTION CO., INC.": 46748.0,
+    "EMERY SAPP & SONS, INC.": 51048.67
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Oct-25-Bid-Tabs.txt"
+  },
+  {
+   "job": "061921",
+   "line": "0067",
+   "code": "714026",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (26')",
+   "qty": 2.0,
+   "unit": "EACH",
+   "prices": {
+    "TI-ZACK CONCRETE, LLC": 33825.0,
+    "INLINE, LLC": 25598.41,
+    "REDSTONE CONSTRUCTION GROUP, LLC": 35362.5
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Sep-26-Bid-Tabs_AM.txt"
+  },
+  {
+   "job": "061921",
+   "line": "0068",
+   "code": "714048",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (48')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "TI-ZACK CONCRETE, LLC": 39050.0,
+    "INLINE, LLC": 31945.95,
+    "REDSTONE CONSTRUCTION GROUP, LLC": 40825.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Sep-26-Bid-Tabs_AM.txt"
+  },
+  {
+   "job": "012559",
+   "line": "0069",
+   "code": "714024",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (24')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "SHELBY ELECTRIC COMPANY, INC.": 29650.0,
+    "TI-ZACK CONCRETE, LLC": 37096.17
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Sep-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "012559",
+   "line": "0070",
+   "code": "714026",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (26')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "SHELBY ELECTRIC COMPANY, INC.": 30000.0,
+    "TI-ZACK CONCRETE, LLC": 46892.97
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Sep-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "012559",
+   "line": "0071",
+   "code": "714028",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (28')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "SHELBY ELECTRIC COMPANY, INC.": 31000.0,
+    "TI-ZACK CONCRETE, LLC": 46573.77
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Sep-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "012559",
+   "line": "0072",
+   "code": "714030",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (30')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "SHELBY ELECTRIC COMPANY, INC.": 33500.0,
+    "TI-ZACK CONCRETE, LLC": 25459.77
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "Sep-26-Bid-Tabs_PM.txt"
+  },
+  {
+   "job": "061510",
+   "line": "0083",
+   "code": "714030",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (30')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "REDSTONE CONSTRUCTION GROUP, INC.": 32450.0,
+    "MCGEORGE CONTRACTING CO., INC.": 30379.75
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "September-25-BID-TABS_AM.txt"
+  },
+  {
+   "job": "061510",
+   "line": "0084",
+   "code": "714034",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (34')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "REDSTONE CONSTRUCTION GROUP, INC.": 33748.0,
+    "MCGEORGE CONTRACTING CO., INC.": 32405.06
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "September-25-BID-TABS_AM.txt"
+  },
+  {
+   "job": "061510",
+   "line": "0085",
+   "code": "714044",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (44')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "REDSTONE CONSTRUCTION GROUP, INC.": 40238.0,
+    "MCGEORGE CONTRACTING CO., INC.": 36455.7
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "September-25-BID-TABS_AM.txt"
+  },
+  {
+   "job": "061510",
+   "line": "0086",
+   "code": "714046",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (46')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "REDSTONE CONSTRUCTION GROUP, INC.": 41211.5,
+    "MCGEORGE CONTRACTING CO., INC.": 38481.01
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "September-25-BID-TABS_AM.txt"
+  },
+  {
+   "job": "061510",
+   "line": "0087",
+   "code": "714054",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (54')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "REDSTONE CONSTRUCTION GROUP, INC.": 45430.0,
+    "MCGEORGE CONTRACTING CO., INC.": 42531.65
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "September-25-BID-TABS_AM.txt"
+  },
+  {
+   "job": "061510",
+   "line": "0089",
+   "code": "714912",
+   "desc": "SPSS714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (8'-8')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "REDSTONE CONSTRUCTION GROUP, INC.": 35046.0,
+    "MCGEORGE CONTRACTING CO., INC.": 28354.43
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "September-25-BID-TABS_AM.txt"
+  },
+  {
+   "job": "040889",
+   "line": "0106",
+   "code": "714018",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (18')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "FORSGREN, INC.": 30450.0,
+    "ROBINSON CONSTRUCTION, LLC": 32000.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "September-25-BID-TABS_PM.txt"
+  },
+  {
+   "job": "040889",
+   "line": "0107",
+   "code": "714024",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (24')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "FORSGREN, INC.": 33600.0,
+    "ROBINSON CONSTRUCTION, LLC": 34000.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "September-25-BID-TABS_PM.txt"
+  },
+  {
+   "job": "040889",
+   "line": "0108",
+   "code": "714034",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (34')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "FORSGREN, INC.": 32550.0,
+    "ROBINSON CONSTRUCTION, LLC": 40000.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "September-25-BID-TABS_PM.txt"
+  },
+  {
+   "job": "040889",
+   "line": "0109",
+   "code": "714036",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (36')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "FORSGREN, INC.": 36750.0,
+    "ROBINSON CONSTRUCTION, LLC": 40000.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "September-25-BID-TABS_PM.txt"
+  },
+  {
+   "job": "040889",
+   "line": "0110",
+   "code": "714044",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (44')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "FORSGREN, INC.": 40950.0,
+    "ROBINSON CONSTRUCTION, LLC": 46800.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "September-25-BID-TABS_PM.txt"
+  },
+  {
+   "job": "040889",
+   "line": "0111",
+   "code": "714050",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (50')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "FORSGREN, INC.": 43050.0,
+    "ROBINSON CONSTRUCTION, LLC": 54500.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "September-25-BID-TABS_PM.txt"
+  },
+  {
+   "job": "040889",
+   "line": "0112",
+   "code": "714054",
+   "desc": "SS&714 - TRAFFIC SIGNAL MAST ARM AND POLE WITH FOUNDATION (54')",
+   "qty": 1.0,
+   "unit": "EACH",
+   "prices": {
+    "FORSGREN, INC.": 45150.0,
+    "ROBINSON CONSTRUCTION, LLC": 55500.0
+   },
+   "ruling": "out",
+   "reason": "traffic-signal mast arm and pole that ARDOT numbers in the 714 series",
+   "doc": "September-25-BID-TABS_PM.txt"
+  }
+ ],
+ "jobs": 230,
+ "of": 231,
+ "linesNamed": 116
+}
