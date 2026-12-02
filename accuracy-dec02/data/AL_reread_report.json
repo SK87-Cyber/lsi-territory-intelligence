@@ -1,0 +1,412 @@
+{
+ "contracts": 246,
+ "reconciled": 246,
+ "changed": [
+  {
+   "id": "20260424007",
+   "let": "Apr 24, 2026",
+   "county": "Butler",
+   "l2_old": 933319.2,
+   "l2_new": 954219.2,
+   "product_old": 661289.2,
+   "product_new": 661289.2,
+   "cls_old": "L2",
+   "cls_new": "L2",
+   "lumN_old": 28.0,
+   "lumN_new": 28.0,
+   "added": [
+    {
+     "line": "1540",
+     "code": "751J006",
+     "desc": "Remove Luminaire Pole Foundation, Concrete",
+     "qty": 38.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 275.0
+    },
+    {
+     "line": "1550",
+     "code": "751L025",
+     "desc": "Remove Roadway Luminaire Assembly",
+     "qty": 38.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 275.0
+    }
+   ]
+  },
+  {
+   "id": "20260828030",
+   "let": "Aug 28, 2026",
+   "county": "Morgan",
+   "l2_old": 116290.0,
+   "l2_new": 180736.0,
+   "product_old": 84000.0,
+   "product_new": 84000.0,
+   "cls_old": "L2",
+   "cls_new": "L2",
+   "lumN_old": 7.0,
+   "lumN_new": 7.0,
+   "added": [
+    {
+     "line": "0870",
+     "code": "751G025",
+     "desc": "Remove & Store Roadway Luminaire Assembly",
+     "qty": 1.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 600.0
+    },
+    {
+     "line": "0880",
+     "code": "751I000",
+     "desc": "Install State Property Roadway Luminaire Assembly",
+     "qty": 1.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 600.0
+    },
+    {
+     "line": "0885",
+     "code": "751J006",
+     "desc": "Remove Luminaire Pole Foundation, Concrete",
+     "qty": 1.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 120.0
+    },
+    {
+     "line": "0890",
+     "code": "756A023",
+     "desc": "5\" Electrical Conduit, 1 Line, Type 5 Installation",
+     "qty": 755.0,
+     "unit": "LF",
+     "sub": "infrastructure",
+     "low": 54.0
+    },
+    {
+     "line": "0900",
+     "code": "756A028",
+     "desc": "6\" Electrical Conduit, 1 Line, Type 5 Installation ( ) indicates item is bid as Lump Sum",
+     "qty": 414.0,
+     "unit": "LF",
+     "sub": "infrastructure",
+     "low": 54.0
+    }
+   ]
+  },
+  {
+   "id": "20260227001",
+   "let": "Feb 27, 2026",
+   "county": "Jefferson",
+   "l2_old": 485385.33,
+   "l2_new": 487266.33,
+   "product_old": 383990.0,
+   "product_new": 383990.0,
+   "cls_old": "L2",
+   "cls_new": "L2",
+   "lumN_old": 28.0,
+   "lumN_new": 28.0,
+   "added": [
+    {
+     "line": "1280",
+     "code": "751L022",
+     "desc": "Remove Roadway Luminaire",
+     "qty": 9.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 209.0
+    }
+   ]
+  },
+  {
+   "id": "20250725001",
+   "let": "Jul 25, 2025",
+   "county": "Jefferson",
+   "l2_old": 3073970.25,
+   "l2_new": 3299555.25,
+   "product_old": 1371350.0,
+   "product_new": 1371350.0,
+   "cls_old": "L2",
+   "cls_new": "L2",
+   "lumN_old": 102.0,
+   "lumN_new": 102.0,
+   "added": [
+    {
+     "line": "2410",
+     "code": "751J005",
+     "desc": "Remove Luminaire Pole Foundation, High Mast",
+     "qty": 7.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 4625.0
+    },
+    {
+     "line": "2420",
+     "code": "751J006",
+     "desc": "Remove Luminaire Pole Foundation, Concrete",
+     "qty": 45.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 3190.0
+    },
+    {
+     "line": "2430",
+     "code": "751L002",
+     "desc": "Remove Lighting Control Center, 6 Circuit",
+     "qty": 2.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 650.0
+    },
+    {
+     "line": "2440",
+     "code": "751L015",
+     "desc": "Remove Service Pole",
+     "qty": 2.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 350.0
+    },
+    {
+     "line": "2450",
+     "code": "751L025",
+     "desc": "Remove Roadway Luminaire Assembly",
+     "qty": 47.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 230.0
+    },
+    {
+     "line": "2460",
+     "code": "751L037",
+     "desc": "Remove High Mast Luminaire Assembly",
+     "qty": 7.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 4250.0
+    },
+    {
+     "line": "2470",
+     "code": "751M000",
+     "desc": "Remove Conductors",
+     "qty": 1.0,
+     "unit": "LS",
+     "sub": "work",
+     "low": 2600.0
+    },
+    {
+     "line": "2480",
+     "code": "751M002",
+     "desc": "Remove Conductors and Conduits",
+     "qty": 1.0,
+     "unit": "LS",
+     "sub": "work",
+     "low": 4500.0
+    }
+   ]
+  },
+  {
+   "id": "20250725029",
+   "let": "Jul 25, 2025",
+   "county": "Tuscaloosa",
+   "l2_old": 32797.12,
+   "l2_new": 53015.08,
+   "product_old": 0,
+   "product_new": 0.0,
+   "cls_old": "L2",
+   "cls_new": "L2",
+   "lumN_old": 0,
+   "lumN_new": 0.0,
+   "added": [
+    {
+     "line": "1100",
+     "code": "751J006",
+     "desc": "Remove Luminaire Pole Foundation, Concrete",
+     "qty": 5.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 1684.83
+    },
+    {
+     "line": "1110",
+     "code": "751L025",
+     "desc": "Remove Roadway Luminaire Assembly",
+     "qty": 4.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 1684.83
+    },
+    {
+     "line": "1120",
+     "code": "751L052",
+     "desc": "Remove Electrical Junction Box",
+     "qty": 8.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 561.61
+    },
+    {
+     "line": "1130",
+     "code": "751M000",
+     "desc": "Remove Conductors In the project limits",
+     "qty": 1.0,
+     "unit": "LS",
+     "sub": "work",
+     "low": 561.61
+    }
+   ]
+  },
+  {
+   "id": "20260529001",
+   "let": "May 29, 2026",
+   "county": "Montgomery",
+   "l2_old": 1716216.55,
+   "l2_new": 1791170.95,
+   "product_old": 1059967.58,
+   "product_new": 1059967.58,
+   "cls_old": "L2",
+   "cls_new": "L2",
+   "lumN_old": 40.0,
+   "lumN_new": 40.0,
+   "added": [
+    {
+     "line": "3270",
+     "code": "751J006",
+     "desc": "Remove Luminaire Pole Foundation, Concrete",
+     "qty": 42.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 676.8
+    },
+    {
+     "line": "3280",
+     "code": "751L002",
+     "desc": "Remove Lighting Control Center, 6 Circuit",
+     "qty": 1.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 644.22
+    },
+    {
+     "line": "3290",
+     "code": "751L025",
+     "desc": "Remove Roadway Luminaire Assembly",
+     "qty": 42.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 1092.49
+    }
+   ]
+  },
+  {
+   "id": "20251107020",
+   "let": "Nov 7, 2025",
+   "county": "Sumter",
+   "l2_old": 617587.4,
+   "l2_new": 804629.2,
+   "product_old": 386491.66,
+   "product_new": 481468.74,
+   "cls_old": "L2",
+   "cls_new": "L2",
+   "lumN_old": 28.0,
+   "lumN_new": 72.0,
+   "added": [
+    {
+     "line": "1030",
+     "code": "751D057",
+     "desc": "Replace Pole Wiring Cables",
+     "qty": 38.0,
+     "unit": "Each",
+     "sub": "infrastructure",
+     "low": 948.89
+    },
+    {
+     "line": "1040",
+     "code": "751J006",
+     "desc": "Remove Luminaire Pole Foundation, Concrete",
+     "qty": 13.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 1121.63
+    },
+    {
+     "line": "1050",
+     "code": "751K000",
+     "desc": "Replace Roadway Luminaire (Including All Mounting Appurtenances)",
+     "qty": 44.0,
+     "unit": "Each",
+     "sub": "luminaire",
+     "low": 2158.57
+    },
+    {
+     "line": "1060",
+     "code": "751L022",
+     "desc": "Remove Roadway Luminaire",
+     "qty": 42.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 326.12
+    },
+    {
+     "line": "1070",
+     "code": "751L025",
+     "desc": "Remove Roadway Luminaire Assembly",
+     "qty": 15.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 339.01
+    },
+    {
+     "line": "1080",
+     "code": "751N000",
+     "desc": "Modification of Existing ( Luminaire Pole)",
+     "qty": 16.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 1415.22
+    }
+   ]
+  },
+  {
+   "id": "20250926027",
+   "let": "Sep 26, 2025",
+   "county": "Mobile",
+   "l2_old": 1308869.37,
+   "l2_new": 1358962.35,
+   "product_old": 523557.7,
+   "product_new": 523557.7,
+   "cls_old": "L2",
+   "cls_new": "L2",
+   "lumN_old": 58.0,
+   "lumN_new": 58.0,
+   "added": [
+    {
+     "line": "1870",
+     "code": "751J004",
+     "desc": "Remove Luminare Pole Foundation",
+     "qty": 41.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 941.01
+    },
+    {
+     "line": "1880",
+     "code": "751L025",
+     "desc": "Remove Roadway Luminaire Assembly",
+     "qty": 41.0,
+     "unit": "Each",
+     "sub": "work",
+     "low": 280.77
+    }
+   ]
+  }
+ ],
+ "unchanged": 6,
+ "newLighting": [],
+ "linesAdded": 31,
+ "lighting_old": 12387921.4,
+ "lighting_new": 13033040.54,
+ "product_old": 6260869.77,
+ "product_new": 6355846.85
+}

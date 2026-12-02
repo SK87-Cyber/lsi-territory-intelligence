@@ -10,7 +10,7 @@ def main(src, out):
     pages = open(src, encoding="utf-8").read().split("\f")
     C = {}
     for pg in pages:
-        m = re.search(r"Call Order:\s*(\d+)\s+Contract ID:\s*(\d+)\s+County:\s*(.*?)\s*$", pg, re.M)
+        m = re.search(r"Call Order:\s*(\d+)\s+Contract ID:\s*(\d+)\s+Count(?:y|ies):\s*(.*?)\s*$", pg, re.M)
         if not m: continue
         cid = m.group(2)
         c = C.setdefault(cid, {"call": m.group(1), "cid": cid, "county_raw": m.group(3).strip(), "desc": "", "tip": "",
@@ -36,13 +36,13 @@ def main(src, out):
         i = 0
         while i < len(lines):
             ln = lines[i]
-            m2 = re.match(r"^\s*(\d{4})\s+(\S+)\s+(\(?[\d,]+\.\d{3}\)?)\s+(.*)$", ln)
+            m2 = re.match(r"^\s*(\d{4})\s+(\S+(?: \d{3})?)\s+(\(?[\d,]+\.\d{3}\)?)\s+(.*)$", ln)
             if not m2: i += 1; continue
             line, code, q, rest = m2.groups()
             nums = re.findall(MONEY, rest)
             lump = q.startswith("("); qty = float(q.strip("()").replace(",", ""))
             j = i + 1; dl = []
-            while j < len(lines) and not re.match(r"^\s*\d{4}\s+\S+\s+\(?[\d,]+\.\d{3}\)?\s", lines[j]) and "SECTION:" not in lines[j] and "Alabama Department" not in lines[j]:
+            while j < len(lines) and not re.match(r"^\s*\d{4}\s+\S+(?: \d{3})?\s+\(?[\d,]+\.\d{3}\)?\s", lines[j]) and "SECTION:" not in lines[j] and "Alabama Department" not in lines[j]:
                 if lines[j].strip(): dl.append(lines[j])
                 j += 1
             unit = ""; desc = []

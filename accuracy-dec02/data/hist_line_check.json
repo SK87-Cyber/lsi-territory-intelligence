@@ -1,0 +1,68 @@
+{
+ "TN": {
+  "contracts": 11,
+  "lines": 42,
+  "prices": 135,
+  "ok": 135,
+  "fail": [],
+  "ext": 135
+ },
+ "MS": {
+  "contracts": 5,
+  "lines": 8,
+  "prices": 17,
+  "ok": 17,
+  "fail": [],
+  "qty": 16,
+  "ext": 1
+ },
+ "AR": {
+  "contracts": 6,
+  "lines": 12,
+  "prices": 33,
+  "ok": 33,
+  "fail": [],
+  "ext": 33
+ },
+ "NC": {
+  "contracts": 2,
+  "lines": 5,
+  "prices": 15,
+  "ok": 15,
+  "fail": [],
+  "ext": 15
+ },
+ "SC": {
+  "contracts": 6,
+  "lines": 9,
+  "prices": 17,
+  "ok": 17,
+  "fail": [],
+  "ext": 17
+ },
+ "KY": {
+  "contracts": 11,
+  "lines": 37,
+  "prices": 89,
+  "ok": 89,
+  "fail": [],
+  "qty": 65,
+  "ext": 24
+ },
+ "AL": {
+  "contracts": 3,
+  "lines": 8,
+  "prices": 16,
+  "ok": 16,
+  "fail": [],
+  "ext": 16
+ },
+ "GA": {
+  "contracts": 9,
+  "lines": 29,
+  "prices": 197,
+  "ok": 197,
+  "fail": [],
+  "ext": 197
+ }
+}

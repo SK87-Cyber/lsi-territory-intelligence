@@ -20,7 +20,7 @@ const document = { body: el(), getElementById:()=>{ const e=el(); MADE.push(e); 
 global.window = { innerWidth: 1200, innerHeight: 800 };
 global.fetch = () => Promise.reject(new Error("offline"));
 try {
-  new Function("document", m[1] + "\n;globalThis.__t={STATES,GEO,FUND,FUND_SHORT,BUDGET_OBJECT,ALTDEL,ALTDEL_RULE,ALTDEL_AHEAD,NC_DIV,NHCCI,PIPE_SNAPSHOT,ladder,pipeJoin,nhFactor,MFR,mfrNote,narrative,briefState,briefOverview,BRIEF_ORDER,CADENCE,SNAPSHOTS,freshness,freshStatus,liveDigest,whatChanged,awardQueue,BX_UPCOMING,recurring,lightingCadence,nextLettings,programmedDue,termOf,recurClass,DIR_CAPTURED,SLA,OWNERS,CONTACT_LOG,LEDGER,contactStatus,slaCounts,slaStatus,buildContacts,COMPETE,PIPELINE,PIPEREAD,ROADMAP_STATUS,NC_DIVISIONS,NC_RUN6,NC_JUNE,NC_JULY,NC_PIPELINE,NC_YEAR,citeIndex,buildContacts,LAYERS,has,coverage,coverageCount,missingCard,TERRITORIES,TERR_COUNTY,OWNERSHIP,OFFICES,PIPELINE,ITEMS,LETSAMPLE,BIDSRC,BID_CHECK,bidScore,parseLetDate,calStrip,YEAR,LIGHTING_TILE_SPLIT,pricingPoints,renderPricing,PRICE_HIST,PX_NOTES,PX_PPI,pxFactor,ROADWAYS,ROADWAYS_DOC,ROADWAYS_META,roadsPayload,roadsCaption,mapModeBar};")(document);
+  new Function("document", m[1] + "\n;globalThis.__t={STATES,GEO,readFigures,fillRead,FUND,FUND_SHORT,BUDGET_OBJECT,ALTDEL,ALTDEL_RULE,ALTDEL_AHEAD,NC_DIV,NHCCI,PIPE_SNAPSHOT,ladder,pipeJoin,nhFactor,MFR,mfrNote,narrative,briefState,briefOverview,BRIEF_ORDER,CADENCE,SNAPSHOTS,freshness,freshStatus,liveDigest,whatChanged,awardQueue,BX_UPCOMING,recurring,lightingCadence,nextLettings,programmedDue,termOf,recurClass,DIR_CAPTURED,SLA,OWNERS,CONTACT_LOG,LEDGER,contactStatus,slaCounts,slaStatus,buildContacts,COMPETE,PIPELINE,PIPEREAD,ROADMAP_STATUS,NC_DIVISIONS,NC_RUN6,NC_JUNE,NC_JULY,NC_PIPELINE,NC_YEAR,citeIndex,buildContacts,LAYERS,has,coverage,coverageCount,missingCard,TERRITORIES,TERR_COUNTY,OWNERSHIP,OFFICES,PIPELINE,ITEMS,LETSAMPLE,BIDSRC,BID_CHECK,bidScore,parseLetDate,calStrip,YEAR,LIGHTING_TILE_SPLIT,pricingPoints,renderPricing,PRICE_HIST,PX_NOTES,PX_PPI,pxFactor,ROADWAYS,ROADWAYS_DOC,ROADWAYS_META,roadsPayload,roadsCaption,mapModeBar};")(document);
   console.log("script executes: OK");
 } catch (e) { console.log("JS ERROR:", e.stack.split("\n").slice(0, 3).join(" | ")); process.exit(1); }
 const t = globalThis.__t;
@@ -381,7 +381,7 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
     const ov = MADE.map(e => e.innerHTML || "").find(h => /What is ahead, where lighting is named/.test(h)) || "";
     const lad = t.STATES.map(s => t.ladder(s.id).let).reduce((a, b) => a + b, 0);
     console.log(`altdel: ${Object.keys(A).length} states, ${nP} contracts, ${nL} name lighting; unresolved cites ${unresolved.length}; state panels ${panels}/8; Overview ${ov ? "rendered" : "MISSING"}; ahead ${t.ALTDEL_AHEAD.length}; ladder let total $${Math.round(lad).toLocaleString()}`);
-    if (!ok || unresolved.length || nP !== 67 || nL !== 16 || panels !== 8 || !ov || Math.round(lad) !== 87974619) { console.log("ALTDEL WRONG" + (unresolved.length ? " — unresolved: " + unresolved.slice(0, 6).join(", ") : "")); bidFail++; } }
+    if (!ok || unresolved.length || nP !== 67 || nL !== 16 || panels !== 8 || !ov || Math.round(lad) !== 88619739) { console.log("ALTDEL WRONG" + (unresolved.length ? " — unresolved: " + unresolved.slice(0, 6).join(", ") : "")); bidFail++; } }
   /* 8.1–8.3 — the brief: every state's brief and the territory brief render with no undefined/NaN/raw token; every tile carries a basis;
      the narrative names the agency, the let figure and the next letting; the walk order is territory then the eight states; the nav and
      every state head carry the Brief control. */
@@ -479,7 +479,7 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
     const acc = MADE.map(e => e.innerHTML || "").find(h => /What a threshold would do/.test(h)) || "";
     const rowsAll = t.STATES.flatMap(s => (t.YEAR[s.id] && t.YEAR[s.id].lighting) || []); const keep50 = rowsAll.filter(c => c.l2 >= 50000).length;
     console.log(`accuracy pass: ${nC} contracts in eight states, ${bad} without a re-adding splitHw; luminaires $${sub.luminaire.toFixed(0)} · poles $${sub.pole.toFixed(0)} · assemblies $${sub.assembly.toFixed(0)} · control $${sub.control.toFixed(0)}; table over ${rowsAll.length} contracts, $50k floor keeps ${keep50}; section ${acc.length} chars`);
-    if (nC !== 156 || bad || rowsAll.length !== 156 || keep50 !== 135 || !/id="accuracyPass"/.test(html) || !acc || !/keep · change · drop/.test(acc) || !/nothing is applied/.test(acc) || (acc.match(/<tr>/g) || []).length < 40) { console.log("ACCURACY PASS WRONG"); bidFail++; } }
+    if (nC !== 156 || bad || rowsAll.length !== 156 || keep50 !== 136 || !/id="accuracyPass"/.test(html) || !acc || !/keep · change · drop/.test(acc) || !/nothing is applied/.test(acc) || (acc.match(/<tr>/g) || []).length < 40) { console.log("ACCURACY PASS WRONG"); bidFail++; } }
   /* 3.18a — the roadmap tab is part of the product: ROADMAP_STATUS must name the build ROADMAP.md §0 names, its next item must be §0's next item,
      and the rendered tab must carry it (the tab had stopped at 3.10 while the file went on to 3.18). */
   { const R = t.ROADMAP_STATUS; let md = ""; try { md = require("fs").readFileSync(require("path").join(__dirname, "ROADMAP.md"), "utf8"); } catch (e) {}
@@ -599,5 +599,22 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
   const hist = P.pts.filter(p => p.hist).length; console.log(`pricing history: ${Object.keys(H).map(st => st + " " + H[st].length + " contracts").join(", ")}; ${hist} charted prices come from it; overlap with the contract record ${inYear.length ? inYear.join(",") : "none"}`);
   if (inYear.length || t.STATES.some(x => !by[x.id]) || t.STATES.some(x => !t.PX_NOTES[x.id])) { console.log("PRICING HISTORY WRONG"); process.exit(1); }
   if (!P.pts.length || bad.length || orphan.length || !/id="view-pricing"/.test(html) || !/navBtn\("pricing"/.test(html)) { console.log("PRICING WRONG"); process.exit(1); } }
+/* 10.2z accuracy pass: (1) a contract whose own title names lighting but carries no lighting item must be ruled in the sweep ledger;
+   (2) every Section 750/751 line printed in ALDOT's tabulations is in the Alabama record, family by family;
+   (3) the lead figures of each state's "What the read says" paragraph are tokens filled from the record, never typed. */
+{ const t = globalThis.__t, L = JSON.parse(fs.readFileSync(require("path").join(__dirname, "accuracy-dec02", "data", "sweep_ledger.json"), "utf8"));
+  const W = new RegExp(L.words, "i"), ruled = new Set(L.titles.map(x => x.st + "|" + x.id)), hits = [], unruled = [];
+  for (const st of Object.keys(t.YEAR)) { const Y = t.YEAR[st], lit = new Set((Y.lighting || []).map(x => x.id));
+    for (const c of (Y.all || [])) if (W.test(c.desc || "") && !lit.has(c.id)) { hits.push(st + "|" + c.id); if (!ruled.has(st + "|" + c.id)) unruled.push(st + " " + c.id + " " + String(c.desc).slice(0, 60)); } }
+  const stale = L.titles.filter(x => !hits.includes(x.st + "|" + x.id)).map(x => x.st + " " + x.id);
+  console.log(`lighting-word sweep of contract titles: ${hits.length} titled as lighting with no lighting item, ${hits.length - unruled.length} ruled in the ledger (${L.titles.filter(x => x.ruling === "open").length} still open)` + (stale.length ? `; ledger rows no longer needed: ${stale.join(", ")}` : ""));
+  const A = t.YEAR.AL, have = {}; A.lighting.forEach(c => c.items.forEach(i => { const f = i.code.slice(0, 4); have[f] = (have[f] || 0) + 1; }));
+  const fam = L.documents.AL.families, wrong = fam.filter(f => f.ruling === "in" ? have[f.fam] !== f.lines : f.ruling === "out" ? have[f.fam] : (have[f.fam] || 0) !== f.counted);
+  const extra = Object.keys(have).filter(f => !fam.some(x => x.fam === f));
+  console.log(`Alabama document sweep (${L.documents.AL.swept}): ${fam.filter(f => f.ruling === "in").reduce((a, f) => a + f.lines, 0)} Section 750/751 lines printed and on record in ${fam.filter(f => f.ruling === "in").length} families, ${fam.filter(f => f.ruling === "out").length} families ruled out; document sweep pending for ${L.documentsPending.join(", ")}`);
+  const typed = Object.keys(t.YEAR).filter(st => t.YEAR[st].callout && !(/\{lit\}/.test(t.YEAR[st].callout) && /\{l2\}/.test(t.YEAR[st].callout)));
+  const left = Object.keys(t.YEAR).filter(st => t.YEAR[st].callout && /\{\w+\}/.test(t.fillRead(t.YEAR[st])));
+  const al = t.readFigures(A); console.log(`read summaries: ${Object.keys(t.YEAR).filter(st => t.YEAR[st].callout).length} states filled from the record; Alabama ${al.lit} of ${al.read}, ${al.l2} identified, ${al.hw} hardware`);
+  if (unruled.length || stale.length || wrong.length || extra.length || typed.length || left.length) { console.log("ACCURACY SWEEP WRONG", JSON.stringify({ unruled, stale, wrong, extra, typed, left }).slice(0, 600)); process.exit(1); } }
 if (!okC || !okL || !agree || noEv.length || layerFail) process.exit(1);
 if (unread.length || noEvidence.length) process.exit(1);
