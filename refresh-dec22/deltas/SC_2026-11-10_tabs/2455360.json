@@ -1,0 +1,1267 @@
+[
+ {
+  "call": "110",
+  "cid": "2455360",
+  "county_raw": "Greenwood",
+  "desc": "",
+  "tip": "",
+  "let": "November 10, 2026",
+  "ranking": [
+   {
+    "name": "AOS SPECIALTY CONTRACTORS, INC.",
+    "total": 89610606
+   },
+   {
+    "name": "COOGLER CONSTRUCTION, INC.",
+    "total": 112568664
+   },
+   {
+    "name": "FIRST CONSTRUCTION MANAGEMENT, LLC",
+    "total": 119121424
+   }
+  ],
+  "items": [
+   {
+    "line": "0010",
+    "code": "1031000",
+    "desc": "MOBILIZATION",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1485200,
+      "ext": 1485200
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 4400000,
+      "ext": 4400000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 9700000,
+      "ext": 9700000
+     }
+    }
+   },
+   {
+    "line": "0020",
+    "code": "1032010",
+    "desc": "BONDS AND INSURANCE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1148600,
+      "ext": 1148600
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1461100,
+      "ext": 1461100
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 2395000,
+      "ext": 2395000
+     }
+    }
+   },
+   {
+    "line": "0030",
+    "code": "1050800",
+    "desc": "CONSTRUCTION STAKES, LINES & GRADES",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 780100,
+      "ext": 1560200
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2000000,
+      "ext": 4000000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 1225000,
+      "ext": 2450000
+     }
+    }
+   },
+   {
+    "line": "0040",
+    "code": "2014000",
+    "desc": "SELECTED CLEARING & GRUBBING",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 14548700,
+      "ext": 14548700
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2200000,
+      "ext": 2200000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 9500000,
+      "ext": 9500000
+     }
+    }
+   },
+   {
+    "line": "0050",
+    "code": "2023000",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING PAVEMENT",
+    "qty": 450.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 3225,
+      "ext": 1451250
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 5500,
+      "ext": 2475000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 7000,
+      "ext": 3150000
+     }
+    }
+   },
+   {
+    "line": "0060",
+    "code": "2031000",
+    "desc": "UNCLASSIFIED EXCAVATION",
+    "qty": 461.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 3575,
+      "ext": 1648075
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 7500,
+      "ext": 3457500
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 6000,
+      "ext": 2766000
+     }
+    }
+   },
+   {
+    "line": "0070",
+    "code": "2035000",
+    "desc": "STATION GRADING",
+    "qty": 63.1,
+    "unit": "STA",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 62080,
+      "ext": 3917248
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 170000,
+      "ext": 10727000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 150000,
+      "ext": 9465000
+     }
+    }
+   },
+   {
+    "line": "0080",
+    "code": "3059900",
+    "desc": "MAINTENANCE STONE",
+    "qty": 95.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 7660,
+      "ext": 727700
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 15000,
+      "ext": 1425000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 22500,
+      "ext": 2137500
+     }
+    }
+   },
+   {
+    "line": "0090",
+    "code": "4011004",
+    "desc": "LIQUID ASPHALT BINDER PG64-22",
+    "qty": 3.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 97200,
+      "ext": 291600
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 84000,
+      "ext": 252000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 82500,
+      "ext": 247500
+     }
+    }
+   },
+   {
+    "line": "0100",
+    "code": "4040350",
+    "desc": "ASPHALT SURFACE COURSE TYPE D",
+    "qty": 44.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 52960,
+      "ext": 2330240
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 20000,
+      "ext": 880000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 38500,
+      "ext": 1694000
+     }
+    }
+   },
+   {
+    "line": "0110",
+    "code": "6011000",
+    "desc": "TRAFFIC CONTROL",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 5237500,
+      "ext": 5237500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 9340000,
+      "ext": 9340000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 12600000,
+      "ext": 12600000
+     }
+    }
+   },
+   {
+    "line": "0120",
+    "code": "6051120",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (GROUND MOUNTED)",
+    "qty": 524.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 975,
+      "ext": 510900
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1024,
+      "ext": 536576
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 2300,
+      "ext": 1205200
+     }
+    }
+   },
+   {
+    "line": "0130",
+    "code": "6271015",
+    "desc": "8\" WHITE SOLID LINES THERMOPLASTIC - 125 MIL.",
+    "qty": 712.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 350,
+      "ext": 249200
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 529,
+      "ext": 376648
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 1200,
+      "ext": 854400
+     }
+    }
+   },
+   {
+    "line": "0140",
+    "code": "6271025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAG LINES)-THERMO.-125 MIL",
+    "qty": 680.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1750,
+      "ext": 1190000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1080,
+      "ext": 734400
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 2400,
+      "ext": 1632000
+     }
+    }
+   },
+   {
+    "line": "0150",
+    "code": "6301005",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS MONO-DIR.- 4\"X 4\" PERM. YEL.",
+    "qty": 12.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1750,
+      "ext": 21000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1200,
+      "ext": 14400
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 50000,
+      "ext": 600000
+     }
+    }
+   },
+   {
+    "line": "0160",
+    "code": "6319505",
+    "desc": "REMOVAL OF PAVEMENT MARKINGS",
+    "qty": 170.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 930,
+      "ext": 158100
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 360,
+      "ext": 61200
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 1800,
+      "ext": 306000
+     }
+    }
+   },
+   {
+    "line": "0170",
+    "code": "6510105",
+    "desc": "FLAT SHEET, TYPE III, FIXED SZ. & MSG. SIGN",
+    "qty": 185.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 3840,
+      "ext": 710400
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 3519,
+      "ext": 651015
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 4500,
+      "ext": 832500
+     }
+    }
+   },
+   {
+    "line": "0180",
+    "code": "6531210",
+    "desc": "U-SECTION POST FOR SIGN SUPPORTS - 3P",
+    "qty": 176.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 2100,
+      "ext": 369600
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1800,
+      "ext": 316800
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 4800,
+      "ext": 844800
+     }
+    }
+   },
+   {
+    "line": "0190",
+    "code": "6562107",
+    "desc": "FLEXIBLE DELINEATOR POST, 4\"X12\", TYPE 4 SHEETING REFLECTOR",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 10800,
+      "ext": 21600
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 6000,
+      "ext": 12000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 120000,
+      "ext": 240000
+     }
+    }
+   },
+   {
+    "line": "0200",
+    "code": "6865701",
+    "desc": "FURNISH & INSTALL SOLAR POWERED FLASHER ASSEM - DUAL BEACON",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1396700,
+      "ext": 2793400
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1980000,
+      "ext": 3960000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 1430000,
+      "ext": 2860000
+     }
+    }
+   },
+   {
+    "line": "0210",
+    "code": "7143615",
+    "desc": "15\" SMOOTH WALL PIPE",
+    "qty": 104.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 12485,
+      "ext": 1298440
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 15500,
+      "ext": 1612000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 19500,
+      "ext": 2028000
+     }
+    }
+   },
+   {
+    "line": "0220",
+    "code": "7143618",
+    "desc": "18\" SMOOTH WALL PIPE",
+    "qty": 100.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 17310,
+      "ext": 1731000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 17500,
+      "ext": 1750000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 20000,
+      "ext": 2000000
+     }
+    }
+   },
+   {
+    "line": "0230",
+    "code": "7149999",
+    "desc": "CLEANING EXISTING PIPE",
+    "qty": 24.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 4075,
+      "ext": 97800
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1500,
+      "ext": 36000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 10000,
+      "ext": 240000
+     }
+    }
+   },
+   {
+    "line": "0240",
+    "code": "7191605",
+    "desc": "CATCH BASIN -TYPE 16",
+    "qty": 1.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 767800,
+      "ext": 767800
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1100000,
+      "ext": 1100000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 735000,
+      "ext": 735000
+     }
+    }
+   },
+   {
+    "line": "0250",
+    "code": "7196151",
+    "desc": "CATCH BASIN - TYPE 9(TOP ONLY)",
+    "qty": 1.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 152600,
+      "ext": 152600
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 370000,
+      "ext": 370000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 290000,
+      "ext": 290000
+     }
+    }
+   },
+   {
+    "line": "0260",
+    "code": "7199200",
+    "desc": "4' SLOPE FLUME (6\" CURB STYLE WITH CUTOFFS)",
+    "qty": 2.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 52100,
+      "ext": 104200
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 200000,
+      "ext": 400000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 25000,
+      "ext": 50000
+     }
+    }
+   },
+   {
+    "line": "0270",
+    "code": "7201100",
+    "desc": "CONCRETE CURB (TRANSITION)",
+    "qty": 40.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 5215,
+      "ext": 208600
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 7500,
+      "ext": 300000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 4000,
+      "ext": 160000
+     }
+    }
+   },
+   {
+    "line": "0280",
+    "code": "7203210",
+    "desc": "CONCRETE CURB AND GUTTER(2'-0\") VERTICAL FACE",
+    "qty": 894.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 4265,
+      "ext": 3812910
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 6500,
+      "ext": 5811000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 3600,
+      "ext": 3218400
+     }
+    }
+   },
+   {
+    "line": "0290",
+    "code": "7204100",
+    "desc": "CONCRETE SIDEWALK(4\" UNIFORM)",
+    "qty": 3200.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 6100,
+      "ext": 19520000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 5800,
+      "ext": 18560000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 6800,
+      "ext": 21760000
+     }
+    }
+   },
+   {
+    "line": "0300",
+    "code": "7204900",
+    "desc": "DETECTABLE WARNING MATERIAL",
+    "qty": 214.5,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 5465,
+      "ext": 1172243
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2800,
+      "ext": 600600
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 6900,
+      "ext": 1480050
+     }
+    }
+   },
+   {
+    "line": "0310",
+    "code": "7205000",
+    "desc": "CONCRETE DRIVEWAY(6\" UNIFORM)",
+    "qty": 160.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 9985,
+      "ext": 1597600
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 8200,
+      "ext": 1312000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 7900,
+      "ext": 1264000
+     }
+    }
+   },
+   {
+    "line": "0320",
+    "code": "7206000",
+    "desc": "CONCRETE MEDIAN",
+    "qty": 46.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 28540,
+      "ext": 1312840
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 60000,
+      "ext": 2760000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 11500,
+      "ext": 529000
+     }
+    }
+   },
+   {
+    "line": "0330",
+    "code": "7209000",
+    "desc": "PEDESTRIAN RAMP CONSTRUCTION",
+    "qty": 350.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 14410,
+      "ext": 5043500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 26000,
+      "ext": 9100000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 18000,
+      "ext": 6300000
+     }
+    }
+   },
+   {
+    "line": "0340",
+    "code": "8041010",
+    "desc": "RIP-RAP (CLASS A)",
+    "qty": 80.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 13200,
+      "ext": 1056000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 12000,
+      "ext": 960000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 32500,
+      "ext": 2600000
+     }
+    }
+   },
+   {
+    "line": "0350",
+    "code": "8041020",
+    "desc": "RIP-RAP (CLASS B)",
+    "qty": 122.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 13200,
+      "ext": 1610400
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 13000,
+      "ext": 1586000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 32500,
+      "ext": 3965000
+     }
+    }
+   },
+   {
+    "line": "0360",
+    "code": "8048205",
+    "desc": "GEOTEXTILE FOR EROSION CONTROL UNDER RIPRAP(CLASS 2)TYPE B",
+    "qty": 168.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 400,
+      "ext": 67200
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 900,
+      "ext": 151200
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 4000,
+      "ext": 672000
+     }
+    }
+   },
+   {
+    "line": "0370",
+    "code": "8091010",
+    "desc": "RIGHT OF WAY MARKER(REBAR AND CAP)",
+    "qty": 11.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 37250,
+      "ext": 409750
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 150000,
+      "ext": 1650000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 30000,
+      "ext": 330000
+     }
+    }
+   },
+   {
+    "line": "0380",
+    "code": "8091050",
+    "desc": "RIGHT OF WAY PLAT",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 407400,
+      "ext": 407400
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1000000,
+      "ext": 1000000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 315000,
+      "ext": 315000
+     }
+    }
+   },
+   {
+    "line": "0390",
+    "code": "8100100",
+    "desc": "PERMANENT COVER",
+    "qty": 0.83,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 280500,
+      "ext": 232815
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 500000,
+      "ext": 415000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 240500,
+      "ext": 199615
+     }
+    }
+   },
+   {
+    "line": "0400",
+    "code": "8100200",
+    "desc": "TEMPORARY COVER",
+    "qty": 0.415,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 561000,
+      "ext": 232815
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 800000,
+      "ext": 332000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 156000,
+      "ext": 64740
+     }
+    }
+   },
+   {
+    "line": "0410",
+    "code": "8104005",
+    "desc": "FERTILIZER (NITROGEN)",
+    "qty": 830.0,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 260,
+      "ext": 215800
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2400,
+      "ext": 1992000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 161,
+      "ext": 133630
+     }
+    }
+   },
+   {
+    "line": "0420",
+    "code": "8104010",
+    "desc": "FERTILIZER (PHOSPHORIC ACID)",
+    "qty": 830.0,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 260,
+      "ext": 215800
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2400,
+      "ext": 1992000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 161,
+      "ext": 133630
+     }
+    }
+   },
+   {
+    "line": "0430",
+    "code": "8104015",
+    "desc": "FERTILIZER (POTASH)",
+    "qty": 830.0,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 260,
+      "ext": 215800
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2400,
+      "ext": 1992000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 161,
+      "ext": 133630
+     }
+    }
+   },
+   {
+    "line": "0440",
+    "code": "8105005",
+    "desc": "AGRICULTURAL GRANULAR LIME",
+    "qty": 1660.0,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 80,
+      "ext": 132800
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 200,
+      "ext": 332000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 150,
+      "ext": 249000
+     }
+    }
+   },
+   {
+    "line": "0450",
+    "code": "8109050",
+    "desc": "SELECTIVE WATERING",
+    "qty": 54300.0,
+    "unit": "GAL",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 17,
+      "ext": 923100
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 25,
+      "ext": 1357500
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 4,
+      "ext": 217200
+     }
+    }
+   },
+   {
+    "line": "0460",
+    "code": "8109901",
+    "desc": "MOWING",
+    "qty": 2.0,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 58200,
+      "ext": 116400
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 150000,
+      "ext": 300000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 58700,
+      "ext": 117400
+     }
+    }
+   },
+   {
+    "line": "0470",
+    "code": "8151110",
+    "desc": "TEMPORARY EROSION CONTROL BLANKET (ECB)",
+    "qty": 3.1,
+    "unit": "MSY",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 174600,
+      "ext": 541260
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 200000,
+      "ext": 620000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 236000,
+      "ext": 731600
+     }
+    }
+   },
+   {
+    "line": "0480",
+    "code": "8151203",
+    "desc": "HYDRAULIC EROSION CONTROL PRODUCT (HECP) - TYPE 3",
+    "qty": 2.5,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 486500,
+      "ext": 1216250
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 350000,
+      "ext": 875000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 390000,
+      "ext": 975000
+     }
+    }
+   },
+   {
+    "line": "0490",
+    "code": "8152004",
+    "desc": "INLET STRUCTURE FILTER - TYPE F (WEIGHTED)",
+    "qty": 24.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 2225,
+      "ext": 53400
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1300,
+      "ext": 31200
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 1345,
+      "ext": 32280
+     }
+    }
+   },
+   {
+    "line": "0500",
+    "code": "8152007",
+    "desc": "SEDIMENT TUBES FOR DITCH CHECKS",
+    "qty": 510.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1600,
+      "ext": 816000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2000,
+      "ext": 1020000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 1465,
+      "ext": 747150
+     }
+    }
+   },
+   {
+    "line": "0510",
+    "code": "8153000",
+    "desc": "SILT FENCE",
+    "qty": 3940.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 530,
+      "ext": 2088200
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 475,
+      "ext": 1871500
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 438,
+      "ext": 1725720
+     }
+    }
+   },
+   {
+    "line": "0520",
+    "code": "8153090",
+    "desc": "REPLACE/REPAIR SILT FENCE",
+    "qty": 394.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 435,
+      "ext": 171390
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 475,
+      "ext": 187150
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 1,
+      "ext": 394
+     }
+    }
+   },
+   {
+    "line": "0530",
+    "code": "8154050",
+    "desc": "REMOVAL OF SILT RETAINED BY SILT FENCE",
+    "qty": 985.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 480,
+      "ext": 472800
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 475,
+      "ext": 467875
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 1,
+      "ext": 985
+     }
+    }
+   },
+   {
+    "line": "0540",
+    "code": "8156200",
+    "desc": "CLEANING INLET STRUCTURE FILTERS",
+    "qty": 2.4,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 22575,
+      "ext": 54180
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 22500,
+      "ext": 54000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 5000,
+      "ext": 12000
+     }
+    }
+   },
+   {
+    "line": "0550",
+    "code": "8156410",
+    "desc": "AGGREGATE NO.5 OR 57 FOR EROSION CONTROL",
+    "qty": 20.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 7125,
+      "ext": 142500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 9500,
+      "ext": 190000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 11500,
+      "ext": 230000
+     }
+    }
+   },
+   {
+    "line": "0560",
+    "code": "8156490",
+    "desc": "STABILIZED CONSTRUCTION ENTRANCE ( ) indicates item is bid as Lump Sum",
+    "qty": 1100.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 935,
+      "ext": 1028500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2000,
+      "ext": 2200000
+     },
+     "FIRST CONSTRUCTION MANAGEMENT, LLC": {
+      "unit": 1,
+      "ext": 1100
+     }
+    }
+   }
+  ],
+  "nItems": 56,
+  "reconciled": true,
+  "hardware": 0,
+  "residuals": {
+   "AOS SPECIALTY CONTRACTORS, INC.": 0.0,
+   "COOGLER CONSTRUCTION, INC.": 0.0,
+   "FIRST CONSTRUCTION MANAGEMENT, LLC": 0.0
+  },
+  "badLines": []
+ }
+]

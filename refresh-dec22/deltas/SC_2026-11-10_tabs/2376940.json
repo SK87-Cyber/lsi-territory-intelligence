@@ -1,0 +1,1678 @@
+[
+ {
+  "call": "100",
+  "cid": "2376940",
+  "county_raw": "Greenville",
+  "desc": "",
+  "tip": "",
+  "let": "November 10, 2026",
+  "ranking": [
+   {
+    "name": "KING ASPHALT, INC.",
+    "total": 1074409842
+   },
+   {
+    "name": "PALMETTO CORP. OF CONWAY",
+    "total": 1077717773
+   },
+   {
+    "name": "REEVES CONSTRUCTION COMPANY",
+    "total": 1103099426
+   },
+   {
+    "name": "ROGERS GROUP, INC.",
+    "total": 1175587876
+   }
+  ],
+  "items": [
+   {
+    "line": "0010",
+    "code": "1031000",
+    "desc": "MOBILIZATION",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 44500000,
+      "ext": 44500000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 36000000,
+      "ext": 36000000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 46000000,
+      "ext": 46000000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 43000000,
+      "ext": 43000000
+     }
+    }
+   },
+   {
+    "line": "0020",
+    "code": "1032010",
+    "desc": "BONDS AND INSURANCE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 9500000,
+      "ext": 9500000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 21000000,
+      "ext": 21000000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 5000000,
+      "ext": 5000000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 20000000,
+      "ext": 20000000
+     }
+    }
+   },
+   {
+    "line": "0030",
+    "code": "1050800",
+    "desc": "CONSTRUCTION STAKES, LINES & GRADES",
+    "qty": 6.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 975000,
+      "ext": 5850000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 51500,
+      "ext": 309000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1000000,
+      "ext": 6000000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 527500,
+      "ext": 3165000
+     }
+    }
+   },
+   {
+    "line": "0040",
+    "code": "1071403",
+    "desc": "RAILROAD INSURANCE AND FLAGGING Carolina Piedmont",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 3500000,
+      "ext": 3500000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1900000,
+      "ext": 1900000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 2925000,
+      "ext": 2925000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 3250000,
+      "ext": 3250000
+     }
+    }
+   },
+   {
+    "line": "0050",
+    "code": "1071403",
+    "desc": "RAILROAD INSURANCE AND FLAGGING NS & CSX",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 3500000,
+      "ext": 3500000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 5000000,
+      "ext": 5000000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 2500000,
+      "ext": 2500000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 7250000,
+      "ext": 7250000
+     }
+    }
+   },
+   {
+    "line": "0060",
+    "code": "1071505",
+    "desc": "LAW ENFORCEMENT OFFICER (NON-DPS)",
+    "qty": 2400.0,
+    "unit": "HR",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 6300,
+      "ext": 15120000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 6300,
+      "ext": 15120000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 6300,
+      "ext": 15120000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 6300,
+      "ext": 15120000
+     }
+    }
+   },
+   {
+    "line": "0070",
+    "code": "2023000",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING PAVEMENT",
+    "qty": 433.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 4215,
+      "ext": 1825095
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2930,
+      "ext": 1268690
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 4800,
+      "ext": 2078400
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 5275,
+      "ext": 2284075
+     }
+    }
+   },
+   {
+    "line": "0080",
+    "code": "2027801",
+    "desc": "REMOVAL OF EXIST. GUARDRAIL",
+    "qty": 300.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 320,
+      "ext": 96000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 196,
+      "ext": 58800
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 300,
+      "ext": 90000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 500,
+      "ext": 150000
+     }
+    }
+   },
+   {
+    "line": "0090",
+    "code": "2033000",
+    "desc": "BORROW EXCAVATION",
+    "qty": 1004.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 8000,
+      "ext": 8032000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 5800,
+      "ext": 5823200
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 7700,
+      "ext": 7730800
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 7870,
+      "ext": 7901480
+     }
+    }
+   },
+   {
+    "line": "0100",
+    "code": "2036000",
+    "desc": "EXCAVATION FOR SHOULDER PAVING",
+    "qty": 83.424,
+    "unit": "STA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 14500,
+      "ext": 1209648
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 4725,
+      "ext": 394178
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 25000,
+      "ext": 2085600
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 24850,
+      "ext": 2073086
+     }
+    }
+   },
+   {
+    "line": "0110",
+    "code": "2072000",
+    "desc": "HAULING OF EXCAVATED SHOULDER MATERIAL",
+    "qty": 83.424,
+    "unit": "STA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 11500,
+      "ext": 959376
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10265,
+      "ext": 856347
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 19800,
+      "ext": 1651795
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 10550,
+      "ext": 880123
+     }
+    }
+   },
+   {
+    "line": "0120",
+    "code": "3059900",
+    "desc": "MAINTENANCE STONE",
+    "qty": 375.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 8000,
+      "ext": 3000000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10900,
+      "ext": 4087500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 9000,
+      "ext": 3375000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 10000,
+      "ext": 3750000
+     }
+    }
+   },
+   {
+    "line": "0130",
+    "code": "3063242",
+    "desc": "CEMENT MODIFIED RECYCLED BASE (12\" UNIF)-CURING METHOD B",
+    "qty": 26855.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 885,
+      "ext": 23766675
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 990,
+      "ext": 26586450
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 850,
+      "ext": 22826750
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1155,
+      "ext": 31017525
+     }
+    }
+   },
+   {
+    "line": "0140",
+    "code": "3064000",
+    "desc": "PORTLAND CEMENT FOR CEMENT MODIFIED RECYCLED BASE COURSE",
+    "qty": 1047.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 24000,
+      "ext": 25128000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 25225,
+      "ext": 26410575
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 26500,
+      "ext": 27745500
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 24500,
+      "ext": 25651500
+     }
+    }
+   },
+   {
+    "line": "0150",
+    "code": "3104000",
+    "desc": "HMA SHOULDER WIDENING COURSE",
+    "qty": 556.16,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 9800,
+      "ext": 5450368
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7990,
+      "ext": 4443718
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 8800,
+      "ext": 4894208
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 11475,
+      "ext": 6381936
+     }
+    }
+   },
+   {
+    "line": "0160",
+    "code": "4011004",
+    "desc": "LIQUID ASPHALT BINDER PG64-22",
+    "qty": 2182.514,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 86000,
+      "ext": 187696204
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 74000,
+      "ext": 161506036
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 78000,
+      "ext": 170236092
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 80000,
+      "ext": 174601120
+     }
+    }
+   },
+   {
+    "line": "0170",
+    "code": "4012080",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 8\" UNIF",
+    "qty": 17500.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 8650,
+      "ext": 151375000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7970,
+      "ext": 139475000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 8000,
+      "ext": 140000000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 8750,
+      "ext": 153125000
+     }
+    }
+   },
+   {
+    "line": "0180",
+    "code": "4013117",
+    "desc": "MILLING EXISTING ASPHALT",
+    "qty": 4623.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 300,
+      "ext": 1386900
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 255,
+      "ext": 1178865
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 300,
+      "ext": 1386900
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 330,
+      "ext": 1525590
+     }
+    }
+   },
+   {
+    "line": "0190",
+    "code": "4013120",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT 2.0\"",
+    "qty": 287516.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 180,
+      "ext": 51752880
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 275,
+      "ext": 79066900
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 250,
+      "ext": 71879000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 220,
+      "ext": 63253520
+     }
+    }
+   },
+   {
+    "line": "0200",
+    "code": "4013990",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT (VARIABLE)",
+    "qty": 19965.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 560,
+      "ext": 11180400
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 765,
+      "ext": 15273225
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 950,
+      "ext": 18966750
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 985,
+      "ext": 19665525
+     }
+    }
+   },
+   {
+    "line": "0210",
+    "code": "4040320",
+    "desc": "ASPHALT SURFACE COURSE TYPE B",
+    "qty": 29527.042,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 8750,
+      "ext": 258361618
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 9595,
+      "ext": 283311968
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 9600,
+      "ext": 283459603
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 8725,
+      "ext": 257623441
+     }
+    }
+   },
+   {
+    "line": "0220",
+    "code": "4040340",
+    "desc": "ASPHALT SURFACE COURSE TYPE C",
+    "qty": 7773.318,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 9285,
+      "ext": 72175258
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 9720,
+      "ext": 75556651
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 9650,
+      "ext": 75012519
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 10250,
+      "ext": 79676510
+     }
+    }
+   },
+   {
+    "line": "0230",
+    "code": "4047220",
+    "desc": "DRIVEWAY PAVING-SURFACE TYPE C",
+    "qty": 650.8,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 18000,
+      "ext": 11714400
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 24600,
+      "ext": 16009680
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 25000,
+      "ext": 16270000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 21500,
+      "ext": 13992200
+     }
+    }
+   },
+   {
+    "line": "0240",
+    "code": "6011000",
+    "desc": "TRAFFIC CONTROL",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 72200000,
+      "ext": 72200000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 59006000,
+      "ext": 59006000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 75000000,
+      "ext": 75000000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 119200000,
+      "ext": 119200000
+     }
+    }
+   },
+   {
+    "line": "0250",
+    "code": "6051120",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (GROUND MOUNTED)",
+    "qty": 6000.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 620,
+      "ext": 3720000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 437,
+      "ext": 2622000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 450,
+      "ext": 2700000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 625,
+      "ext": 3750000
+     }
+    }
+   },
+   {
+    "line": "0260",
+    "code": "6240005",
+    "desc": "4\" WHITE BROKEN LINES -(GAPS EXCLUDED)-FAST DRY PAINT",
+    "qty": 112180.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 11,
+      "ext": 1233980
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10,
+      "ext": 1121800
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 12,
+      "ext": 1346160
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 11,
+      "ext": 1233980
+     }
+    }
+   },
+   {
+    "line": "0270",
+    "code": "6240010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES)-FAST DRY PAINT",
+    "qty": 106134.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 11,
+      "ext": 1167474
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10,
+      "ext": 1061340
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 12,
+      "ext": 1273608
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 11,
+      "ext": 1167474
+     }
+    }
+   },
+   {
+    "line": "0280",
+    "code": "6240015",
+    "desc": "8\"WHITE SOLID LINES (CROSSWALK& CHANNELIZATION)FAST DRY PAINT",
+    "qty": 24800.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 5,
+      "ext": 124000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 5,
+      "ext": 124000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 12,
+      "ext": 297600
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 10,
+      "ext": 248000
+     }
+    }
+   },
+   {
+    "line": "0290",
+    "code": "6240025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAGONAL LINES)-FAST DRY PAINT",
+    "qty": 7590.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 105,
+      "ext": 796950
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 100,
+      "ext": 759000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 100,
+      "ext": 759000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 105,
+      "ext": 796950
+     }
+    }
+   },
+   {
+    "line": "0300",
+    "code": "6240030",
+    "desc": "WHITE SINGLE ARROW (LEFT, STRAIGHT, RIGHT)-FAST DRY PAINT",
+    "qty": 204.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1055,
+      "ext": 215220
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1000,
+      "ext": 204000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 3700,
+      "ext": 754800
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1040,
+      "ext": 212160
+     }
+    }
+   },
+   {
+    "line": "0310",
+    "code": "6240035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\"- FAST DRY PAINT",
+    "qty": 92.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1055,
+      "ext": 97060
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1000,
+      "ext": 92000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 3700,
+      "ext": 340400
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1040,
+      "ext": 95680
+     }
+    }
+   },
+   {
+    "line": "0320",
+    "code": "6240040",
+    "desc": "WHITE COMBINATION ARROW(STR.& RT.OR STR.& LT.)FAST DRY PAINT",
+    "qty": 28.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1055,
+      "ext": 29540
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1000,
+      "ext": 28000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 3700,
+      "ext": 103600
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1040,
+      "ext": 29120
+     }
+    }
+   },
+   {
+    "line": "0330",
+    "code": "6240045",
+    "desc": "RAILROAD CROSSING SYMBOLS - FAST DRY PAINT",
+    "qty": 14.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1560,
+      "ext": 21840
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1500,
+      "ext": 21000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 10500,
+      "ext": 147000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1555,
+      "ext": 21770
+     }
+    }
+   },
+   {
+    "line": "0340",
+    "code": "6240105",
+    "desc": "4\" YELLOW BROKEN LINES(GAPS EXC) - FAST DRY PAINT",
+    "qty": 20080.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 12,
+      "ext": 240960
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 11,
+      "ext": 220880
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 12,
+      "ext": 240960
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 12,
+      "ext": 240960
+     }
+    }
+   },
+   {
+    "line": "0350",
+    "code": "6240110",
+    "desc": "4\"YELLOW SOLID LINE(PVT.EDGE&NO PASSING ZONE)-FAST DRY PAINT",
+    "qty": 482588.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 12,
+      "ext": 5791056
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 11,
+      "ext": 5308468
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 12,
+      "ext": 5791056
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 12,
+      "ext": 5791056
+     }
+    }
+   },
+   {
+    "line": "0360",
+    "code": "6240112",
+    "desc": "6\" YELLOW SOLID LINE ON CURB/MEDIAN - FAST DRY PAINT",
+    "qty": 11120.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 105,
+      "ext": 1167600
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 100,
+      "ext": 1112000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 25,
+      "ext": 278000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 105,
+      "ext": 1167600
+     }
+    }
+   },
+   {
+    "line": "0370",
+    "code": "6261005",
+    "desc": "4\" WHITE BROKEN LINES -(GAPS EXCLUDED) - EPOXY PAINT SLOW CURE",
+    "qty": 240.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 630,
+      "ext": 151200
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 600,
+      "ext": 144000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 500,
+      "ext": 120000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 625,
+      "ext": 150000
+     }
+    }
+   },
+   {
+    "line": "0380",
+    "code": "6261110",
+    "desc": "4\"YELLOW SOLID LINES- PVT.EDGE&NO PASSING ZONE - EPOXY PAINT SLOW CURE",
+    "qty": 1020.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 425,
+      "ext": 433500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 400,
+      "ext": 408000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 500,
+      "ext": 510000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 415,
+      "ext": 423300
+     }
+    }
+   },
+   {
+    "line": "0390",
+    "code": "6271005",
+    "desc": "4\" WHITE BROKEN LINES(GAPS EXCL.)THERMOPLASTIC- 90 MIL.",
+    "qty": 28100.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 68,
+      "ext": 1910800
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 65,
+      "ext": 1826500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 50,
+      "ext": 1405000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 70,
+      "ext": 1967000
+     }
+    }
+   },
+   {
+    "line": "0400",
+    "code": "6271010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES) THERMO.- 90 MIL.",
+    "qty": 53067.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 48,
+      "ext": 2547216
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 45,
+      "ext": 2388015
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 50,
+      "ext": 2653350
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 50,
+      "ext": 2653350
+     }
+    }
+   },
+   {
+    "line": "0410",
+    "code": "6271015",
+    "desc": "8\" WHITE SOLID LINES THERMOPLASTIC - 125 MIL.",
+    "qty": 12400.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 290,
+      "ext": 3596000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 275,
+      "ext": 3410000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 100,
+      "ext": 1240000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 285,
+      "ext": 3534000
+     }
+    }
+   },
+   {
+    "line": "0420",
+    "code": "6271025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAG LINES)-THERMO.-125 MIL",
+    "qty": 3795.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 895,
+      "ext": 3396525
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 850,
+      "ext": 3225750
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 725,
+      "ext": 2751375
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 880,
+      "ext": 3339600
+     }
+    }
+   },
+   {
+    "line": "0430",
+    "code": "6271030",
+    "desc": "WHITE SINGLE ARROWS (LT, STRGHT, RT) THERMO.-125 MIL.",
+    "qty": 102.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 7895,
+      "ext": 805290
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7500,
+      "ext": 765000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 9000,
+      "ext": 918000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 7775,
+      "ext": 793050
+     }
+    }
+   },
+   {
+    "line": "0440",
+    "code": "6271035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\" - THERMOPLASTIC - 125 MIL.",
+    "qty": 46.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 8950,
+      "ext": 411700
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 8500,
+      "ext": 391000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 13000,
+      "ext": 598000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 8810,
+      "ext": 405260
+     }
+    }
+   },
+   {
+    "line": "0450",
+    "code": "6271040",
+    "desc": "WHITE COMBINATION ARROWS(STR&RT.OR STR& LT)THERMO-125MIL",
+    "qty": 14.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 10530,
+      "ext": 147420
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10000,
+      "ext": 140000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 13000,
+      "ext": 182000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 10365,
+      "ext": 145110
+     }
+    }
+   },
+   {
+    "line": "0460",
+    "code": "6271045",
+    "desc": "RAILROAD CROSSING SYMBOLS - THERMOPLASTIC - 125 MIL.",
+    "qty": 7.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 52635,
+      "ext": 368445
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 50000,
+      "ext": 350000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 20000,
+      "ext": 140000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 51805,
+      "ext": 362635
+     }
+    }
+   },
+   {
+    "line": "0470",
+    "code": "6271064",
+    "desc": "4\" YELLOW BROKEN LINES(GAPS EXC)THERMOPLASTIC - 90 MIL.",
+    "qty": 5020.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 42,
+      "ext": 210840
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 40,
+      "ext": 200800
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 50,
+      "ext": 251000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 42,
+      "ext": 210840
+     }
+    }
+   },
+   {
+    "line": "0480",
+    "code": "6271074",
+    "desc": "4\" YELLOW SOLID LINES(PVT.EDGE LINES) THERMO- 90 MIL.",
+    "qty": 120647.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 43,
+      "ext": 5187821
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 40,
+      "ext": 4825880
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 50,
+      "ext": 6032350
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 42,
+      "ext": 5067174
+     }
+    }
+   },
+   {
+    "line": "0490",
+    "code": "6300005",
+    "desc": "PERMANENT CLEAR PAVEMENT MARKERS- MONO-DIR.- 4\"X4\"",
+    "qty": 1543.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 635,
+      "ext": 979805
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 600,
+      "ext": 925800
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 700,
+      "ext": 1080100
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 625,
+      "ext": 964375
+     }
+    }
+   },
+   {
+    "line": "0500",
+    "code": "6301005",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS MONO-DIR.- 4\"X 4\" PERM. YEL.",
+    "qty": 502.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 650,
+      "ext": 326300
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 600,
+      "ext": 301200
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 700,
+      "ext": 351400
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 625,
+      "ext": 313750
+     }
+    }
+   },
+   {
+    "line": "0510",
+    "code": "6301100",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS BI-DIR.- 4\"X4\"",
+    "qty": 1936.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 635,
+      "ext": 1229360
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 600,
+      "ext": 1161600
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 700,
+      "ext": 1355200
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 625,
+      "ext": 1210000
+     }
+    }
+   },
+   {
+    "line": "0520",
+    "code": "6750275",
+    "desc": "FURNISH & INSTALL 1.0\" SCHEDULE 80 PVC CONDUIT",
+    "qty": 4200.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1970,
+      "ext": 8274000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1870,
+      "ext": 7854000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1950,
+      "ext": 8190000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1860,
+      "ext": 7812000
+     }
+    }
+   },
+   {
+    "line": "0530",
+    "code": "6770413",
+    "desc": "FURNISH & INSTL NO. 14 COPPER WIRE,1-CONDUCTOR FOR LOOP WIRE",
+    "qty": 75400.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 130,
+      "ext": 9802000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 122,
+      "ext": 9198800
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 125,
+      "ext": 9425000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 135,
+      "ext": 10179000
+     }
+    }
+   },
+   {
+    "line": "0540",
+    "code": "6780495",
+    "desc": "SAWCUT FOR LOOP DETECTOR",
+    "qty": 27400.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1075,
+      "ext": 29455000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1020,
+      "ext": 27948000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1050,
+      "ext": 28770000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1195,
+      "ext": 32743000
+     }
+    }
+   },
+   {
+    "line": "0550",
+    "code": "6800518",
+    "desc": "F&I-13\"X24\"X18\"D.ELEC.FLUSH UNDGRD.ENCLOS- (STR.POLY.CONC.)HD",
+    "qty": 60.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 96385,
+      "ext": 5783100
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 89000,
+      "ext": 5340000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 95000,
+      "ext": 5700000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 96000,
+      "ext": 5760000
+     }
+    }
+   },
+   {
+    "line": "0560",
+    "code": "6885993",
+    "desc": "TEMPORARY ADJUSTMENT OF TRAFFIC SIGNAL EQUIPMENT",
+    "qty": 20.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 160000,
+      "ext": 3200000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 150000,
+      "ext": 3000000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 160000,
+      "ext": 3200000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 750000,
+      "ext": 15000000
+     }
+    }
+   },
+   {
+    "line": "0570",
+    "code": "7204100",
+    "desc": "CONCRETE SIDEWALK(4\" UNIFORM)",
+    "qty": 300.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 12635,
+      "ext": 3790500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 12170,
+      "ext": 3651000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 10000,
+      "ext": 3000000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 14580,
+      "ext": 4374000
+     }
+    }
+   },
+   {
+    "line": "0580",
+    "code": "7204900",
+    "desc": "DETECTABLE WARNING MATERIAL",
+    "qty": 62.5,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 5265,
+      "ext": 329063
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 3300,
+      "ext": 206250
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 5500,
+      "ext": 343750
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 5730,
+      "ext": 358125
+     }
+    }
+   },
+   {
+    "line": "0590",
+    "code": "7209000",
+    "desc": "PEDESTRIAN RAMP CONSTRUCTION",
+    "qty": 125.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 19475,
+      "ext": 2434375
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 19765,
+      "ext": 2470625
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 21000,
+      "ext": 2625000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 20830,
+      "ext": 2603750
+     }
+    }
+   },
+   {
+    "line": "0600",
+    "code": "7209100",
+    "desc": "SURFACE APPLIED DETECTABLE WARNING",
+    "qty": 200.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 5265,
+      "ext": 1053000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 4220,
+      "ext": 844000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 6500,
+      "ext": 1300000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 6250,
+      "ext": 1250000
+     }
+    }
+   },
+   {
+    "line": "0610",
+    "code": "8051900",
+    "desc": "PREMASH RESET W-BEAM STRONG POST SYSTEM",
+    "qty": 500.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1975,
+      "ext": 987500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1396,
+      "ext": 698000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 2000,
+      "ext": 1000000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1955,
+      "ext": 977500
+     }
+    }
+   },
+   {
+    "line": "0620",
+    "code": "8057100",
+    "desc": "PREMASH TYPE T TL3 LEADING 50'",
+    "qty": 6.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 365000,
+      "ext": 2190000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 355747,
+      "ext": 2134482
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 350000,
+      "ext": 2100000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 361000,
+      "ext": 2166000
+     }
+    }
+   },
+   {
+    "line": "0630",
+    "code": "8100102",
+    "desc": "PERMANENT GRASSING FOR NON-PERMITTED RESURFACING PROJECTS ( ) indicates item is bid as Lump Sum",
+    "qty": 4.548,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 335000,
+      "ext": 1523580
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 350000,
+      "ext": 1591800
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 350000,
+      "ext": 1591800
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 337000,
+      "ext": 1532676
+     }
+    }
+   }
+  ],
+  "nItems": 63,
+  "reconciled": true,
+  "hardware": 0,
+  "residuals": {
+   "KING ASPHALT, INC.": 0.0,
+   "PALMETTO CORP. OF CONWAY": 0.0,
+   "REEVES CONSTRUCTION COMPANY": 0.0,
+   "ROGERS GROUP, INC.": 0.0
+  },
+  "badLines": []
+ }
+]

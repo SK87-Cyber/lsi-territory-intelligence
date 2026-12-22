@@ -1,0 +1,546 @@
+{
+ "letting": {
+  "id": "L261211",
+  "date": "Dec 11, 2026",
+  "iso": "2026-12-11",
+  "n": 1,
+  "low": 135950896.62,
+  "bids": 2,
+  "awarded": 1,
+  "rejected": 0,
+  "withdrawn": 0,
+  "awardArtifact": true,
+  "read": 1
+ },
+ "all": [
+  {
+   "id": "CN264077",
+   "call": "001",
+   "tip": "STP/NH-4(6),79020-3253-14",
+   "county": "Shelby",
+   "div": 4,
+   "desc": "THE GRADING, DRAINAGE, BRIDGES, RETAINING WALLS, SIGNALS, ITS, AND PAVING ON U.S. 78 (S.R. 4, LAMAR AVENUE) FROM THE RAINES ROAD/PERKINS ROAD INTERCHANGE TO S.R. 176 (GETWELL ROAD) IN MEMPHIS (L.M. 3.50-L.M. 5.34).",
+   "let": "Dec 11, 2026",
+   "low": "Bell & Associates Construction, LLC",
+   "lowAmt": 135950896.62,
+   "bidders": [
+    [
+     "Bell & Associates Construction, LLC",
+     135950896.62
+    ],
+    [
+     "Dement Construction Group, LLC",
+     144267436.18
+    ]
+   ],
+   "award": "awarded"
+  }
+ ],
+ "lighting": [
+  {
+   "id": "CN264077",
+   "tip": "STP/NH-4(6),79020-3253-14",
+   "county": "Shelby",
+   "div": 4,
+   "districtLabel": "Region 4",
+   "let": "Dec 11, 2026",
+   "low": "Bell & Associates Construction, LLC",
+   "lowAmt": 135950896.62,
+   "bidders": 2,
+   "l2": 4134992.79,
+   "product": 1754837.01,
+   "split": {
+    "hardware": 1754837.01,
+    "infrastructure": 2078894.53,
+    "work": 206750.88,
+    "lump": 94510.37
+   },
+   "nItems": 35,
+   "rng": [
+    3868790.58,
+    4134992.79
+   ],
+   "cls": "L2",
+   "desc": "THE GRADING, DRAINAGE, BRIDGES, RETAINING WALLS, SIGNALS, ITS, AND PAVING ON U.S. 78 (S.R. 4, LAMAR AVENUE) FROM THE RAINES ROAD/PERKINS ROAD INTERCHANGE TO S.R. 176 (GETWELL ROAD) IN MEMPHIS (L.M. 3.50-L.M. 5.34).",
+   "share": 0.03,
+   "award": "awarded",
+   "reconciled": true,
+   "residual": 0.0,
+   "quantities": [],
+   "items": [
+    {
+     "line": "",
+     "code": "714-01.20",
+     "section": "714",
+     "desc": "STRUCTURAL LIGHTING(RET. WALL NO. 5)",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "Bell & Associates Construction, LLC": 4202.21,
+      "Dement Construction Group, LLC": 3983.14
+     },
+     "sub": "lump"
+    },
+    {
+     "line": "",
+     "code": "714-01.21",
+     "section": "714",
+     "desc": "STRUCTURAL LIGHTING (RET. WALL NO. 8)",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "Bell & Associates Construction, LLC": 14104.43,
+      "Dement Construction Group, LLC": 13369.13
+     },
+     "sub": "lump"
+    },
+    {
+     "line": "",
+     "code": "714-01.22",
+     "section": "714",
+     "desc": "STRUCTURAL LIGHTING (RET. WALL NO. 9)",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "Bell & Associates Construction, LLC": 15471.94,
+      "Dement Construction Group, LLC": 14665.35
+     },
+     "sub": "lump"
+    },
+    {
+     "line": "",
+     "code": "714-01.23",
+     "section": "714",
+     "desc": "STRUCTURAL LIGHTING (RET. WALL NO. 10)",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "Bell & Associates Construction, LLC": 12437.06,
+      "Dement Construction Group, LLC": 11788.68
+     },
+     "sub": "lump"
+    },
+    {
+     "line": "",
+     "code": "714-01.24",
+     "section": "714",
+     "desc": "STRUCTURAL LIGHTING (RET. WALL NO. 11)",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "Bell & Associates Construction, LLC": 6648.85,
+      "Dement Construction Group, LLC": 6302.23
+     },
+     "sub": "lump"
+    },
+    {
+     "line": "",
+     "code": "714-01.25",
+     "section": "714",
+     "desc": "STRUCTURAL LIGHTING (RET. WALL NO. 12)",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "Bell & Associates Construction, LLC": 6253.42,
+      "Dement Construction Group, LLC": 5927.41
+     },
+     "sub": "lump"
+    },
+    {
+     "line": "",
+     "code": "714-05.05",
+     "section": "714",
+     "desc": "PULL BOXES (MLG&W STREET LIGHTING - 14\" X 24\" X 12\")",
+     "qty": 47.0,
+     "unit": "EACH",
+     "prices": {
+      "Bell & Associates Construction, LLC": 1447.53,
+      "Dement Construction Group, LLC": 1372.07
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-08.09",
+     "section": "714",
+     "desc": "LIGHT STANDARDS (45' M.H., 6' ARM)",
+     "qty": 108.0,
+     "unit": "EACH",
+     "prices": {
+      "Bell & Associates Construction, LLC": 8227.78,
+      "Dement Construction Group, LLC": 7798.84
+     },
+     "sub": "pole"
+    },
+    {
+     "line": "",
+     "code": "714-08.11",
+     "section": "714",
+     "desc": "LIGHT STANDARDS (150' HIGH MAST)",
+     "qty": 6.0,
+     "unit": "EACH",
+     "prices": {
+      "Bell & Associates Construction, LLC": 79151.84,
+      "Dement Construction Group, LLC": 75025.44
+     },
+     "sub": "pole"
+    },
+    {
+     "line": "",
+     "code": "714-08.12",
+     "section": "714",
+     "desc": "LIGHT STANDARDS (45' M.H., 6' ARM)",
+     "qty": 23.0,
+     "unit": "EACH",
+     "prices": {
+      "Bell & Associates Construction, LLC": 8227.78,
+      "Dement Construction Group, LLC": 7798.84
+     },
+     "sub": "pole"
+    },
+    {
+     "line": "",
+     "code": "714-08.28",
+     "section": "714",
+     "desc": "FOUNDATION FOR LIGHT STANDARDS - ROADWAY 45' Standard",
+     "qty": 108.0,
+     "unit": "EACH",
+     "prices": {
+      "Bell & Associates Construction, LLC": 2307.73,
+      "Dement Construction Group, LLC": 2187.42
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-08.32",
+     "section": "714",
+     "desc": "REMOVAL OF LIGHT STANDARD & FOUNDATION",
+     "qty": 168.0,
+     "unit": "EACH",
+     "prices": {
+      "Bell & Associates Construction, LLC": 1230.66,
+      "Dement Construction Group, LLC": 1166.5
+     },
+     "sub": "work"
+    },
+    {
+     "line": "",
+     "code": "714-08.46",
+     "section": "714",
+     "desc": "FOUNDATION (ONLY) FOR HIGH MAST LIGHT STANDARD",
+     "qty": 6.0,
+     "unit": "EACH",
+     "prices": {
+      "Bell & Associates Construction, LLC": 16741.21,
+      "Dement Construction Group, LLC": 15868.44
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-09.47",
+     "section": "714",
+     "desc": "LED LUMINAIRES (142 WATT)",
+     "qty": 131.0,
+     "unit": "EACH",
+     "prices": {
+      "Bell & Associates Construction, LLC": 940.73,
+      "Dement Construction Group, LLC": 891.69
+     },
+     "sub": "luminaire"
+    },
+    {
+     "line": "",
+     "code": "714-09.64",
+     "section": "714",
+     "desc": "LED LUMINAIRES-HIGH MAST (312 WATTS)",
+     "qty": 36.0,
+     "unit": "EACH",
+     "prices": {
+      "Bell & Associates Construction, LLC": 1766.62,
+      "Dement Construction Group, LLC": 1674.52
+     },
+     "sub": "luminaire"
+    },
+    {
+     "line": "",
+     "code": "714-09.83",
+     "section": "714",
+     "desc": "LED LUMINAIRES-UNDERPASS (51 WATT)",
+     "qty": 9.0,
+     "unit": "EACH",
+     "prices": {
+      "Bell & Associates Construction, LLC": 1694.76,
+      "Dement Construction Group, LLC": 1606.41
+     },
+     "sub": "luminaire"
+    },
+    {
+     "line": "",
+     "code": "714-01.03",
+     "section": "714",
+     "desc": "STRUCTURAL LIGHTING (BRIDGE NO. 3)",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "Bell & Associates Construction, LLC": 26085.44,
+      "Dement Construction Group, LLC": 24725.54
+     },
+     "sub": "lump"
+    },
+    {
+     "line": "",
+     "code": "714-01.04",
+     "section": "714",
+     "desc": "STRUCTURAL LIGHTING (BRIDGE NO. 5)",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "Bell & Associates Construction, LLC": 9307.02,
+      "Dement Construction Group, LLC": 8821.82
+     },
+     "sub": "lump"
+    },
+    {
+     "line": "",
+     "code": "714-03",
+     "section": "714",
+     "desc": "JACKED OR BORED CONDUIT",
+     "qty": 6010.0,
+     "unit": "L.F.",
+     "prices": {
+      "Bell & Associates Construction, LLC": 45.63,
+      "Dement Construction Group, LLC": 43.25
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-03.01",
+     "section": "714",
+     "desc": "DIRECT BURIAL CONDUIT (2\" PVC, SCHEDULE 40)",
+     "qty": 25860.0,
+     "unit": "L.F.",
+     "prices": {
+      "Bell & Associates Construction, LLC": 16.86,
+      "Dement Construction Group, LLC": 15.98
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-06.04",
+     "section": "714",
+     "desc": "CABLE (1/C # 8 AWG)",
+     "qty": 12650.0,
+     "unit": "L.F.",
+     "prices": {
+      "Bell & Associates Construction, LLC": 2.83,
+      "Dement Construction Group, LLC": 2.68
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-06.05",
+     "section": "714",
+     "desc": "CABLE (1/C # 6 AWG)",
+     "qty": 7340.0,
+     "unit": "L.F.",
+     "prices": {
+      "Bell & Associates Construction, LLC": 3.23,
+      "Dement Construction Group, LLC": 3.06
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-06.06",
+     "section": "714",
+     "desc": "CABLE (1/C # 4 AWG)",
+     "qty": 23310.0,
+     "unit": "L.F.",
+     "prices": {
+      "Bell & Associates Construction, LLC": 3.7,
+      "Dement Construction Group, LLC": 3.51
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-06.07",
+     "section": "714",
+     "desc": "CABLE (1/C # 2 AWG)",
+     "qty": 28530.0,
+     "unit": "L.F.",
+     "prices": {
+      "Bell & Associates Construction, LLC": 5.19,
+      "Dement Construction Group, LLC": 4.92
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-06.08",
+     "section": "714",
+     "desc": "CABLE (GROUND)",
+     "qty": 14265.0,
+     "unit": "L.F.",
+     "prices": {
+      "Bell & Associates Construction, LLC": 5.01,
+      "Dement Construction Group, LLC": 4.75
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-06.09",
+     "section": "714",
+     "desc": "CABLE (GROUND)",
+     "qty": 11655.0,
+     "unit": "L.F.",
+     "prices": {
+      "Bell & Associates Construction, LLC": 3.31,
+      "Dement Construction Group, LLC": 3.14
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-06.10",
+     "section": "714",
+     "desc": "CABLE (GROUND)",
+     "qty": 2710.0,
+     "unit": "L.F.",
+     "prices": {
+      "Bell & Associates Construction, LLC": 2.33,
+      "Dement Construction Group, LLC": 2.21
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-06.11",
+     "section": "714",
+     "desc": "CABLE (GROUND)",
+     "qty": 6325.0,
+     "unit": "L.F.",
+     "prices": {
+      "Bell & Associates Construction, LLC": 1.65,
+      "Dement Construction Group, LLC": 1.56
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-12.01",
+     "section": "714",
+     "desc": "CONTROL CENTER (NO. 1)",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "Bell & Associates Construction, LLC": 62091.63,
+      "Dement Construction Group, LLC": 41966.17
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-12.02",
+     "section": "714",
+     "desc": "CONTROL CENTER (NO. 2)",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "Bell & Associates Construction, LLC": 62091.63,
+      "Dement Construction Group, LLC": 41966.17
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-12.03",
+     "section": "714",
+     "desc": "CONTROL CENTER (NO. 3)",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "Bell & Associates Construction, LLC": 62091.63,
+      "Dement Construction Group, LLC": 41966.17
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-25.01",
+     "section": "714",
+     "desc": "ELECTRICAL CONNECTION (TO CONTROL CENTER NO. 1)",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "Bell & Associates Construction, LLC": 20588.15,
+      "Dement Construction Group, LLC": 19514.83
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-25.02",
+     "section": "714",
+     "desc": "ELECTRICAL CONNECTION (TO CONTROL CENTER NO. 2)",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "Bell & Associates Construction, LLC": 20588.15,
+      "Dement Construction Group, LLC": 19514.83
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-25.03",
+     "section": "714",
+     "desc": "ELECTRICAL CONNECTION (TO CONTROL CENTER NO. 3)",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "Bell & Associates Construction, LLC": 20588.15,
+      "Dement Construction Group, LLC": 19514.86
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-26.05",
+     "section": "714",
+     "desc": "TEMPORARY ROADWAY LIGHTING",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "Bell & Associates Construction, LLC": 282281.63,
+      "Dement Construction Group, LLC": 267565.53
+     },
+     "sub": "infrastructure"
+    }
+   ],
+   "splitHw": {
+    "luminaire": 202086.79,
+    "pole": 1552750.22,
+    "assembly": 0.0,
+    "control": 0.0
+   },
+   "lumN": 176.0,
+   "poleN": 137.0
+  }
+ ],
+ "shared": [],
+ "awards": {
+  "001": {
+   "status": "awarded",
+   "contractor": "Bell & Associates Construction, LLC",
+   "amt": 135950896.62,
+   "est": 129617795.2
+  }
+ }
+}

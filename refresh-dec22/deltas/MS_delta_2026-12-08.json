@@ -1,0 +1,80 @@
+{
+ "letting": {
+  "id": "L261208",
+  "date": "Dec 8, 2026",
+  "iso": "2026-12-08",
+  "n": 1,
+  "low": 263984.0,
+  "bids": 10,
+  "awarded": 0,
+  "rejected": 0,
+  "awardArtifact": false,
+  "tc": "MS-94",
+  "ac": null,
+  "read": 1,
+  "kind": "Special",
+  "awardDate": null,
+  "unmatched": 0
+ },
+ "all": [
+  {
+   "id": "110299301",
+   "call": "01",
+   "tip": "ER-0240-00(021) / 110299301, ER-0008-02(137) / 110300302, ER-0008-02(139) / 110377301 & ER-0008-02(138) / 110378301",
+   "county": "Covington",
+   "div": 7,
+   "desc": "Storm Damage Repairs on SR 589 and US 49, known as Federal Aid Project Nos. ER-0240-00(021) / 110299301, ER-0008-02(137) 110300302, ER-0008-02(139) / ",
+   "let": "Dec 8, 2026",
+   "low": "Gulf Coast Solutions, LLC",
+   "lowAmt": 263984.0,
+   "bidders": [
+    [
+     "Gulf Coast Solutions, LLC",
+     263984.0
+    ],
+    [
+     "C. Thornton, Inc.",
+     310723.0
+    ],
+    [
+     "Simmons Erosion Control, Inc.",
+     319844.25
+    ],
+    [
+     "Joe McGee Construction Company, Inc.",
+     360096.55
+    ],
+    [
+     "JLB Contractors, LLC",
+     398232.0
+    ],
+    [
+     "Hemphill Construction Company, Inc.",
+     398495.0
+    ],
+    [
+     "Hope Enterprises, LLC",
+     428617.0
+    ],
+    [
+     "Hayes General Construction, LLC",
+     430249.0
+    ],
+    [
+     "T. L. Wallace Construction, Inc.",
+     464750.2
+    ],
+    [
+     "Dunn Roadbuilders, LLC",
+     846474.0
+    ]
+   ],
+   "cls": "None",
+   "award": "apparent",
+   "reconciled": true,
+   "estimate": 374369.55
+  }
+ ],
+ "lighting": [],
+ "shared": []
+}

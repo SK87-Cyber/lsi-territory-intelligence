@@ -1,0 +1,211 @@
+{
+ "letting": {
+  "id": "L261202",
+  "date": "Dec 2, 2026",
+  "iso": "2026-12-02",
+  "n": 4,
+  "low": 1415385.0,
+  "bids": 30,
+  "awarded": 4,
+  "rejected": 0,
+  "awardArtifact": true,
+  "tc": "MS-92",
+  "ac": "MS-93",
+  "read": 4,
+  "kind": "Special",
+  "awardDate": "December 8, 2026",
+  "unmatched": 0
+ },
+ "all": [
+  {
+   "id": "108781303",
+   "call": "06",
+   "tip": "STBG-9999-03(382) / 1087813030 & 1087813031 & 1087813032 Bolivar",
+   "county": "Holmes & Yazoo",
+   "div": 3,
+   "desc": "Bridge Preventive Maintenance on US 61 (Bridge No. 247.7), US 51 (Bridge No. 148.4) and MS 3 (Bridge No. 38.1), known as Federal Aid Project Nos. STBG",
+   "let": "Dec 2, 2026",
+   "low": "Gibson & Associates, Inc.",
+   "lowAmt": 279625.0,
+   "bidders": [
+    [
+     "Gibson & Associates, Inc.",
+     279625.0
+    ],
+    [
+     "Ste-Bil Grading Inc.",
+     285000.0
+    ],
+    [
+     "Talbot Brothers Contracting Co., Inc.",
+     292000.0
+    ],
+    [
+     "Key, LLC",
+     345875.0
+    ],
+    [
+     "Century Construction Group, Inc.",
+     371750.0
+    ],
+    [
+     "Structural Technologies, LLC VStructural LLC",
+     459642.19
+    ],
+    [
+     "Hemphill Construction Company, Inc.",
+     497400.0
+    ],
+    [
+     "Southern Road & Bridge, LLC",
+     574375.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "estimate": 427125.0
+  },
+  {
+   "id": "310487301",
+   "call": "10",
+   "tip": "MEP-2000-00(194) / 310487301",
+   "county": "District 2",
+   "div": 2,
+   "desc": "Districtwide Emergency Maintenance Contract for Storm Damage, known as State Project No. MEP-2000-00(194) / 310487301 in District 2.",
+   "let": "Dec 2, 2026",
+   "low": "Ste-Bil Grading Inc.",
+   "lowAmt": 366288.0,
+   "bidders": [
+    [
+     "Ste-Bil Grading Inc.",
+     366288.0
+    ],
+    [
+     "Looks Great Services of MS, Inc.",
+     384736.0
+    ],
+    [
+     "Good Hope Recovery, LLC",
+     395092.0
+    ],
+    [
+     "Hemphill Construction Company, Inc.",
+     454588.0
+    ],
+    [
+     "TFR Enterprises, Inc.",
+     502007.6
+    ],
+    [
+     "DRC Emergency Services, LLC",
+     641665.0
+    ],
+    [
+     "Gulf Coast Solutions, LLC",
+     765960.0
+    ],
+    [
+     "Holliday Construction, LLC",
+     1183493.12
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "estimate": 1297020.0
+  },
+  {
+   "id": "310489301",
+   "call": "13",
+   "tip": "MEP-5000-00(252) / 310489301",
+   "county": "District 5",
+   "div": 5,
+   "desc": "Districtwide Emergency Maintenance Contract for Storm Damage, known as State Project No. MEP-5000-00(252) / 310489301 in District 5.",
+   "let": "Dec 2, 2026",
+   "low": "Looks Great Services of MS, Inc.",
+   "lowAmt": 384736.0,
+   "bidders": [
+    [
+     "Looks Great Services of MS, Inc.",
+     384736.0
+    ],
+    [
+     "Good Hope Recovery, LLC",
+     395092.0
+    ],
+    [
+     "Hemphill Construction Company, Inc.",
+     454588.0
+    ],
+    [
+     "TFR Enterprises, Inc.",
+     502007.6
+    ],
+    [
+     "DRC Emergency Services, LLC",
+     641665.0
+    ],
+    [
+     "Gulf Coast Solutions, LLC",
+     765960.0
+    ],
+    [
+     "Holliday Construction, LLC",
+     1183493.12
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "estimate": 1297020.0
+  },
+  {
+   "id": "310491301",
+   "call": "15",
+   "tip": "MEP-7000-79(394) / 310491301",
+   "county": "District 7",
+   "div": 7,
+   "desc": "Districtwide Emergency Maintenance Contract for Storm Damage, known as State Project No. MEP-7000-79(394) / 310491301 in District 7.",
+   "let": "Dec 2, 2026",
+   "low": "Looks Great Services of MS, Inc.",
+   "lowAmt": 384736.0,
+   "bidders": [
+    [
+     "Looks Great Services of MS, Inc.",
+     384736.0
+    ],
+    [
+     "Good Hope Recovery, LLC",
+     395092.0
+    ],
+    [
+     "Hemphill Construction Company, Inc.",
+     454588.0
+    ],
+    [
+     "TFR Enterprises, Inc.",
+     502007.6
+    ],
+    [
+     "DRC Emergency Services, LLC",
+     641665.0
+    ],
+    [
+     "Gulf Coast Solutions, LLC",
+     765960.0
+    ],
+    [
+     "Holliday Construction, LLC",
+     1183493.12
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "estimate": 1297020.0
+  }
+ ],
+ "lighting": [],
+ "shared": []
+}

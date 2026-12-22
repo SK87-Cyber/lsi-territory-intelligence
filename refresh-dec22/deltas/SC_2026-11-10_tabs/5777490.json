@@ -1,0 +1,228 @@
+[
+ {
+  "call": "260",
+  "cid": "5777490",
+  "county_raw": "Clarendon, Orangeburg",
+  "desc": "",
+  "tip": "",
+  "let": "November 10, 2026",
+  "ranking": [
+   {
+    "name": "SEED SLINGERS LLC",
+    "total": 1399050564
+   },
+   {
+    "name": "NJR GROUP, INC",
+    "total": 2197313188
+   }
+  ],
+  "items": [
+   {
+    "line": "0010",
+    "code": "1031000",
+    "desc": "MOBILIZATION",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "SEED SLINGERS LLC": {
+      "unit": 60692831,
+      "ext": 60692831
+     },
+     "NJR GROUP, INC": {
+      "unit": 109850000,
+      "ext": 109850000
+     }
+    }
+   },
+   {
+    "line": "0020",
+    "code": "1032010",
+    "desc": "BONDS AND INSURANCE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "SEED SLINGERS LLC": {
+      "unit": 68500000,
+      "ext": 68500000
+     },
+     "NJR GROUP, INC": {
+      "unit": 62500000,
+      "ext": 62500000
+     }
+    }
+   },
+   {
+    "line": "0030",
+    "code": "1071504",
+    "desc": "LAW ENFORCEMENT OFFICER (DPS)",
+    "qty": 100.0,
+    "unit": "HR",
+    "lump": false,
+    "prices": {
+     "SEED SLINGERS LLC": {
+      "unit": 5000,
+      "ext": 500000
+     },
+     "NJR GROUP, INC": {
+      "unit": 5000,
+      "ext": 500000
+     }
+    }
+   },
+   {
+    "line": "0040",
+    "code": "2015010",
+    "desc": "48000 SELECTED CLEARING                        LS",
+    "qty": 1.0,
+    "unit": "",
+    "lump": true,
+    "prices": {
+     "SEED SLINGERS LLC": {
+      "unit": 606872463,
+      "ext": 606872463
+     },
+     "NJR GROUP, INC": {
+      "unit": 1365333948,
+      "ext": 1365333948
+     }
+    }
+   },
+   {
+    "line": "0050",
+    "code": "6011000",
+    "desc": "TRAFFIC CONTROL",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "SEED SLINGERS LLC": {
+      "unit": 157087477,
+      "ext": 157087477
+     },
+     "NJR GROUP, INC": {
+      "unit": 178226400,
+      "ext": 178226400
+     }
+    }
+   },
+   {
+    "line": "0060",
+    "code": "6051120",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (GROUND MOUNTED)",
+    "qty": 452.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "SEED SLINGERS LLC": {
+      "unit": 2123,
+      "ext": 959596
+     },
+     "NJR GROUP, INC": {
+      "unit": 810,
+      "ext": 366120
+     }
+    }
+   },
+   {
+    "line": "0070",
+    "code": "8051655",
+    "desc": "MEDIAN CABLE BARRIER",
+    "qty": 21806.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SEED SLINGERS LLC": {
+      "unit": 1987,
+      "ext": 43328522
+     },
+     "NJR GROUP, INC": {
+      "unit": 1620,
+      "ext": 35325720
+     }
+    }
+   },
+   {
+    "line": "0080",
+    "code": "8052500",
+    "desc": "CABLE BARRIER END ANCHOR",
+    "qty": 20.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "SEED SLINGERS LLC": {
+      "unit": 621000,
+      "ext": 12420000
+     },
+     "NJR GROUP, INC": {
+      "unit": 507000,
+      "ext": 10140000
+     }
+    }
+   },
+   {
+    "line": "0090",
+    "code": "8061120",
+    "desc": "WOVEN WIRE FENCE - TYPE 1 WITH 2 STRANDS BARBED",
+    "qty": 237600.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SEED SLINGERS LLC": {
+      "unit": 1821,
+      "ext": 432669600
+     },
+     "NJR GROUP, INC": {
+      "unit": 1710,
+      "ext": 406296000
+     }
+    }
+   },
+   {
+    "line": "0100",
+    "code": "8100101",
+    "desc": "PERMANENT GRASSING FOR SMALL PROJECTS",
+    "qty": 5.0,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "SEED SLINGERS LLC": {
+      "unit": 469965,
+      "ext": 2349825
+     },
+     "NJR GROUP, INC": {
+      "unit": 805000,
+      "ext": 4025000
+     }
+    }
+   },
+   {
+    "line": "0110",
+    "code": "8156490",
+    "desc": "STABILIZED CONSTRUCTION ENTRANCE",
+    "qty": 8250.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "SEED SLINGERS LLC": {
+      "unit": 1657,
+      "ext": 13670250
+     },
+     "NJR GROUP, INC": {
+      "unit": 3000,
+      "ext": 24750000
+     }
+    }
+   }
+  ],
+  "nItems": 11,
+  "reconciled": true,
+  "hardware": 0,
+  "residuals": {
+   "SEED SLINGERS LLC": 0.0,
+   "NJR GROUP, INC": 0.0
+  },
+  "badLines": []
+ }
+]

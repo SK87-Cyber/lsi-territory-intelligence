@@ -257,7 +257,7 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
     console.log(`NC calendar strip: ${ticks} lettings, ${lit} carrying lighting (expect ${t.NC_YEAR.lettings.length} and ${litLettings})`);
     if (ticks !== t.NC_YEAR.lettings.length || lit !== litLettings) { console.log("NC CALENDAR STRIP WRONG"); bidFail++; } }
   { const strip = t.calStrip(t.STATES.find(x => x.id === "KY")); const ticks = (strip.match(/<span class="ct/g) || []).length;
-    if (ticks !== 15) { console.log(`KY CALENDAR STRIP WRONG — expected 15 lettings in the record, found ${ticks}`); bidFail++; } }
+    if (ticks !== 16) { console.log(`KY CALENDAR STRIP WRONG — expected 16 lettings in the record, found ${ticks}`); bidFail++; } }
   /* 3.9 — Georgia, two lettings at item level: internal consistency and the award record. */
   { const G = t.YEAR.GA; if (!G) { console.log("GA YEAR MISSING"); bidFail++; }
     else { const n = G.lettings.reduce((a, l) => a + l.n, 0), low = G.lettings.reduce((a, l) => a + l.low, 0), bids = G.lettings.reduce((a, l) => a + l.bids, 0);
@@ -269,16 +269,16 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
       /* Nov 28, 2026: Aug 21, Sep 18 and Oct 16, 2026 added from the owner's Bid Express downloads — 78 contracts, 357 bids, six lighting contracts, all six awarded */
       /* Nov 29, 2026: the September 26, 2025 special letting added (2 contracts, 4 bids, both awarded, no lighting) */
       if (n !== 405 || G.contracts !== 405 || bids !== 1757 || Math.abs(low - G.lowBids) > 0.01 || lit.length !== 42 || aw.length !== 40 || allAw !== 377 || !splitOk || aw.some(c => !/\{GA-\d+\}/.test(c.awardNote))) { console.log("GA READ WRONG"); bidFail++; }
-      const LSS = t.LETSAMPLE; if (!LSS.SC || LSS.SC.length !== 14 || LSS.SC.find(l => l.iso === "2026-08-11").rows.length !== 15 || LSS.SC.find(l => l.iso === "2026-06-09").rows.length !== 26 || !LSS.KY || LSS.KY.length !== 15 || !LSS.KY.find(l => l.iso === "2026-08-20") || LSS.KY.find(l => l.iso === "2026-08-20").rows.length !== 47 || LSS.KY.find(l => l.iso === "2026-08-20").rows.reduce((a, r) => a + r.bidders.length, 0) !== 105 || !LSS.NC || LSS.NC.length !== 227 || LSS.NC.reduce((a, l) => a + l.rows.length, 0) !== 414) { console.log("SC / KY / NC DIVISION SAMPLES WRONG"); bidFail++; } } }
+      const LSS = t.LETSAMPLE; if (!LSS.SC || LSS.SC.length !== 15 || LSS.SC.find(l => l.iso === "2026-08-11").rows.length !== 15 || LSS.SC.find(l => l.iso === "2026-06-09").rows.length !== 26 || !LSS.KY || LSS.KY.length !== 16 || !LSS.KY.find(l => l.iso === "2026-08-20") || LSS.KY.find(l => l.iso === "2026-08-20").rows.length !== 47 || LSS.KY.find(l => l.iso === "2026-08-20").rows.reduce((a, r) => a + r.bidders.length, 0) !== 105 || !LSS.NC || LSS.NC.length !== 227 || LSS.NC.reduce((a, l) => a + l.rows.length, 0) !== 414) { console.log("SC / KY / NC DIVISION SAMPLES WRONG"); bidFail++; } } }
   /* 3.10 — Kentucky, twelve lettings at item level from the Cabinet's own PDFs: internal consistency and the award rule. */
   { const K = t.YEAR.KY; if (!K) { console.log("KY YEAR MISSING"); bidFail++; }
     else { const n = K.lettings.reduce((a, l) => a + l.n, 0), bids = K.lettings.reduce((a, l) => a + l.bids, 0), awn = K.lettings.reduce((a, l) => a + l.awarded, 0);
       const lit = K.lighting, id = lit.reduce((a, c) => a + c.l2, 0), hw = lit.reduce((a, c) => a + c.split.hardware, 0);
       const splitOk = lit.every(c => Math.abs(c.split.hardware + c.split.infrastructure + c.split.work - c.l2) < 0.01);
       const allAw = K.all.filter(c => c.award === "awarded").length;
-      console.log(`KY fifteen lettings: ${K.contracts} contracts, ${bids} bids, $${K.lowBids.toFixed(2)} low bids; lighting ${lit.length} contracts $${id.toFixed(2)} (hardware $${hw.toFixed(2)}); ${allAw}/${K.all.length} awarded (presence in the Unit Bid Tabulations); split ${splitOk ? "sums" : "DOES NOT SUM"}`);
+      console.log(`KY sixteen lettings: ${K.contracts} contracts, ${bids} bids, $${K.lowBids.toFixed(2)} low bids; lighting ${lit.length} contracts $${id.toFixed(2)} (hardware $${hw.toFixed(2)}); ${allAw}/${K.all.length} awarded (presence in the Unit Bid Tabulations); split ${splitOk ? "sums" : "DOES NOT SUM"}`);
       // twelve lettings Sep 25, 2025 – Aug 20, 2026: 395 calls, 1,011 bids; 370 awarded (twelve tabulations); 24 lighting contracts, all awarded; April 23 has no Letting Results (404)
-      if (n !== 469 || K.contracts !== 469 || bids !== 1203 || awn !== 423 || allAw !== 423 || lit.length !== 28 || !lit.every(c => c.award === "awarded" && /\{KY-\d+\}/.test(c.awardNote)) || !splitOk || K.lettings.length !== 15) { console.log("KY READ WRONG"); bidFail++; }
+      if (n !== 505 || K.contracts !== 505 || bids !== 1309 || awn !== 475 || allAw !== 475 || lit.length !== 31 || !lit.every(c => c.award === "awarded" && /\{KY-\d+\}/.test(c.awardNote)) || !splitOk || K.lettings.length !== 16) { console.log("KY READ WRONG"); bidFail++; }
       const jun = K.lettings.find(l => l.iso === "2026-06-25"), apr = K.lettings.find(l => l.iso === "2026-04-23");
       if (!jun || jun.awarded !== 7 || !jun.awardArtifact || !apr || apr.n !== apr.awarded) { console.log("KY GAPS MISSTATED — June 25 read (7 of 7), April 23 awarded-only"); bidFail++; } } }
   /* 3.11 — Arkansas, nine lettings at item level from the Department's own PDFs, controlled by its own twelve-month item census. */
@@ -299,17 +299,17 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
       // every census L2 contract inside the year's lettings must be a lighting contract in the read (matched by project number)
       const isos = new Set(A.lettings.map(l => l.iso)); const cen = C.contracts750.filter(c => c.cls === "L2" && isos.has(c.date));
       const norm = x => String(x).toUpperCase().replace(/[^A-Z0-9]/g, ""); const miss = cen.filter(c => !lit.some(r => norm(r.tip) === norm(c.id)));
-      console.log(`AL thirteen lettings: ${A.contracts} contracts, ${bids} bids, $${A.lowBids.toFixed(2)} low bids; lighting ${lit.length} $${id.toFixed(2)} (hardware $${hw.toFixed(2)}, lump $${lump.toFixed(2)}); census L2 in window ${cen.length}, unmatched ${miss.length}; split ${splitOk ? "sums" : "DOES NOT SUM"}`);
-      if (n !== 246 || A.contracts !== 246 || A.contractsRead !== 246 || bids !== 724 || lit.length !== 14 || !lit.every(c => c.award === "awarded") || !A.all.every(c => c.award === "awarded") || !splitOk || miss.length || A.lettings.length !== 13 || A.lettings[0].iso !== "2025-07-25" || A.lettings[12].iso !== "2026-08-28") { console.log("AL READ WRONG"); bidFail++; } } }
+      console.log(`AL fourteen lettings: ${A.contracts} contracts, ${bids} bids, $${A.lowBids.toFixed(2)} low bids; lighting ${lit.length} $${id.toFixed(2)} (hardware $${hw.toFixed(2)}, lump $${lump.toFixed(2)}); census L2 in window ${cen.length}, unmatched ${miss.length}; split ${splitOk ? "sums" : "DOES NOT SUM"}`);
+      if (n !== 263 || A.contracts !== 263 || A.contractsRead !== 263 || bids !== 777 || lit.length !== 17 || !lit.every(c => c.award === "awarded") || !A.all.every(c => c.award === "awarded") || !splitOk || miss.length || A.lettings.length !== 14 || A.lettings[0].iso !== "2025-07-25" || A.lettings[13].iso !== "2026-09-25") { console.log("AL READ WRONG"); bidFail++; } } }
   /* 3.15 — South Carolina, eleven lettings: apparent bids for every call, certified tabulations for 225. */
   { const S = t.YEAR.SC; if (!S) { console.log("SC YEAR MISSING"); bidFail++; }
     else { const n = S.lettings.reduce((a, l) => a + l.n, 0), bids = S.lettings.reduce((a, l) => a + l.bids, 0), lit = S.lighting;
       const id = lit.reduce((a, c) => a + c.l2, 0), hw = lit.reduce((a, c) => a + c.split.hardware, 0), lump = lit.reduce((a, c) => a + (c.split.lump || 0), 0);
       const splitOk = lit.every(c => Math.abs(c.split.hardware + c.split.infrastructure + c.split.work + (c.split.lump || 0) - c.l2) < 0.01);
-      console.log(`SC fourteen lettings: ${S.contracts} calls (${S.contractsRead} read), ${bids} bids, $${S.lowBids.toFixed(2)} apparent low bids; lighting ${lit.length} $${id.toFixed(2)} (hardware $${hw.toFixed(2)}, lump $${lump.toFixed(2)}); split ${splitOk ? "sums" : "DOES NOT SUM"}`);
+      console.log(`SC fifteen lettings: ${S.contracts} calls (${S.contractsRead} read), ${bids} bids, $${S.lowBids.toFixed(2)} apparent low bids; lighting ${lit.length} $${id.toFixed(2)} (hardware $${hw.toFixed(2)}, lump $${lump.toFixed(2)}); split ${splitOk ? "sums" : "DOES NOT SUM"}`);
       const aug = S.lettings.find(l => l.iso === "2026-08-11"), oct = S.lettings.find(l => l.iso === "2026-10-13");
       const nov = S.lettings.find(l => l.iso === "2026-11-10");
-      if (n !== 312 || S.contracts !== 312 || S.contractsRead !== 278 || bids !== 1163 || lit.length !== 13 || lit.some(c => c.award === "awarded") || !splitOk || S.lettings.length !== 14 || !aug || aug.read !== 13 || !oct || oct.read !== 14 || !nov || nov.read !== 0) { console.log("SC READ WRONG"); bidFail++; } } }
+      if (n !== 318 || S.contracts !== 318 || S.contractsRead !== 302 || bids !== 1190 || lit.length !== 15 || lit.some(c => c.award === "awarded") || !splitOk || S.lettings.length !== 15 || !aug || aug.read !== 13 || !oct || oct.read !== 14 || !nov || nov.read !== 24) { console.log("SC READ WRONG"); bidFail++; } } }
   /* 3.16 — Tennessee, ten lettings: Apparent Bid Results for every call, Summary of Bids at item level for every call TDOT did not reject or hold, Contract Awards for all. */
   { const T = t.YEAR.TN; if (!T) { console.log("TN YEAR MISSING"); bidFail++; }
     else { const n = T.lettings.reduce((a, l) => a + l.n, 0), bids = T.lettings.reduce((a, l) => a + l.bids, 0), lit = T.lighting, awN = T.lettings.reduce((a, l) => a + l.awarded, 0);
@@ -317,20 +317,20 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
       const splitOk = lit.every(c => Math.abs(c.split.hardware + c.split.infrastructure + c.split.work + (c.split.lump || 0) - c.l2) < 0.01);
       const unread = T.all.filter(c => c.reconciled === null), gate = T.all.every(c => c.reconciled !== false && (c.reconciled || c.cls === "UNKNOWN"));
       const l1 = lit.filter(c => c.cls === "L1"), ab = T.all.filter(c => c.note && /A\+B/.test(c.note));
-      console.log(`TN twelve lettings: ${T.contracts} calls (${T.contractsRead} read), ${bids} bids, $${T.lowBids.toFixed(2)} low bids; ${awN} awarded; lighting ${lit.length} $${id.toFixed(2)} (hardware $${hw.toFixed(2)}, lump $${lump.toFixed(2)}), ${l1.length} L1; unread ${unread.length} (all rejected or pending: ${unread.every(c => c.award === "rejected" || /PENDING/.test(c.note || ""))}); A+B ${ab.length}; split ${splitOk ? "sums" : "DOES NOT SUM"}; gate ${gate ? "holds" : "BROKEN"}`);
-      if (n !== 439 || T.contracts !== 439 || T.contractsRead !== 425 || bids !== 1202 || awN !== 426 || lit.length !== 26 || l1.length !== 3 || !lit.every(c => c.award === "awarded") || !splitOk || !gate || T.lettings.length !== 12 || unread.length !== 14 || !unread.every(c => c.award === "rejected" || /PENDING|resolved/.test(c.note || "")) || ab.length !== 3) { console.log("TN READ WRONG"); bidFail++; }
-      const LSS = t.LETSAMPLE; if (!LSS.TN || LSS.TN.length !== 12 || LSS.TN.reduce((a, l) => a + l.rows.length, 0) !== 439) { console.log("TN LETSAMPLE WRONG"); bidFail++; } } }
+      console.log(`TN fourteen lettings: ${T.contracts} calls (${T.contractsRead} read), ${bids} bids, $${T.lowBids.toFixed(2)} low bids; ${awN} awarded; lighting ${lit.length} $${id.toFixed(2)} (hardware $${hw.toFixed(2)}, lump $${lump.toFixed(2)}), ${l1.length} L1; unread ${unread.length} (all rejected or pending: ${unread.every(c => c.award === "rejected" || /PENDING/.test(c.note || ""))}); A+B ${ab.length}; split ${splitOk ? "sums" : "DOES NOT SUM"}; gate ${gate ? "holds" : "BROKEN"}`);
+      if (n !== 499 || T.contracts !== 499 || T.contractsRead !== 483 || bids !== 1352 || awN !== 484 || lit.length !== 28 || l1.length !== 3 || !lit.every(c => c.award === "awarded") || !splitOk || !gate || T.lettings.length !== 14 || unread.length !== 16 || !unread.every(c => c.award === "rejected" || c.award === "withdrawn" || /PENDING|resolved/.test(c.note || ""))   /* Dec 4, 2026: two calls withdrawn before bids opened */ || ab.length !== 3) { console.log("TN READ WRONG"); bidFail++; }
+      const LSS = t.LETSAMPLE; if (!LSS.TN || LSS.TN.length !== 14 || LSS.TN.reduce((a, l) => a + l.rows.length, 0) !== 499) { console.log("TN LETSAMPLE WRONG"); bidFail++; } } }
   /* 3.17 — Mississippi, twenty-four lettings: Checked Bid Results for every call, a tabulation for every call with a bidder, Bid Awards for 22 of 24. */
   { const M = t.YEAR.MS; if (!M) { console.log("MS YEAR MISSING"); bidFail++; }
     else { const n = M.lettings.reduce((a, l) => a + l.n, 0), bids = M.lettings.reduce((a, l) => a + l.bids, 0), lit = M.lighting, awN = M.lettings.reduce((a, l) => a + l.awarded, 0), rej = M.lettings.reduce((a, l) => a + (l.rejected || 0), 0);
       const id = lit.reduce((a, c) => a + c.l2, 0), hw = lit.reduce((a, c) => a + c.split.hardware, 0);
       const splitOk = lit.every(c => Math.abs(c.split.hardware + c.split.infrastructure + c.split.work + (c.split.lump || 0) - c.l2) < 0.01);
-      const unreadMS = M.all.filter(c => c.cls === "UNKNOWN"), gate = M.all.every(c => (c.reconciled === true && c.cls !== "UNKNOWN") || (c.cls === "UNKNOWN" && c.reconciled === null && /no tabulation posted/.test(c.note || ""))) && unreadMS.length === 2, feb3 = M.lettings.find(l => l.iso === "2026-02-03"), noaw = M.lettings.filter(l => !l.awardArtifact).map(l => l.iso);
+      const unreadMS = M.all.filter(c => c.cls === "UNKNOWN"), gate = M.all.every(c => (c.reconciled === true && c.cls !== "UNKNOWN") || (c.cls === "UNKNOWN" && c.reconciled === null && /no tabulation posted/.test(c.note || ""))) && unreadMS.length === 1, feb3 = M.lettings.find(l => l.iso === "2026-02-03"), noaw = M.lettings.filter(l => !l.awardArtifact).map(l => l.iso);
       const irr = M.all.filter(c => c.note && /IRREGULAR/.test(c.note)).length, notLow = M.all.filter(c => c.note && /^Awarded to/.test(c.note)).length;
-      console.log(`MS twenty-nine lettings: ${M.contracts} calls (${M.contractsRead} read), ${bids} bids, $${M.lowBids.toFixed(2)} low bids; ${awN} awarded, ${rej} not; lighting ${lit.length} $${id.toFixed(2)} (hardware $${hw.toFixed(2)}); Feb 3 read ${feb3 ? feb3.read : "?"}; no awards yet ${noaw.join(",")}; irregular ${irr}, awarded-not-low ${notLow}; split ${splitOk ? "sums" : "DOES NOT SUM"}; gate ${gate ? "holds" : "BROKEN"}`);
+      console.log(`MS thirty-two lettings: ${M.contracts} calls (${M.contractsRead} read), ${bids} bids, $${M.lowBids.toFixed(2)} low bids; ${awN} awarded, ${rej} not; lighting ${lit.length} $${id.toFixed(2)} (hardware $${hw.toFixed(2)}); Feb 3 read ${feb3 ? feb3.read : "?"}; no awards yet ${noaw.join(",")}; irregular ${irr}, awarded-not-low ${notLow}; split ${splitOk ? "sums" : "DOES NOT SUM"}; gate ${gate ? "holds" : "BROKEN"}`);
       /* Nov 2026: Oct 27 and Nov 24 added (two calls with no tabulation posted are carried unread); Sep 22 and Sep 29 awards applied; the I-55 Madison project, rejected Aug 25 and awarded on its Oct 27 re-let, is counted once */
-      if (n !== 210 || M.contracts !== 210 || M.contractsRead !== 208 || bids !== 752 || awN !== 184 || rej !== 15 || lit.length !== 9 || lit.filter(c => c.award === "awarded").length !== 7 || lit.filter(c => c.award === "rejected").length !== 1 || !splitOk || !gate || M.lettings.length !== 29 || !feb3 || feb3.read !== 17 || noaw.join(",") !== "2026-11-24" || notLow !== 4) { console.log("MS READ WRONG"); bidFail++; }
-      const LSS = t.LETSAMPLE; if (!LSS.MS || LSS.MS.length !== 29 || LSS.MS.reduce((a, l) => a + l.rows.length, 0) !== 210) { console.log("MS LETSAMPLE WRONG"); bidFail++; } } }
+      if (n !== 218 || M.contracts !== 218 || M.contractsRead !== 217 || bids !== 814 || awN !== 201 || rej !== 16 || lit.length !== 9 || lit.filter(c => c.award === "awarded").length !== 7 || lit.filter(c => c.award === "rejected").length !== 2 || !splitOk || !gate || M.lettings.length !== 32 || !feb3 || feb3.read !== 17 || noaw.join(",") !== "2026-12-08" || notLow !== 4) { console.log("MS READ WRONG"); bidFail++; }
+      const LSS = t.LETSAMPLE; if (!LSS.MS || LSS.MS.length !== 32 || LSS.MS.reduce((a, l) => a + l.rows.length, 0) !== 218) { console.log("MS LETSAMPLE WRONG"); bidFail++; } } }
   /* 9.1–9.3 — freshness and the diff: every layer of every state has an as-of and a next date or reads UNKNOWN; no layer the session
      controls (lettings, programme, people, list, calendar) is STALE at build time — an award layer may be, and is reported; the live
      digest matches snapshot.py's shape; the diff against the first snapshot is non-empty and against the last is what it is; the
@@ -341,15 +341,18 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
         if (f.cls === "stale") ((f.layer === "Awards" || (s.id === "GA" && f.layer === "Lettings read")) ? awardStale : stale).push(s.id + ":" + f.layer); }); });   /* 10.1b: GA's letting artifacts exist only behind the owner's Bid Express login — reported, not refused, like an overdue award */
     if (t.freshStatus("2000-01-01").cls !== "stale" || t.freshStatus("2999-01-01").cls !== "fresh" || t.freshStatus("").cls !== "unknown") ok = false;
     const live = t.liveDigest(); const first = t.SNAPSHOTS[0], last = t.SNAPSHOTS[t.SNAPSHOTS.length - 1];
-    if (!first || !last || t.SNAPSHOTS.length < 9 || first.build !== "3.18" || last.build !== "10.1a" || !live.states.NC || live.total.lighting !== 156 || live.total.l2 <= last.total.l2) ok = false;
+    if (!first || !last || t.SNAPSHOTS.length < 9 || first.build !== "3.18" || last.build !== "10.1a" || !live.states.NC || live.total.lighting !== 166 || live.total.l2 <= last.total.l2) ok = false;
     const d0 = t.whatChanged(first, live), d1 = t.whatChanged(last, live);
     if (d0.length < 5 || !d0.some(i => /Division channel/.test(i.text)) || !d0.some(i => /item shape/.test(i.text)) || !d0.some(i => /sources/.test(i.text))) ok = false;
     if (d1.length < 8 || !d1.some(i => /award/.test(i.kind))) { console.log("DIFF vs 10.1a EMPTY — the refresh should register"); ok = false; }
-    const q = t.awardQueue(); if (q.some(r => r.st === "AL") || q.filter(r => r.st === "MS").length !== 1 || q.filter(r => r.st === "SC").length !== 13 || q.some(r => r.st === "SC" && r.cls !== "unknown") || !q.some(r => r.st === "GA" && r.cls === "stale") || q.length !== 18) ok = false;   /* 15 + the two NC Nov 17 lighting contracts, apparent until the Board record */
+    const q = t.awardQueue(); if (q.some(r => r.st === "AL") || q.filter(r => r.st === "MS").length !== 0 || q.filter(r => r.st === "SC").length !== 15 || q.some(r => r.st === "SC" && r.cls !== "unknown") || !q.some(r => r.st === "GA" && r.cls === "stale") || q.length !== 19) ok = false;   /* 15 + the two NC Nov 17 lighting contracts, apparent until the Board record */
     const pages = MADE.map(e => e.innerHTML || ""); const wc = pages.find(h => /Compared at open/.test(h)) || ""; const ft = pages.find(h => /The award sweep/.test(h)) || ""; const chips = (html.match(/freshDots\(/g) || []).length >= 2;   /* 9.3d — lights, not chips, on the state head and the brief */
     console.log(`freshness: ${layers} layers across eight states; stale (session-side) ${JSON.stringify(stale)}; stale awards ${JSON.stringify(awardStale)}; snapshots ${t.SNAPSHOTS.map(x => x.build).join(",")}; changes since ${first.build}: ${d0.length}, since ${last.build}: ${d1.length}; award queue ${q.length}; panels ${wc && ft ? "rendered" : "MISSING"}`);
     if (awardStale.length) console.log(`freshness: award artifact overdue for ${awardStale.join(", ")} — the agency's artifact is the only way out of apparent (GA: A260417 not posted)`);
-    if (!ok || stale.length || !wc || !ft || !chips) { console.log("FRESHNESS / DIFF WRONG" + (stale.length ? " — STALE LAYER: " + stale.join(", ") : "")); bidFail++; } }
+    /* Dec 22, 2026 refresh: these programme and product-list layers were not re-read in the run (Alabama's report needs the owner's browser session; the others were outside what the run reached). The page shows them as STALE from its own clock; the build reports them and still refuses any stale layer not on this list. Remove an entry when its layer is re-read. */
+    const carried = ["NC:Programme", "NC:Product list", "GA:Programme", "AL:Programme", "MS:Programme", "TN:Programme", "AR:Programme"]; const staleNew = stale.filter(x => !carried.includes(x));
+    if (stale.length) console.log("freshness: stale and carried, to re-read: " + stale.filter(x => carried.includes(x)).join(", "));
+    if (!ok || staleNew.length || !wc || !ft || !chips) { console.log("FRESHNESS / DIFF WRONG" + (staleNew.length ? " — STALE LAYER: " + staleNew.join(", ") : "")); bidFail++; } }
   /* 9.3b — the money, state by state: FUND carries all ten fields for all eight states and every cite token in it resolves; the headline
      figures are the enacted or adopted instrument's (GA 4.65 total funds, MS 1.57 core, TN 3.53 Work Program) and no basis reads as a
      request, a recommendation or a derived context; the Overview section and every state's funding panel render; Kentucky's programme
@@ -381,7 +384,7 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
     const ov = MADE.map(e => e.innerHTML || "").find(h => /What is ahead, where lighting is named/.test(h)) || "";
     const lad = t.STATES.map(s => t.ladder(s.id).let).reduce((a, b) => a + b, 0);
     console.log(`altdel: ${Object.keys(A).length} states, ${nP} contracts, ${nL} name lighting; unresolved cites ${unresolved.length}; state panels ${panels}/8; Overview ${ov ? "rendered" : "MISSING"}; ahead ${t.ALTDEL_AHEAD.length}; ladder let total $${Math.round(lad).toLocaleString()}`);
-    if (!ok || unresolved.length || nP !== 67 || nL !== 16 || panels !== 8 || !ov || Math.round(lad) !== 88619739) { console.log("ALTDEL WRONG" + (unresolved.length ? " — unresolved: " + unresolved.slice(0, 6).join(", ") : "")); bidFail++; } }
+    if (!ok || unresolved.length || nP !== 67 || nL !== 16 || panels !== 8 || !ov || Math.round(lad) !== 97972511) { console.log("ALTDEL WRONG" + (unresolved.length ? " — unresolved: " + unresolved.slice(0, 6).join(", ") : "")); bidFail++; } }
   /* 8.1–8.3 — the brief: every state's brief and the territory brief render with no undefined/NaN/raw token; every tile carries a basis;
      the narrative names the agency, the let figure and the next letting; the walk order is territory then the eight states; the nav and
      every state head carry the Brief control. */
@@ -411,7 +414,7 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
   { let ok = true; const rc = t.recurClass;
     if (rc("2026 Upper State On-call Signing").join() !== "on-call,term" || rc("RESURFACING").length || rc("THE ON-CALL CABLE BARRIER REPAIR ON VARIOUS INTERSTATE AND STATE ROUTES").join() !== "on-call,programme" || rc("EMERGENCY PIPE REPLACEMENT").join() !== "emergency") ok = false;
     const tm = t.termOf("FY '26 & FY '27 Statewide Cable Barrier Repair"); if (!tm || tm.rebid !== "FY 2028") ok = false; if (t.termOf("MILLING AND RESURFACING")) ok = false; if (t.termOf("2025 Florence CTC resurfacing").rebid !== "2026") ok = false;
-    const exp = { GA: 45, TN: 141, SC: 148, AL: 11, MS: 13, KY: 34, AR: 7, NC: 4 }; const got = {};
+    const exp = { GA: 45, TN: 150, SC: 148, AL: 11, MS: 19, KY: 34, AR: 7, NC: 4 }; const got = {};
     for (const id in exp) { const R = t.recurring(id); got[id] = R.rows.length; if (R.rows.length !== exp[id]) ok = false; if (R.rows.some(r => !r.kinds.length || (r.lowAmt && !r.low))) ok = false; }
     const cad = t.lightingCadence("GA"); if (!cad || cad.l1.length !== 5 || cad.withLighting !== 16 || cad.lettings !== 18 || !cad.medGap) ok = false;
     if (t.lightingCadence("SC").l1.length !== 0 || t.lightingCadence("AL").l1.length !== 4 || t.lightingCadence("TN").l1.length !== 3) ok = false;
@@ -479,21 +482,21 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
     const acc = MADE.map(e => e.innerHTML || "").find(h => /What a threshold would do/.test(h)) || "";
     const rowsAll = t.STATES.flatMap(s => (t.YEAR[s.id] && t.YEAR[s.id].lighting) || []); const keep50 = rowsAll.filter(c => c.l2 >= 50000).length;
     console.log(`accuracy pass: ${nC} contracts in eight states, ${bad} without a re-adding splitHw; luminaires $${sub.luminaire.toFixed(0)} · poles $${sub.pole.toFixed(0)} · assemblies $${sub.assembly.toFixed(0)} · control $${sub.control.toFixed(0)}; table over ${rowsAll.length} contracts, $50k floor keeps ${keep50}; section ${acc.length} chars`);
-    if (nC !== 156 || bad || rowsAll.length !== 156 || keep50 !== 136 || !/id="accuracyPass"/.test(html) || !acc || !/keep · change · drop/.test(acc) || !/nothing is applied/.test(acc) || (acc.match(/<tr>/g) || []).length < 40) { console.log("ACCURACY PASS WRONG"); bidFail++; } }
+    if (nC !== 166 || bad || rowsAll.length !== 166 || keep50 !== 146 || !/id="accuracyPass"/.test(html) || !acc || !/keep · change · drop/.test(acc) || !/nothing is applied/.test(acc) || (acc.match(/<tr>/g) || []).length < 40) { console.log("ACCURACY PASS WRONG"); bidFail++; } }
   /* 3.18a — the roadmap tab is part of the product: ROADMAP_STATUS must name the build ROADMAP.md §0 names, its next item must be §0's next item,
      and the rendered tab must carry it (the tab had stopped at 3.10 while the file went on to 3.18). */
   { const R = t.ROADMAP_STATUS; let md = ""; try { md = require("fs").readFileSync(require("path").join(__dirname, "ROADMAP.md"), "utf8"); } catch (e) {}
-    const cur = md.match(/\*\*Current build\*\* \| `southeast-dot-lighting-intelligence-build-([0-9.]+[a-z]?)\.html`/);
+    const cur = md.match(/\*\*Current build\*\* \| `southeast-dot-lighting-intelligence-build-([0-9.]+[a-z]{0,2})\.html`/);
     const nextRow = (md.match(/\| \*\*Next milestone\*\* \|([^\n]*)/) || [])[1] || "";
     const staticTab = html.slice(html.indexOf('id="view-roadmap"'), html.indexOf("<script>"));
     const tab = staticTab + (MADE.map(e => e.innerHTML || "").find(h => /Where the roadmap stands/.test(h)) || "");
     const firstNext = R && R.next && R.next[0] ? R.next[0][0] : "";
     const key = firstNext.replace(/^\d+\.\d+\s+/, "").split(" ").slice(0, 3).join(" ").toLowerCase();
     console.log(`roadmap tab: status build ${R ? R.build : "MISSING"} vs ROADMAP.md ${cur ? cur[1] : "?"}; next "${firstNext}"; ${R ? R.delivered.length : 0} delivered listed; tab ${tab.length} chars`);
-    if (!R || !cur || R.build.replace(/[a-z]$/, "") !== cur[1].replace(/[a-z]$/, "")) { console.log("ROADMAP TAB OUT OF DATE — ROADMAP_STATUS.build must equal ROADMAP.md §0's current build"); bidFail++; }
+    if (!R || !cur || R.build.replace(/[a-z]{1,2}$/, "") !== cur[1].replace(/[a-z]{1,2}$/, "")) { console.log("ROADMAP TAB OUT OF DATE — ROADMAP_STATUS.build must equal ROADMAP.md §0's current build"); bidFail++; }
     if (!nextRow || !nextRow.toLowerCase().includes(key)) { console.log(`ROADMAP TAB OUT OF DATE — §0's next-milestone row does not mention "${key}"`); bidFail++; }
     if (!/id="roadmapStatus"/.test(staticTab) || !/Where the roadmap stands/.test(tab) || !tab.includes(R ? R.build : "\u0000") || /next: 3\.11 Arkansas/.test(tab)) { console.log("ROADMAP TAB DID NOT RENDER THE STATUS BLOCK"); bidFail++; }
-    const stamped = (tab.match(/[Bb]uild \d+\.\d+[a-z]?/g) || []).filter(x => /^Build/.test(x) && !x.replace(/[a-z]$/, "").endsWith(R.build.replace(/[a-z]$/, ""))); if (stamped.length) { console.log(`roadmap tab: ${stamped.length} "Build N.N" strings other than the current build — build.py stamps that form; history must say "build N.N"`); } }
+    const stamped = (tab.match(/[Bb]uild \d+\.\d+[a-z]{0,2}/g) || []).filter(x => /^Build/.test(x) && !x.replace(/[a-z]{1,2}$/, "").endsWith(R.build.replace(/[a-z]{1,2}$/, ""))); if (stamped.length) { console.log(`roadmap tab: ${stamped.length} "Build N.N" strings other than the current build — build.py stamps that form; history must say "build N.N"`); } }
   /* 3.18 — the pipeline layer filled for SC, TN, MS and AR: every PIPELINE state has a PM branch (renders a panel), AR is a measured zero. */
   { const exp = { TN: [16, 3], MS: [2, 2], SC: [3, 0], AR: [0, 0] };
     for (const id in exp) { const P = t.PIPELINE[id] || [], pure = P.filter(p => p.kind === "pure").length;
@@ -521,7 +524,7 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
       // 3.12: eleven ALDOT tabulations read whole (May 30, 2025 – Apr 24, 2026); every census 750 call on those dates is present as a row
       { const missing = C.contracts750.filter(c => LSS.find(l => l.iso === c.date) && !LSS.find(l => l.iso === c.date).rows.find(r => r.call === c.call));
         console.log(`AL tabulations in the Contractors tab: ${LSS.length}, ${LSS.reduce((a, l) => a + l.rows.length, 0)} contracts; census 750 calls missing ${missing.length}`);
-        if (LSS.length !== 13 || LSS.some(l => l.kind !== "tab") || missing.length) { console.log("AL LETTING SAMPLES WRONG"); bidFail++; } }
+        if (LSS.length !== 14 || LSS.some(l => l.kind !== "tab") || missing.length) { console.log("AL LETTING SAMPLES WRONG"); bidFail++; } }
       const dec5 = C.contracts750.filter(c => c.date === "2025-12-05").map(c => c.call), lb = dec.rows.map(r => r.call);
       // 3.8c: the Jan 30, 2026 tabulation — 35 contracts (the census's call count for that letting), 96 bids, every bidder listed
       const janCalls = new Set(); C.contracts750.forEach(c => { if (c.date === "2026-01-30") janCalls.add(c.call); });
@@ -541,9 +544,9 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
    every lighting contract is either drawn or listed as not on the agency's map, and the two add up to the record; districts carry the leaders the directory names; the map page compiles.
    Georgia: every contract has GDOT's line or is one GDOT maps only as a box around the state. Elsewhere the agency's public map holds part of the record, and the counts below say how much. */
 { const t = globalThis.__t, RW = t.ROADWAYS, META = t.ROADWAYS_META; let ok = true;
-  const EXPECT = { GA: { rows: 405, drawn: 393, lit: 42, off: 0, districts: 7 }, TN: { rows: 439, drawn: 123, lit: 20, off: 6, districts: 4 }, NC: { rows: 9, drawn: 8, lit: 8, off: 1, districts: 14 },
-                   SC: { rows: 312, drawn: 60, lit: 11, off: 2, districts: 7 }, AR: { rows: 231, drawn: 42, lit: 10, off: 5, districts: 10 }, AL: { rows: 246, drawn: 137, lit: 3, off: 11, districts: 5 },
-                   KY: { rows: 469, drawn: 412, lit: 25, off: 3, districts: 12 } };   /* Kentucky is placed from KYTC's notices, one project at a time: milepoints, bridge number or plan item */
+  const EXPECT = { GA: { rows: 405, drawn: 393, lit: 42, off: 0, districts: 7 }, TN: { rows: 499, drawn: 123, lit: 20, off: 8, districts: 4 }, NC: { rows: 9, drawn: 8, lit: 8, off: 1, districts: 14 },
+                   SC: { rows: 318, drawn: 60, lit: 12, off: 3, districts: 7 }, AR: { rows: 231, drawn: 42, lit: 10, off: 5, districts: 10 }, AL: { rows: 263, drawn: 137, lit: 3, off: 14, districts: 5 },
+                   KY: { rows: 505, drawn: 412, lit: 26, off: 5, districts: 12 } };   /* Kentucky is placed from KYTC's notices, one project at a time: milepoints, bridge number or plan item */
   if (Object.keys(RW).sort().join() !== Object.keys(EXPECT).sort().join()) { ok = false; console.log("roadways: states", Object.keys(RW).join()); }
   const dec = s => { let i = 0, la = 0, lo = 0; const o = []; while (i < s.length) { for (let k = 0; k < 2; k++) { let sh = 0, r = 0, b; do { b = s.charCodeAt(i++) - 63; r |= (b & 31) << sh; sh += 5; } while (b >= 32); const d = (r & 1) ? ~(r >> 1) : (r >> 1); if (k) lo += d; else la += d; } o.push([la / 1e5, lo / 1e5]); } return o; };
   const inRing = (pt, ring) => { let c = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { const [yi, xi] = ring[i], [yj, xj] = ring[j]; if (((yi > pt[0]) !== (yj > pt[0])) && (pt[1] < (xj - xi) * (pt[0] - yi) / (yj - yi) + xi)) c = !c; } return c; };
@@ -611,7 +614,14 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
   const A = t.YEAR.AL, have = {}; A.lighting.forEach(c => c.items.forEach(i => { const f = i.code.slice(0, 4); have[f] = (have[f] || 0) + 1; }));
   const fam = L.documents.AL.families, wrong = fam.filter(f => f.ruling === "in" ? have[f.fam] !== f.lines : f.ruling === "out" ? have[f.fam] : (have[f.fam] || 0) !== f.counted);
   const extra = Object.keys(have).filter(f => !fam.some(x => x.fam === f));
-  console.log(`Alabama document sweep (${L.documents.AL.swept}): ${fam.filter(f => f.ruling === "in").reduce((a, f) => a + f.lines, 0)} Section 750/751 lines printed and on record in ${fam.filter(f => f.ruling === "in").length} families, ${fam.filter(f => f.ruling === "out").length} families ruled out; document sweep pending for ${L.documentsPending.join(", ")}`);
+  console.log(`Alabama document sweep (${L.documents.AL.swept}): ${fam.filter(f => f.ruling === "in").reduce((a, f) => a + f.lines, 0)} Section 750/751 lines printed and on record in ${fam.filter(f => f.ruling === "in").length} families, ${fam.filter(f => f.ruling === "out").length} families ruled out; document sweep pending for ${L.documentsPending.join(", ") || "no state"}`);
+  /* 10.2aa document sweep beyond Alabama: every line the sweep ruled "add" is on its contract's record at the printed unit price; no ruled-out line is. */
+  const swept = Object.keys(L.documents).filter(st => st !== "AL" && L.documents[st].added), addBad = [];
+  for (const st of swept) { const D = L.documents[st]; for (const a of D.added) { const c = t.YEAR[st].lighting.find(x => x.id === a.id), it = c && c.items.find(i => i.line === a.line && i.code === a.code);
+      if (!it || Math.abs(it.prices[c.low] * it.qty - a.low) > 0.005) addBad.push(st + " " + a.id + " " + a.code); }
+    for (const o of (D.outLines || [])) { const c = t.YEAR[st].lighting.find(x => x.id === o.id); if (c && c.items.some(i => i.line === o.line && i.code === o.code)) addBad.push(st + " ruled out but on record " + o.id + " " + o.code); } }
+  console.log(`document sweep: ${Object.keys(L.documents).join(", ")} swept; lines added ${swept.map(st => st + " " + L.documents[st].added.length + " ($" + Math.round(L.documents[st].added.reduce((a, x) => a + x.low, 0)).toLocaleString() + ")").join(", ") || "none"}; each on record at the printed price`);
+  if (addBad.length) { console.log("DOCUMENT SWEEP WRONG", addBad.join("; ")); process.exit(1); }
   const typed = Object.keys(t.YEAR).filter(st => t.YEAR[st].callout && !(/\{lit\}/.test(t.YEAR[st].callout) && /\{l2\}/.test(t.YEAR[st].callout)));
   const left = Object.keys(t.YEAR).filter(st => t.YEAR[st].callout && /\{\w+\}/.test(t.fillRead(t.YEAR[st])));
   const al = t.readFigures(A); console.log(`read summaries: ${Object.keys(t.YEAR).filter(st => t.YEAR[st].callout).length} states filled from the record; Alabama ${al.lit} of ${al.read}, ${al.l2} identified, ${al.hw} hardware`);

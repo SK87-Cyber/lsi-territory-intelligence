@@ -1,0 +1,355 @@
+{
+ "letting": {
+  "id": "L261215",
+  "date": "Dec 15, 2026",
+  "iso": "2026-12-15",
+  "n": 8,
+  "low": 66879899.12,
+  "bids": 42,
+  "estimateTotal": 77174000.0,
+  "printedLettingTotal": 66879899.12,
+  "award": "apparent",
+  "reconciled": true
+ },
+ "lettingNote": "",
+ "all": [
+  {
+   "id": "C205270",
+   "rpn": "001",
+   "tip": "",
+   "wbs": "2027CPT.05.05.20321, 2027CPT.05.05.20322",
+   "funding": "STATE FUNDED",
+   "county": "Durham",
+   "div": 5,
+   "desc": "MILLING, RESURFACING, AND SHOULDER RECONSTRUCTION.",
+   "location": "29 SECTIONS OF SECONDARY ROADS.",
+   "lengthMiles": 11.202,
+   "let": "Dec 15, 2026",
+   "estimate": 4778000.0,
+   "nBidders": 4,
+   "low": "FSC II LLC dba Fred Smith Company",
+   "lowAmt": 4461829.3,
+   "bidders": [
+    [
+     "FSC II LLC dba Fred Smith Company",
+     4461829.3
+    ],
+    [
+     "Barnhill Contracting Co",
+     4627182.4
+    ],
+    [
+     "Sunrock Industries LLC dba Carolina Sunrock LLC",
+     4632851.85
+    ],
+    [
+     "Blythe Construction Inc",
+     5148898.9
+    ]
+   ],
+   "cls": "UNKNOWN",
+   "award": "apparent"
+  },
+  {
+   "id": "C205266",
+   "rpn": "002",
+   "tip": "",
+   "wbs": "2027CPT.05.08.10921, 2027CPT.05.08.20921, 2027CPT.05.08.20922",
+   "funding": "STATE FUNDED",
+   "county": "Wake",
+   "div": 5,
+   "desc": "MILLING, RESURFACING, AND SHOULDER RECONSTRUCTION.",
+   "location": "1 SECTION OF US-98 BUS, 1 SECTION OF US-98, AND 5 SECTIONS OF SECONDARY ROADS.",
+   "lengthMiles": 10.483,
+   "let": "Dec 15, 2026",
+   "estimate": 4136000.0,
+   "nBidders": 4,
+   "low": "FSC II LLC dba Fred Smith Company",
+   "lowAmt": 3948336.59,
+   "bidders": [
+    [
+     "FSC II LLC dba Fred Smith Company",
+     3948336.59
+    ],
+    [
+     "Sunrock Industries LLC dba Carolina Sunrock LLC",
+     4078632.85
+    ],
+    [
+     "Blythe Construction Inc",
+     4218170.45
+    ],
+    [
+     "S T Wooten Corporation",
+     4457085.0
+    ]
+   ],
+   "cls": "UNKNOWN",
+   "award": "apparent"
+  },
+  {
+   "id": "C205268",
+   "rpn": "003",
+   "tip": "",
+   "wbs": "2027CPT.05.09.20931, 2027CPT.05.09.20932",
+   "funding": "STATE FUNDED",
+   "county": "Warren",
+   "div": 5,
+   "desc": "MILLING, RESURFACING, AND SHOULDER RECONSTRUCTION.",
+   "location": "12 SECTIONS OF SECONDARY ROADS.",
+   "lengthMiles": 24.568,
+   "let": "Dec 15, 2026",
+   "estimate": 3448000.0,
+   "nBidders": 4,
+   "low": "Sunrock Industries LLC dba Carolina Sunrock LLC",
+   "lowAmt": 3053582.9,
+   "bidders": [
+    [
+     "Sunrock Industries LLC dba Carolina Sunrock LLC",
+     3053582.9
+    ],
+    [
+     "FSC II LLC dba Fred Smith Company",
+     3128213.0
+    ],
+    [
+     "S T Wooten Corporation",
+     3171789.95
+    ],
+    [
+     "Barnhill Contracting Co",
+     3220975.0
+    ]
+   ],
+   "cls": "UNKNOWN",
+   "award": "apparent"
+  },
+  {
+   "id": "C205231",
+   "rpn": "004",
+   "tip": "U-3422B",
+   "wbs": "39001.3.3",
+   "funding": "STATE FUNDED",
+   "county": "Cumberland",
+   "div": 6,
+   "desc": "GRADING, DRAINAGE, PAVING, AND SIGNALS.",
+   "location": "",
+   "lengthMiles": 1.732,
+   "let": "Dec 15, 2026",
+   "estimate": 44681000.0,
+   "nBidders": 6,
+   "low": "Highland Paving Co LLC",
+   "lowAmt": 37253866.9,
+   "bidders": [
+    [
+     "Highland Paving Co LLC",
+     37253866.9
+    ],
+    [
+     "Barnhill Contracting Co",
+     38182627.95
+    ],
+    [
+     "FSC II LLC dba Fred Smith Company",
+     38487405.5
+    ],
+    [
+     "Branch Civil, Inc.",
+     38827850.0
+    ],
+    [
+     "Civil Works Contracting LLC",
+     40593988.58
+    ],
+    [
+     "Mastec Civil, LLC",
+     46993848.75
+    ]
+   ],
+   "cls": "UNKNOWN",
+   "award": "apparent"
+  },
+  {
+   "id": "C205258",
+   "rpn": "006",
+   "tip": "",
+   "wbs": "2027CPT.12.03.10231",
+   "funding": "STATE FUNDED",
+   "county": "Cleveland",
+   "div": 12,
+   "desc": "MILLING, RESURFACING, AND SHOULDER RECONSTRUCTION.",
+   "location": "1 SECTION OF NC-226, 2 SECTIONS OF NC-150, AND 1 SECTION OF NC-182.",
+   "lengthMiles": 15.315,
+   "let": "Dec 15, 2026",
+   "estimate": 4900000.0,
+   "nBidders": 4,
+   "low": "Asphalt Paving Of Shelby Inc",
+   "lowAmt": 4883146.15,
+   "bidders": [
+    [
+     "Asphalt Paving Of Shelby Inc",
+     4883146.15
+    ],
+    [
+     "Blythe Construction Inc",
+     5281876.05
+    ],
+    [
+     "King Asphalt Inc",
+     5315116.75
+    ],
+    [
+     "Rogers Group Inc",
+     5481978.0
+    ]
+   ],
+   "cls": "UNKNOWN",
+   "award": "apparent"
+  },
+  {
+   "id": "C205235",
+   "rpn": "007",
+   "tip": "R-5711",
+   "wbs": "50207.3.1",
+   "funding": "STATE FUNDED",
+   "county": "Iredell",
+   "div": 12,
+   "desc": "GRADING, DRAINAGE, PAVING, AND SIGNALS.",
+   "location": "INTERSECTION OF US-21 AND SR-2375 (HOUSTON RD)/SR-1312 (FLOWER HOUSE LOOP).",
+   "lengthMiles": 0.31,
+   "let": "Dec 15, 2026",
+   "estimate": 5528000.0,
+   "nBidders": 11,
+   "low": "Mountaineer Contractors Inc And Subsidiaries",
+   "lowAmt": 5006067.23,
+   "bidders": [
+    [
+     "Mountaineer Contractors Inc And Subsidiaries",
+     5006067.23
+    ],
+    [
+     "NJR Group Inc",
+     5021338.56
+    ],
+    [
+     "Country Boy Landscaping Inc Harmony",
+     5160335.87
+    ],
+    [
+     "Kemp Sigmon Construction Co Inc",
+     5277650.85
+    ],
+    [
+     "Blythe Development LLC",
+     5291453.7
+    ],
+    [
+     "James R Vannoy & Sons Construction Company, LLC",
+     5394709.7
+    ],
+    [
+     "Blythe Construction Inc",
+     5431268.15
+    ],
+    [
+     "Ace Avant Concrete Construction Co Inc",
+     5588075.62
+    ],
+    [
+     "Chatham Civil Contracting LLC Pittsboro",
+     5833701.35
+    ],
+    [
+     "Sealand Contractors Corp Midland",
+     5835000.0
+    ],
+    [
+     "King Asphalt Inc",
+     5965918.4
+    ]
+   ],
+   "cls": "UNKNOWN",
+   "award": "apparent"
+  },
+  {
+   "id": "C205269",
+   "rpn": "008",
+   "tip": "",
+   "wbs": "2027CPT.13.04.20111",
+   "funding": "STATE FUNDED",
+   "county": "Buncombe",
+   "div": 13,
+   "desc": "MILLING, RESURFACING, AND SHOULDER RECONSTRUCTION.",
+   "location": "58 SECTIONS OF SECONDARY ROADS.",
+   "lengthMiles": 35.89,
+   "let": "Dec 15, 2026",
+   "estimate": 7779000.0,
+   "nBidders": 5,
+   "low": "Tarheel Paving & Asphalt Company Inc dba Tarheel Paving & As",
+   "lowAmt": 6640815.05,
+   "bidders": [
+    [
+     "Tarheel Paving & Asphalt Company Inc dba Tarheel Paving & As",
+     6640815.05
+    ],
+    [
+     "APAC Atlantic Inc Asheville Division",
+     6693798.43
+    ],
+    [
+     "French Broad Paving Inc Marshall",
+     6817318.44
+    ],
+    [
+     "Site Development Corporation",
+     7153536.24
+    ],
+    [
+     "Bryants Land & Development Industries Inc Burnsville",
+     7342176.03
+    ]
+   ],
+   "cls": "UNKNOWN",
+   "award": "apparent"
+  },
+  {
+   "id": "C205259",
+   "rpn": "009",
+   "tip": "",
+   "wbs": "82000.17",
+   "funding": "STATE FUNDED",
+   "county": "Rutherford",
+   "div": 13,
+   "desc": "BRIDGE REPLACEMENT. (EXPRESS DESIGN BUILD)",
+   "location": "BRIDGE #800358 OVER GRAYS CREEK ON SR-1144 (JIM DOBBINS RD).",
+   "lengthMiles": 0.066,
+   "let": "Dec 15, 2026",
+   "estimate": 1924000.0,
+   "nBidders": 4,
+   "low": "Dane Construction LLC",
+   "lowAmt": 1632255.0,
+   "bidders": [
+    [
+     "Dane Construction LLC",
+     1632255.0
+    ],
+    [
+     "Kemp Sigmon Construction Co Inc",
+     1691500.0
+    ],
+    [
+     "R E Burns & Sons Co Inc",
+     1712800.0
+    ],
+    [
+     "Wright Brothers Civil Construction LLC",
+     1757175.0
+    ]
+   ],
+   "cls": "UNKNOWN",
+   "award": "apparent"
+  }
+ ],
+ "lighting": [],
+ "shared": []
+}

@@ -1,0 +1,1362 @@
+{
+ "letting": {
+  "id": "L261210",
+  "date": "Dec 10, 2026",
+  "iso": "2026-12-10",
+  "n": 36,
+  "low": 129045605.96,
+  "bids": 106,
+  "awarded": 35,
+  "awardArtifact": true,
+  "tc": "KY-64",
+  "ac": "KY-64",
+  "lr": true,
+  "ubt": true,
+  "biqi": 1,
+  "read": 35
+ },
+ "all": [
+  {
+   "id": "26-1138",
+   "call": "100",
+   "tip": "NHPP BRO 0601204",
+   "reconciled": null,
+   "county": "Ballard",
+   "div": 1,
+   "desc": "BRIDGE REPLACEMENT",
+   "let": "Dec 10, 2026",
+   "low": "JIM SMITH CONTRACTING COMPANY LLC",
+   "lowAmt": 74987405.18,
+   "bidders": [
+    [
+     "JIM SMITH CONTRACTING COMPANY LLC",
+     74987405.18
+    ]
+   ],
+   "cls": "UNKNOWN",
+   "award": "apparent"
+  },
+  {
+   "id": "26-2269",
+   "call": "101",
+   "tip": "STP 6000(386)",
+   "reconciled": true,
+   "county": "Adair",
+   "div": 8,
+   "desc": "STP 6000(386) \u2014 ASPHALT RESURFACING ELKHORN ROAD (KY 76)",
+   "let": "Dec 10, 2026",
+   "low": "GADDIE-SHAMROCK LLC",
+   "lowAmt": 278109.16,
+   "bidders": [
+    [
+     "GADDIE-SHAMROCK LLC",
+     278109.16
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-1139",
+   "call": "102",
+   "tip": "STP 5044001",
+   "reconciled": true,
+   "county": "Christian",
+   "div": 2,
+   "desc": "STP 5044001 \u2014 ASPHALT SURFACE WITH GRADE & DRAIN LAFAYETTE ROAD (KY 107) @ LOVERS LANE INTERSECTION",
+   "let": "Dec 10, 2026",
+   "low": "ENVISION CONTRACTORS LLC",
+   "lowAmt": 1628309.54,
+   "bidders": [
+    [
+     "ENVISION CONTRACTORS LLC",
+     1628309.54
+    ],
+    [
+     "SCOTTY'S CONTRACTING & STONE LLC",
+     1714599.37
+    ],
+    [
+     "RAME CONTRACTING LLC",
+     1740744.16
+    ],
+    [
+     "DOUBLE \"A\" SERVICES INC",
+     1848889.39
+    ],
+    [
+     "CENTRAL PAVING COMPANY OF PADUCAH",
+     1966505.4
+    ],
+    [
+     "CLEARY CONSTRUCTION INC",
+     2190000.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-1526",
+   "call": "104",
+   "tip": "STP 5360 (030)",
+   "reconciled": true,
+   "county": "Pike",
+   "div": 12,
+   "desc": "STP 5360 (030) \u2014 GRADE & DRAIN WITH ASPHALT SURFACE JOHNS CREEK ROAD (KY 194)",
+   "let": "Dec 10, 2026",
+   "low": "STANDAFER BUILDERS INC",
+   "lowAmt": 10969197.44,
+   "bidders": [
+    [
+     "STANDAFER BUILDERS INC",
+     10969197.44
+    ],
+    [
+     "BIZZACK CONSTRUCTION LLC",
+     13170344.83
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-2267",
+   "call": "105",
+   "tip": "STP 6000(385)",
+   "reconciled": true,
+   "county": "Pulaski",
+   "div": 8,
+   "desc": "STP 6000(385) \u2014 ASPHALT RESURFACING WINDSOR - CAINS STORE ROAD (KY 80)",
+   "let": "Dec 10, 2026",
+   "low": "HINKLE CONTRACTING COMPANY LLC",
+   "lowAmt": 845354.68,
+   "bidders": [
+    [
+     "HINKLE CONTRACTING COMPANY LLC",
+     845354.68
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-1140",
+   "call": "200",
+   "tip": "056GR26D040-NHPP",
+   "reconciled": true,
+   "county": "Jefferson",
+   "div": 5,
+   "desc": "056GR26D040-NHPP \u2014 ASPHALT SURFACE WITH BRIDGE I-64",
+   "let": "Dec 10, 2026",
+   "low": "E & B PAVING LLC",
+   "lowAmt": 22280052.0,
+   "bidders": [
+    [
+     "E & B PAVING LLC",
+     22280052.0
+    ],
+    [
+     "LOUISVILLE PAVING COMPANY INC",
+     23000000.0
+    ],
+    [
+     "MAC CONSTRUCTION & EXCAVATING INC",
+     26684000.0
+    ],
+    [
+     "HALL CONTRACTING OF KENTUCKY INC",
+     28250000.0
+    ]
+   ],
+   "cls": "L2",
+   "award": "awarded"
+  },
+  {
+   "id": "26-2268",
+   "call": "201",
+   "tip": "NHPP 6000(361)",
+   "reconciled": true,
+   "county": "Casey",
+   "div": 8,
+   "desc": "NHPP 6000(361) \u2014 ASPHALT RESURFACING US 127 & KY 910 IN CASEY COUNTY",
+   "let": "Dec 10, 2026",
+   "low": "HINKLE CONTRACTING COMPANY LLC",
+   "lowAmt": 829003.86,
+   "bidders": [
+    [
+     "HINKLE CONTRACTING COMPANY LLC",
+     829003.86
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3093",
+   "call": "300",
+   "tip": "CB06 037 1262 008-0013",
+   "reconciled": true,
+   "county": "Franklin",
+   "div": 5,
+   "desc": "CB06 037 1262 008-0013 \u2014 ASPHALT RESURFACING SULLIVAN LANE; OWENTON RD & STEELE BRANCH RD (KY1262)",
+   "let": "Dec 10, 2026",
+   "low": "H G MAYS CORPORATION",
+   "lowAmt": 268651.6,
+   "bidders": [
+    [
+     "H G MAYS CORPORATION",
+     268651.6
+    ],
+    [
+     "LOUISVILLE PAVING COMPANY INC",
+     348000.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3091",
+   "call": "301",
+   "tip": "CB06 041 1132 000-006",
+   "reconciled": true,
+   "county": "Grant",
+   "div": 6,
+   "desc": "CB06 041 1132 000-006 \u2014 ASPHALT RESURFACING FOLSOM-JONESVILLE ROAD (KY-1132)",
+   "let": "Dec 10, 2026",
+   "low": "MAGO CONSTRUCTION COMPANY LLC",
+   "lowAmt": 553736.25,
+   "bidders": [
+    [
+     "MAGO CONSTRUCTION COMPANY LLC",
+     553736.25
+    ],
+    [
+     "RIEGLER BLACKTOP INC",
+     619872.2
+    ],
+    [
+     "MAC CONSTRUCTION & EXCAVATING INC",
+     644297.0
+    ],
+    [
+     "EATON ASPHALT PAVING CO INC",
+     649199.22
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3092",
+   "call": "302",
+   "tip": "CB06 049 1940 000-003",
+   "reconciled": true,
+   "county": "Harrison",
+   "div": 6,
+   "desc": "CB06 049 1940 000-003 \u2014 ASPHALT RESURFACING RUDDLES MILL ROAD (KY-1940)",
+   "let": "Dec 10, 2026",
+   "low": "HINKLE CONTRACTING COMPANY LLC",
+   "lowAmt": 456954.27,
+   "bidders": [
+    [
+     "HINKLE CONTRACTING COMPANY LLC",
+     456954.27
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3087",
+   "call": "303",
+   "tip": "CB06 091 0057 000-003",
+   "reconciled": true,
+   "county": "Nicholas",
+   "div": 9,
+   "desc": "CB06 091 0057 000-003 \u2014 ASPHALT RESURFACING SOMERSET RD (KY 57)",
+   "let": "Dec 10, 2026",
+   "low": "H G MAYS CORPORATION",
+   "lowAmt": 338604.0,
+   "bidders": [
+    [
+     "H G MAYS CORPORATION",
+     338604.0
+    ],
+    [
+     "HINKLE CONTRACTING COMPANY LLC",
+     433733.08
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3095",
+   "call": "304",
+   "tip": "CB06 106 148 000-014",
+   "reconciled": true,
+   "county": "Shelby",
+   "div": 5,
+   "desc": "CB06 106 148 000-014 \u2014 ASPHALT RESURFACING FINCHVILLE RD (KY-148)",
+   "let": "Dec 10, 2026",
+   "low": "H G MAYS CORPORATION",
+   "lowAmt": 482031.1,
+   "bidders": [
+    [
+     "H G MAYS CORPORATION",
+     482031.1
+    ],
+    [
+     "LOUISVILLE PAVING COMPANY INC",
+     523000.0
+    ],
+    [
+     "E & B PAVING LLC",
+     553419.86
+    ],
+    [
+     "MAGO CONSTRUCTION COMPANY LLC",
+     559495.96
+    ],
+    [
+     "LIBS PAVING COMPANY INC",
+     576011.0
+    ],
+    [
+     "FLYNN BROTHERS CONTRACTING INC",
+     579327.75
+    ],
+    [
+     "HALL CONTRACTING OF KENTUCKY INC",
+     637500.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3081",
+   "call": "305",
+   "tip": "CB06 115 0433 007-010",
+   "reconciled": true,
+   "county": "Washington",
+   "div": 4,
+   "desc": "CB06 115 0433 007-010 \u2014 ASPHALT RESURFACING POLIN ROAD (KY 433)",
+   "let": "Dec 10, 2026",
+   "low": "HAYDON MATERIALS LLC",
+   "lowAmt": 205403.22,
+   "bidders": [
+    [
+     "HAYDON MATERIALS LLC",
+     205403.22
+    ],
+    [
+     "LOUISVILLE PAVING COMPANY INC",
+     227000.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3086",
+   "call": "306",
+   "tip": "CB06 116 1009 008-012",
+   "reconciled": true,
+   "county": "Wayne",
+   "div": 8,
+   "desc": "CB06 116 1009 008-012 \u2014 ASPHALT RESURFACING BUNKUM RD (KY 1009)",
+   "let": "Dec 10, 2026",
+   "low": "MAGO CONSTRUCTION COMPANY LLC",
+   "lowAmt": 369191.46,
+   "bidders": [
+    [
+     "MAGO CONSTRUCTION COMPANY LLC",
+     369191.46
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-2265",
+   "call": "308",
+   "tip": "FD05 008 0237 005-007",
+   "reconciled": true,
+   "county": "Boone",
+   "div": 6,
+   "desc": "FD05 008 0237 005-007 \u2014 PAVEMENT (WITH ALTERNATES) CAMP ERNST ROAD (KY 237)",
+   "let": "Dec 10, 2026",
+   "low": "EATON ASPHALT PAVING CO INC",
+   "lowAmt": 464664.12,
+   "bidders": [
+    [
+     "EATON ASPHALT PAVING CO INC",
+     464664.12
+    ],
+    [
+     "RIEGLER BLACKTOP INC",
+     497471.25
+    ],
+    [
+     "STRAWSER CONSTRUCTION INC",
+     561399.9
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-2261",
+   "call": "309",
+   "tip": "FD05 010 002 002-007",
+   "reconciled": true,
+   "county": "Boyd",
+   "div": 9,
+   "desc": "FD05 010 002 002-007 \u2014 PAVEMENT (WITH ALTERNATES) COUNTRY MUSIC HIGHWAY (US 23)",
+   "let": "Dec 10, 2026",
+   "low": "STRAWSER CONSTRUCTION INC",
+   "lowAmt": 1001737.85,
+   "bidders": [
+    [
+     "STRAWSER CONSTRUCTION INC",
+     1001737.85
+    ],
+    [
+     "MOUNTAIN ENTERPRISES INC",
+     1054259.9
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-2089",
+   "call": "310",
+   "tip": "FD05 011 0150 016-019",
+   "reconciled": true,
+   "county": "Boyle",
+   "div": 7,
+   "desc": "FD05 011 0150 016-019 \u2014 PAVEMENT (WITH ALTERNATES) STANFORD ROAD (US 150)",
+   "let": "Dec 10, 2026",
+   "low": "THE ALLEN COMPANY INC",
+   "lowAmt": 688720.4,
+   "bidders": [
+    [
+     "THE ALLEN COMPANY INC",
+     688720.4
+    ],
+    [
+     "STRAWSER CONSTRUCTION INC",
+     720029.45
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-2260",
+   "call": "311",
+   "tip": "FD05 012 0009 012-018",
+   "reconciled": true,
+   "county": "Bracken",
+   "div": 6,
+   "desc": "FD05 012 0009 012-018 \u2014 PAVEMENT (WITH ALTERNATES) AA HIGHWAY (KY 9)",
+   "let": "Dec 10, 2026",
+   "low": "H G MAYS CORPORATION",
+   "lowAmt": 675690.0,
+   "bidders": [
+    [
+     "H G MAYS CORPORATION",
+     675690.0
+    ],
+    [
+     "MAGO CONSTRUCTION COMPANY LLC",
+     737597.34
+    ],
+    [
+     "EATON ASPHALT PAVING CO INC",
+     745095.01
+    ],
+    [
+     "STRAWSER CONSTRUCTION INC",
+     781564.35
+    ],
+    [
+     "RIEGLER BLACKTOP INC",
+     869452.52
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-2246",
+   "call": "312",
+   "tip": "FD05 015 0480 000-001",
+   "reconciled": true,
+   "county": "Bullitt",
+   "div": 5,
+   "desc": "FD05 015 0480 000-001 \u2014 PAVEMENT (WITH ALTERNATES) CHARLES HAMILTON HWY (KY 480)",
+   "let": "Dec 10, 2026",
+   "low": "HALL CONTRACTING OF KENTUCKY INC",
+   "lowAmt": 112000.0,
+   "bidders": [
+    [
+     "HALL CONTRACTING OF KENTUCKY INC",
+     112000.0
+    ],
+    [
+     "MAGO CONSTRUCTION COMPANY LLC",
+     113328.15
+    ],
+    [
+     "LOUISVILLE PAVING COMPANY INC",
+     131000.0
+    ],
+    [
+     "STRAWSER CONSTRUCTION INC",
+     253364.25
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-2243",
+   "call": "313",
+   "tip": "FD05 018 0094 013-018",
+   "reconciled": true,
+   "county": "Calloway",
+   "div": 1,
+   "desc": "FD05 018 0094 013-018 \u2014 PAVEMENT (WITH ALTERNATES) MURRAY TO CADIZ ROAD (KY 94)",
+   "let": "Dec 10, 2026",
+   "low": "MURRAY PAVING INC",
+   "lowAmt": 324932.0,
+   "bidders": [
+    [
+     "MURRAY PAVING INC",
+     324932.0
+    ],
+    [
+     "JIM SMITH CONTRACTING COMPANY LLC",
+     375060.0
+    ],
+    [
+     "CENTRAL PAVING COMPANY OF PADUCAH",
+     396770.0
+    ],
+    [
+     "STRAWSER CONSTRUCTION INC",
+     563527.9
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-2257",
+   "call": "314",
+   "tip": "FD05 026 0421 016-018",
+   "reconciled": true,
+   "county": "Clay",
+   "div": 11,
+   "desc": "FD05 026 0421 016-018 \u2014 PAVEMENT (WITH ALTERNATES) RICHMOND ROAD (US 421)",
+   "let": "Dec 10, 2026",
+   "low": "L-M ASPHALT PARTNERS LTD D/B/A ATS CONSTRUCTION",
+   "lowAmt": 409228.07,
+   "bidders": [
+    [
+     "L-M ASPHALT PARTNERS LTD D/B/A ATS CONSTRUCTION",
+     409228.07
+    ],
+    [
+     "STRAWSER CONSTRUCTION INC",
+     475550.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-2245",
+   "call": "315",
+   "tip": "FD05 030 0060 015-019",
+   "reconciled": true,
+   "county": "Daviess",
+   "div": 2,
+   "desc": "FD05 030 0060 015-019 \u2014 PAVEMENT (WITH ALTERNATES) WENDELL FORD EXPRESSWAY (US 60)",
+   "let": "Dec 10, 2026",
+   "low": "HINKLE CONTRACTING COMPANY LLC",
+   "lowAmt": 1200819.75,
+   "bidders": [
+    [
+     "HINKLE CONTRACTING COMPANY LLC",
+     1200819.75
+    ],
+    [
+     "E & B PAVING LLC",
+     1239357.0
+    ],
+    [
+     "STRAWSER CONSTRUCTION INC",
+     1939898.75
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-2247",
+   "call": "317",
+   "tip": "FD05 052 0146 000-003",
+   "reconciled": true,
+   "county": "Henry",
+   "div": 5,
+   "desc": "FD05 052 0146 000-003 \u2014 PAVEMENT (WITH ALTERNATES) LAGRANGE ROAD (KY 146)",
+   "let": "Dec 10, 2026",
+   "low": "MAGO CONSTRUCTION COMPANY LLC",
+   "lowAmt": 180758.55,
+   "bidders": [
+    [
+     "MAGO CONSTRUCTION COMPANY LLC",
+     180758.55
+    ],
+    [
+     "HALL CONTRACTING OF KENTUCKY INC",
+     189000.0
+    ],
+    [
+     "HINKLE CONTRACTING COMPANY LLC",
+     192544.83
+    ],
+    [
+     "LOUISVILLE PAVING COMPANY INC",
+     202000.0
+    ],
+    [
+     "STRAWSER CONSTRUCTION INC",
+     287005.75
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-2262",
+   "call": "318",
+   "tip": "FD05 056 1747 007-011",
+   "reconciled": true,
+   "county": "Jefferson",
+   "div": 5,
+   "desc": "FD05 056 1747 007-011 \u2014 PAVEMENT (WITH ALTERNATES) HURSTBOURNE PKWY (KY 1747)",
+   "let": "Dec 10, 2026",
+   "low": "HALL CONTRACTING OF KENTUCKY INC",
+   "lowAmt": 948000.0,
+   "bidders": [
+    [
+     "HALL CONTRACTING OF KENTUCKY INC",
+     948000.0
+    ],
+    [
+     "MAC CONSTRUCTION & EXCAVATING INC",
+     1042055.0
+    ],
+    [
+     "LOUISVILLE PAVING COMPANY INC",
+     1112000.0
+    ],
+    [
+     "STRAWSER CONSTRUCTION INC",
+     1990039.25
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-2259",
+   "call": "319",
+   "tip": "FD05 071 0068 014-016",
+   "reconciled": true,
+   "county": "Logan",
+   "div": 3,
+   "desc": "FD05 071 0068 014-016 \u2014 PAVEMENT (WITH ALTERNATES) BOWLING GREEN ROAD (US 68)",
+   "let": "Dec 10, 2026",
+   "low": "SCOTTY'S CONTRACTING & STONE LLC",
+   "lowAmt": 506406.65,
+   "bidders": [
+    [
+     "SCOTTY'S CONTRACTING & STONE LLC",
+     506406.65
+    ],
+    [
+     "CLEARY CONSTRUCTION INC",
+     616347.45
+    ],
+    [
+     "STRAWSER CONSTRUCTION INC",
+     644843.25
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-2256",
+   "call": "320",
+   "tip": "FD05 087 0011 010-014",
+   "reconciled": true,
+   "county": "Montgomery",
+   "div": 7,
+   "desc": "FD05 087 0011 010-014 \u2014 PAVEMENT (WITH ALTERNATES) MAYSVILLE ROAD (KY 11)",
+   "let": "Dec 10, 2026",
+   "low": "STRAWSER CONSTRUCTION INC",
+   "lowAmt": 743761.7,
+   "bidders": [
+    [
+     "STRAWSER CONSTRUCTION INC",
+     743761.7
+    ],
+    [
+     "WALKER CONSTRUCTION & MATERIALS LLC",
+     790891.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-2263",
+   "call": "321",
+   "tip": "FD05 099 0011 000-004",
+   "reconciled": true,
+   "county": "Powell",
+   "div": 10,
+   "desc": "FD05 099 0011 000-004 \u2014 PAVEMENT (WITH ALTERNATES) NATURAL BRIDGE ROAD (KY 11)",
+   "let": "Dec 10, 2026",
+   "low": "HINKLE CONTRACTING COMPANY LLC",
+   "lowAmt": 484819.67,
+   "bidders": [
+    [
+     "HINKLE CONTRACTING COMPANY LLC",
+     484819.67
+    ],
+    [
+     "WALKER CONSTRUCTION & MATERIALS LLC",
+     556677.88
+    ],
+    [
+     "STRAWSER CONSTRUCTION INC",
+     813898.56
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-2258",
+   "call": "322",
+   "tip": "FD05 100 0027 010-015",
+   "reconciled": true,
+   "county": "Pulaski",
+   "div": 8,
+   "desc": "FD05 100 0027 010-015 \u2014 PAVEMENT (WITH ALTERNATES) BURNSIDE - SOMERSET ROAD (US 27)",
+   "let": "Dec 10, 2026",
+   "low": "HINKLE CONTRACTING COMPANY LLC",
+   "lowAmt": 1374686.46,
+   "bidders": [
+    [
+     "HINKLE CONTRACTING COMPANY LLC",
+     1374686.46
+    ],
+    [
+     "STRAWSER CONSTRUCTION INC",
+     2211821.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-2248",
+   "call": "323",
+   "tip": "FD05 106 0053 008-010",
+   "reconciled": true,
+   "county": "Shelby",
+   "div": 5,
+   "desc": "FD05 106 0053 008-010 \u2014 PAVEMENT (WITH ALTERNATES) LAGRANGE ROAD (KY 53)",
+   "let": "Dec 10, 2026",
+   "low": "H G MAYS CORPORATION",
+   "lowAmt": 257131.9,
+   "bidders": [
+    [
+     "H G MAYS CORPORATION",
+     257131.9
+    ],
+    [
+     "HALL CONTRACTING OF KENTUCKY INC",
+     283900.0
+    ],
+    [
+     "LOUISVILLE PAVING COMPANY INC",
+     286000.0
+    ],
+    [
+     "MAGO CONSTRUCTION COMPANY LLC",
+     319141.13
+    ],
+    [
+     "STRAWSER CONSTRUCTION INC",
+     467332.2
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-1136",
+   "call": "324",
+   "tip": "FD59 095 0011 003-005",
+   "reconciled": true,
+   "county": "Owsley",
+   "div": 10,
+   "desc": "FD59 095 0011 003-005 \u2014 BRIDGE WITH GRADE, DRAIN & SURFACE KY 11 & KY 846",
+   "let": "Dec 10, 2026",
+   "low": "FREDERICK & MAY CONSTRUCTION CO",
+   "lowAmt": 2821372.5,
+   "bidders": [
+    [
+     "FREDERICK & MAY CONSTRUCTION CO",
+     2821372.5
+    ],
+    [
+     "BUSH & BURCHETT INC",
+     3278431.55
+    ],
+    [
+     "WALKER CONSTRUCTION & MATERIALS LLC",
+     3636000.0
+    ],
+    [
+     "HINKLE CONSTRUCTION SERVICES LLC",
+     4745534.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3089",
+   "call": "400",
+   "tip": "008GR26R033-CB06",
+   "reconciled": true,
+   "county": "Boone",
+   "div": 6,
+   "desc": "008GR26R033-CB06 \u2014 ASPHALT RESURFACING VARIOUS ROADS IN BOONE COUNTY.",
+   "let": "Dec 10, 2026",
+   "low": "RIEGLER BLACKTOP INC",
+   "lowAmt": 479201.0,
+   "bidders": [
+    [
+     "RIEGLER BLACKTOP INC",
+     479201.0
+    ],
+    [
+     "EATON ASPHALT PAVING CO INC",
+     482125.25
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3088",
+   "call": "401",
+   "tip": "019GR26R032-CB06",
+   "reconciled": true,
+   "county": "Campbell",
+   "div": 6,
+   "desc": "019GR26R032-CB06 \u2014 ASPHALT RESURFACING VARIOUS ROADS IN CAMPBELL COUNTY",
+   "let": "Dec 10, 2026",
+   "low": "MAGO CONSTRUCTION COMPANY LLC",
+   "lowAmt": 338069.99,
+   "bidders": [
+    [
+     "MAGO CONSTRUCTION COMPANY LLC",
+     338069.99
+    ],
+    [
+     "EATON ASPHALT PAVING CO INC",
+     370336.6
+    ],
+    [
+     "RIEGLER BLACKTOP INC",
+     381994.3
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3094",
+   "call": "402",
+   "tip": "052GR26R035-CB06",
+   "reconciled": true,
+   "county": "Henry",
+   "div": 5,
+   "desc": "052GR26R035-CB06 \u2014 ASPHALT RESURFACING VARIOUS ROADS IN HENRY COUNTY",
+   "let": "Dec 10, 2026",
+   "low": "MAGO CONSTRUCTION COMPANY LLC",
+   "lowAmt": 342331.31,
+   "bidders": [
+    [
+     "MAGO CONSTRUCTION COMPANY LLC",
+     342331.31
+    ],
+    [
+     "HINKLE CONTRACTING COMPANY LLC",
+     359482.58
+    ],
+    [
+     "LOUISVILLE PAVING COMPANY INC",
+     362000.0
+    ],
+    [
+     "E & B PAVING LLC",
+     365568.18
+    ],
+    [
+     "FLYNN BROTHERS CONTRACTING INC",
+     372636.23
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3090",
+   "call": "403",
+   "tip": "081GR26R034-CB06",
+   "reconciled": true,
+   "county": "Mason",
+   "div": 9,
+   "desc": "081GR26R034-CB06 \u2014 ASPHALT RESURFACING VARIOUS ROADS IN MASON COUNTY",
+   "let": "Dec 10, 2026",
+   "low": "H G MAYS CORPORATION",
+   "lowAmt": 347574.0,
+   "bidders": [
+    [
+     "H G MAYS CORPORATION",
+     347574.0
+    ],
+    [
+     "EATON ASPHALT PAVING CO INC",
+     449546.52
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3097",
+   "call": "404",
+   "tip": "112GR26R067-CB06",
+   "reconciled": true,
+   "county": "Trimble",
+   "div": 5,
+   "desc": "112GR26R067-CB06 \u2014 ASPHALT RESURFACING VARIOUS ROADS IN TRIMBLE COUNTY",
+   "let": "Dec 10, 2026",
+   "low": "HINKLE CONTRACTING COMPANY LLC",
+   "lowAmt": 250009.61,
+   "bidders": [
+    [
+     "HINKLE CONTRACTING COMPANY LLC",
+     250009.61
+    ],
+    [
+     "LIBS PAVING COMPANY INC",
+     267701.76
+    ],
+    [
+     "LOUISVILLE PAVING COMPANY INC",
+     277000.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-2242",
+   "call": "405",
+   "tip": "121GR26P047 - FD05",
+   "reconciled": true,
+   "county": "Metcalfe, Monroe Counties",
+   "div": 3,
+   "desc": "121GR26P047 - FD05 \u2014 PAVEMENT (WITH ALTERNATES) METCALFE AND MONROE COUNTY (KY 163)",
+   "let": "Dec 10, 2026",
+   "low": "SCOTTY'S CONTRACTING & STONE LLC",
+   "lowAmt": 601686.67,
+   "bidders": [
+    [
+     "SCOTTY'S CONTRACTING & STONE LLC",
+     601686.67
+    ],
+    [
+     "CLEARY CONSTRUCTION INC",
+     622645.0
+    ],
+    [
+     "STRAWSER CONSTRUCTION INC",
+     828008.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  }
+ ],
+ "lighting": [
+  {
+   "id": "26-1140",
+   "tip": "056GR26D040-NHPP",
+   "county": "Jefferson",
+   "div": 5,
+   "districtLabel": "District 05",
+   "let": "Dec 10, 2026",
+   "low": "E & B PAVING LLC",
+   "lowAmt": 22280052.0,
+   "bidders": 4,
+   "l2": 101384.56,
+   "product": 31462.94,
+   "split": {
+    "hardware": 31462.94,
+    "infrastructure": 50383.52,
+    "work": 19538.1
+   },
+   "nItems": 212,
+   "rng": [
+    101384.56,
+    104249.28
+   ],
+   "cls": "L2",
+   "desc": "056GR26D040-NHPP \u2014 ASPHALT SURFACE WITH BRIDGE I-64",
+   "share": 0.005,
+   "award": "awarded",
+   "reconciled": true,
+   "residual": 154.48,
+   "awardDate": null,
+   "awardNote": "Awarded \u2014 the contract appears in KYTC's Unit Bid Tabulations for the Dec 10, 2026 letting, which the Cabinet titles \u201cBid Tabs of Awarded Projects\u201d; every bidder's items sum to the printed total within $154.48 (cent-rounded unit prices) {KY-64}.",
+   "quantities": [
+    "1 \u00d7 LIGHTING CONTROL EQUIPMENT"
+   ],
+   "items": [
+    {
+     "line": "1260",
+     "code": "",
+     "section": "716",
+     "desc": "ELECTRICAL JUNCTION BOX",
+     "qty": 2.0,
+     "unit": "EACH",
+     "prices": {
+      "E & B PAVING LLC": 508.82,
+      "LOUISVILLE PAVING COMPANY INC": 510.0,
+      "MAC CONSTRUCTION & EXCAVATING INC": 1200.0,
+      "HALL CONTRACTING OF KENTUCKY INC": 600.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1620",
+     "code": "",
+     "section": "716",
+     "desc": "ELECTRICAL JUNCTION BOX",
+     "qty": 2.0,
+     "unit": "EACH",
+     "prices": {
+      "E & B PAVING LLC": 508.82,
+      "LOUISVILLE PAVING COMPANY INC": 510.0,
+      "MAC CONSTRUCTION & EXCAVATING INC": 1200.0,
+      "HALL CONTRACTING OF KENTUCKY INC": 600.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1910",
+     "code": "",
+     "section": "716",
+     "desc": "LIGHTING CONTROL EQUIPMENT",
+     "qty": 1.0,
+     "unit": "EACH",
+     "prices": {
+      "E & B PAVING LLC": 31462.94,
+      "LOUISVILLE PAVING COMPANY INC": 31462.94,
+      "MAC CONSTRUCTION & EXCAVATING INC": 31462.94,
+      "HALL CONTRACTING OF KENTUCKY INC": 31462.94
+     },
+     "sub": "control"
+    },
+    {
+     "line": "1930",
+     "code": "",
+     "section": "716",
+     "desc": "TRENCHING AND BACKFILLING",
+     "qty": 100.0,
+     "unit": "LF",
+     "prices": {
+      "E & B PAVING LLC": 53.59,
+      "LOUISVILLE PAVING COMPANY INC": 53.59,
+      "MAC CONSTRUCTION & EXCAVATING INC": 53.59,
+      "HALL CONTRACTING OF KENTUCKY INC": 53.59
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1940",
+     "code": "",
+     "section": "716",
+     "desc": "REMOVE LIGHTING",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "E & B PAVING LLC": 9719.05,
+      "LOUISVILLE PAVING COMPANY INC": 9819.05,
+      "MAC CONSTRUCTION & EXCAVATING INC": 9819.05,
+      "HALL CONTRACTING OF KENTUCKY INC": 9819.05
+     },
+     "sub": "work"
+    },
+    {
+     "line": "1950",
+     "code": "",
+     "section": "716",
+     "desc": "ELECTRICAL JUNCTION BOX TYPE C",
+     "qty": 1.0,
+     "unit": "EACH",
+     "prices": {
+      "E & B PAVING LLC": 2373.44,
+      "LOUISVILLE PAVING COMPANY INC": 2373.44,
+      "MAC CONSTRUCTION & EXCAVATING INC": 2373.44,
+      "HALL CONTRACTING OF KENTUCKY INC": 2373.44
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1960",
+     "code": "",
+     "section": "716",
+     "desc": "FUSED CONNECTOR KIT",
+     "qty": 8.0,
+     "unit": "EACH",
+     "prices": {
+      "E & B PAVING LLC": 285.4,
+      "LOUISVILLE PAVING COMPANY INC": 285.4,
+      "MAC CONSTRUCTION & EXCAVATING INC": 285.4,
+      "HALL CONTRACTING OF KENTUCKY INC": 285.4
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1970",
+     "code": "",
+     "section": "716",
+     "desc": "TRENCHING AND BACKFILLING",
+     "qty": 150.0,
+     "unit": "LF",
+     "prices": {
+      "E & B PAVING LLC": 35.72,
+      "LOUISVILLE PAVING COMPANY INC": 35.72,
+      "MAC CONSTRUCTION & EXCAVATING INC": 35.72,
+      "HALL CONTRACTING OF KENTUCKY INC": 35.72
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1980",
+     "code": "",
+     "section": "716",
+     "desc": "WIRE-NO. 6",
+     "qty": 1950.0,
+     "unit": "LF",
+     "prices": {
+      "E & B PAVING LLC": 2.63,
+      "LOUISVILLE PAVING COMPANY INC": 2.63,
+      "MAC CONSTRUCTION & EXCAVATING INC": 2.63,
+      "HALL CONTRACTING OF KENTUCKY INC": 2.63
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1990",
+     "code": "",
+     "section": "716",
+     "desc": "REMOVE LIGHTING",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "E & B PAVING LLC": 9819.05,
+      "LOUISVILLE PAVING COMPANY INC": 9819.05,
+      "MAC CONSTRUCTION & EXCAVATING INC": 9819.05,
+      "HALL CONTRACTING OF KENTUCKY INC": 9819.05
+     },
+     "sub": "work"
+    },
+    {
+     "line": "2000",
+     "code": "",
+     "section": "716",
+     "desc": "ELECTRICAL JUNCTION BOX TYPE A",
+     "qty": 4.0,
+     "unit": "EACH",
+     "prices": {
+      "E & B PAVING LLC": 1622.68,
+      "LOUISVILLE PAVING COMPANY INC": 1622.68,
+      "MAC CONSTRUCTION & EXCAVATING INC": 1622.68,
+      "HALL CONTRACTING OF KENTUCKY INC": 1622.68
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "2030",
+     "code": "",
+     "section": "716",
+     "desc": "CONDUIT-1 1/4 IN",
+     "qty": 240.0,
+     "unit": "LF",
+     "prices": {
+      "E & B PAVING LLC": 19.41,
+      "LOUISVILLE PAVING COMPANY INC": 19.41,
+      "MAC CONSTRUCTION & EXCAVATING INC": 19.41,
+      "HALL CONTRACTING OF KENTUCKY INC": 19.41
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "2040",
+     "code": "",
+     "section": "716",
+     "desc": "CONDUIT-2 IN",
+     "qty": 60.0,
+     "unit": "LF",
+     "prices": {
+      "E & B PAVING LLC": 26.69,
+      "LOUISVILLE PAVING COMPANY INC": 26.69,
+      "MAC CONSTRUCTION & EXCAVATING INC": 26.69,
+      "HALL CONTRACTING OF KENTUCKY INC": 26.69
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "2050",
+     "code": "",
+     "section": "716",
+     "desc": "TRENCHING AND BACKFILLING",
+     "qty": 270.0,
+     "unit": "LF",
+     "prices": {
+      "E & B PAVING LLC": 19.85,
+      "LOUISVILLE PAVING COMPANY INC": 19.85,
+      "MAC CONSTRUCTION & EXCAVATING INC": 19.85,
+      "HALL CONTRACTING OF KENTUCKY INC": 19.85
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "2110",
+     "code": "",
+     "section": "716",
+     "desc": "ELECTRICAL JUNCTION BOX TYPE A",
+     "qty": 6.0,
+     "unit": "EACH",
+     "prices": {
+      "E & B PAVING LLC": 1622.68,
+      "LOUISVILLE PAVING COMPANY INC": 1622.68,
+      "MAC CONSTRUCTION & EXCAVATING INC": 1622.68,
+      "HALL CONTRACTING OF KENTUCKY INC": 1622.68
+     },
+     "sub": "infrastructure"
+    }
+   ],
+   "samePrice": false,
+   "splitHw": {
+    "luminaire": 0.0,
+    "pole": 0.0,
+    "assembly": 0,
+    "control": 31462.94
+   },
+   "lumN": 0.0,
+   "poleN": 0.0
+  }
+ ],
+ "shared": [
+  {
+   "id": "26-2245",
+   "tip": "FD05 030 0060 015-019",
+   "county": "Daviess",
+   "div": 2,
+   "let": "Dec 10, 2026",
+   "low": "HINKLE CONTRACTING COMPANY LLC",
+   "amount": 7963.3,
+   "what": "conduit, wire, cable, junction boxes or trenching (04792\u201304899) with no lighting item beside them"
+  },
+  {
+   "id": "26-2262",
+   "tip": "FD05 056 1747 007-011",
+   "county": "Jefferson",
+   "div": 5,
+   "let": "Dec 10, 2026",
+   "low": "HALL CONTRACTING OF KENTUCKY INC",
+   "amount": 17446.85,
+   "what": "conduit, wire, cable, junction boxes or trenching (04792\u201304899) with no lighting item beside them"
+  },
+  {
+   "id": "26-2258",
+   "tip": "FD05 100 0027 010-015",
+   "county": "Pulaski",
+   "div": 8,
+   "let": "Dec 10, 2026",
+   "low": "HINKLE CONTRACTING COMPANY LLC",
+   "amount": 16549.9,
+   "what": "conduit, wire, cable, junction boxes or trenching (04792\u201304899) with no lighting item beside them"
+  }
+ ],
+ "estimates": {
+  "26-1138": 56652315.71,
+  "26-2269": 268044.14,
+  "26-1139": 2258793.44,
+  "26-1526": 20509490.63,
+  "26-2267": 800444.28,
+  "26-1140": 32530610.7,
+  "26-2268": 784875.98,
+  "26-3093": 348919.45,
+  "26-3091": 612312.55,
+  "26-3092": 511304.07,
+  "26-3087": 510257.09,
+  "26-3095": 667531.75,
+  "26-3081": 257941.6,
+  "26-3086": 420808.32,
+  "26-2265": 433785.83,
+  "26-2261": 978535.48,
+  "26-2089": 673581.88,
+  "26-2260": 791145.44,
+  "26-2246": 152148.36,
+  "26-2243": 446154.26,
+  "26-2257": 508640.21,
+  "26-2245": 1110974.82,
+  "26-2247": 234447.73,
+  "26-2262": 1163526.95,
+  "26-2259": 527301.9,
+  "26-2256": 772507.81,
+  "26-2263": 536837.2,
+  "26-2258": 1330965.68,
+  "26-2248": 335633.64,
+  "26-1136": 3499792.84,
+  "26-3089": 528640.62,
+  "26-3088": 424870.41,
+  "26-3094": 427227.6,
+  "26-3090": 605279.69,
+  "26-3097": 292621.79,
+  "26-2242": 668000.31
+ }
+}

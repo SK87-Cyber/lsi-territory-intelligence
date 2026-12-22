@@ -22,7 +22,7 @@ assert tpl.count("__LSI_B64__") == 1 and tpl.count("__COOPER_B64__") == 1, "temp
 
 if build:
     # stamp the build number everywhere it appears
-    tpl = re.sub(r"Build \d+\.\d+[a-z]?", f"Build {build}", tpl)
+    tpl = re.sub(r"Build \d+\.\d+[a-z]{0,2}", f"Build {build}", tpl)
 
 geo_path = os.path.join(here, "geo-se.json")
 if os.path.exists(geo_path):

@@ -1,0 +1,935 @@
+[
+ {
+  "call": "210",
+  "cid": "5277400",
+  "county_raw": "Newberry, Saluda",
+  "desc": "",
+  "tip": "",
+  "let": "November 10, 2026",
+  "ranking": [
+   {
+    "name": "SATTERFIELD CONSTRUCTION COMPANY, INC.",
+    "total": 1046837688
+   }
+  ],
+  "items": [
+   {
+    "line": "0010",
+    "code": "1031000",
+    "desc": "MOBILIZATION",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 42000000,
+      "ext": 42000000
+     }
+    }
+   },
+   {
+    "line": "0020",
+    "code": "1032010",
+    "desc": "BONDS AND INSURANCE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 7500000,
+      "ext": 7500000
+     }
+    }
+   },
+   {
+    "line": "0030",
+    "code": "1050800",
+    "desc": "CONSTRUCTION STAKES, LINES & GRADES",
+    "qty": 3.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 525000,
+      "ext": 1575000
+     }
+    }
+   },
+   {
+    "line": "0040",
+    "code": "2023000",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING PAVEMENT",
+    "qty": 225.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 1115,
+      "ext": 250875
+     }
+    }
+   },
+   {
+    "line": "0050",
+    "code": "2027801",
+    "desc": "REMOVAL OF EXIST. GUARDRAIL",
+    "qty": 200.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 300,
+      "ext": 60000
+     }
+    }
+   },
+   {
+    "line": "0060",
+    "code": "2033000",
+    "desc": "BORROW EXCAVATION",
+    "qty": 7624.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 5000,
+      "ext": 38120000
+     }
+    }
+   },
+   {
+    "line": "0070",
+    "code": "3059900",
+    "desc": "MAINTENANCE STONE",
+    "qty": 359.3,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 5200,
+      "ext": 1868360
+     }
+    }
+   },
+   {
+    "line": "0080",
+    "code": "3063232",
+    "desc": "CEMENT MODIFIED RECYCLED BASE (10\" UNIF)-CURING METHOD B",
+    "qty": 43467.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 785,
+      "ext": 34121595
+     }
+    }
+   },
+   {
+    "line": "0090",
+    "code": "3063242",
+    "desc": "CEMENT MODIFIED RECYCLED BASE (12\" UNIF)-CURING METHOD B",
+    "qty": 25180.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 840,
+      "ext": 21151200
+     }
+    }
+   },
+   {
+    "line": "0100",
+    "code": "3063252",
+    "desc": "CEMENT MODIFIED RECYCLED BASE (14\" UNIF)-CURING METHOD B",
+    "qty": 25814.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 1055,
+      "ext": 27233770
+     }
+    }
+   },
+   {
+    "line": "0110",
+    "code": "3064000",
+    "desc": "PORTLAND CEMENT FOR CEMENT MODIFIED RECYCLED BASE COURSE",
+    "qty": 3845.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 25800,
+      "ext": 99201000
+     }
+    }
+   },
+   {
+    "line": "0120",
+    "code": "4011004",
+    "desc": "LIQUID ASPHALT BINDER PG64-22",
+    "qty": 1613.142,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 86800,
+      "ext": 140020726
+     }
+    }
+   },
+   {
+    "line": "0130",
+    "code": "4012040",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 4\" UNIF.",
+    "qty": 11130.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 3115,
+      "ext": 34669950
+     }
+    }
+   },
+   {
+    "line": "0140",
+    "code": "4012080",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 8\" UNIF",
+    "qty": 11500.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 6865,
+      "ext": 78947500
+     }
+    }
+   },
+   {
+    "line": "0150",
+    "code": "4012100",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 10\"UNIF",
+    "qty": 10005.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 8000,
+      "ext": 80040000
+     }
+    }
+   },
+   {
+    "line": "0160",
+    "code": "4012120",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 12\"UNIF",
+    "qty": 40.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 13535,
+      "ext": 541400
+     }
+    }
+   },
+   {
+    "line": "0170",
+    "code": "4013120",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT 2.0\"",
+    "qty": 123640.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 276,
+      "ext": 34124640
+     }
+    }
+   },
+   {
+    "line": "0180",
+    "code": "4013990",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT (VARIABLE)",
+    "qty": 7550.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 585,
+      "ext": 4416750
+     }
+    }
+   },
+   {
+    "line": "0190",
+    "code": "4040320",
+    "desc": "ASPHALT SURFACE COURSE TYPE B",
+    "qty": 12733.306,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 8000,
+      "ext": 101866448
+     }
+    }
+   },
+   {
+    "line": "0200",
+    "code": "4040340",
+    "desc": "ASPHALT SURFACE COURSE TYPE C",
+    "qty": 13854.498,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 8500,
+      "ext": 117763233
+     }
+    }
+   },
+   {
+    "line": "0210",
+    "code": "4047210",
+    "desc": "DRIVEWAY PAVING-SURFACE TYPE B",
+    "qty": 47.25,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 20050,
+      "ext": 947363
+     }
+    }
+   },
+   {
+    "line": "0220",
+    "code": "4047220",
+    "desc": "DRIVEWAY PAVING-SURFACE TYPE C",
+    "qty": 593.25,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 20050,
+      "ext": 11894663
+     }
+    }
+   },
+   {
+    "line": "0230",
+    "code": "6011000",
+    "desc": "TRAFFIC CONTROL",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 61000000,
+      "ext": 61000000
+     }
+    }
+   },
+   {
+    "line": "0240",
+    "code": "6051120",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (GROUND MOUNTED)",
+    "qty": 3310.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 660,
+      "ext": 2184600
+     }
+    }
+   },
+   {
+    "line": "0250",
+    "code": "609130M",
+    "desc": "PAVE. MARK.(TEMP- PAINT)12INX18IN WHITE TRIANGLE YIELD BAR",
+    "qty": 160.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 30,
+      "ext": 4800
+     }
+    }
+   },
+   {
+    "line": "0260",
+    "code": "6240005",
+    "desc": "4\" WHITE BROKEN LINES -(GAPS EXCLUDED)-FAST DRY PAINT",
+    "qty": 34120.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 14,
+      "ext": 477680
+     }
+    }
+   },
+   {
+    "line": "0270",
+    "code": "6240010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES)-FAST DRY PAINT",
+    "qty": 372468.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 14,
+      "ext": 5214552
+     }
+    }
+   },
+   {
+    "line": "0280",
+    "code": "6240015",
+    "desc": "8\"WHITE SOLID LINES (CROSSWALK& CHANNELIZATION)FAST DRY PAINT",
+    "qty": 7720.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 28,
+      "ext": 216160
+     }
+    }
+   },
+   {
+    "line": "0290",
+    "code": "6240025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAGONAL LINES)-FAST DRY PAINT",
+    "qty": 5884.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 55,
+      "ext": 323620
+     }
+    }
+   },
+   {
+    "line": "0300",
+    "code": "6240030",
+    "desc": "WHITE SINGLE ARROW (LEFT, STRAIGHT, RIGHT)-FAST DRY PAINT",
+    "qty": 32.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 1100,
+      "ext": 35200
+     }
+    }
+   },
+   {
+    "line": "0310",
+    "code": "6240035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\"- FAST DRY PAINT",
+    "qty": 20.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 1100,
+      "ext": 22000
+     }
+    }
+   },
+   {
+    "line": "0320",
+    "code": "6240040",
+    "desc": "WHITE COMBINATION ARROW(STR.& RT.OR STR.& LT.)FAST DRY PAINT",
+    "qty": 40.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 1100,
+      "ext": 44000
+     }
+    }
+   },
+   {
+    "line": "0330",
+    "code": "6240105",
+    "desc": "4\" YELLOW BROKEN LINES(GAPS EXC) - FAST DRY PAINT",
+    "qty": 24960.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 14,
+      "ext": 349440
+     }
+    }
+   },
+   {
+    "line": "0340",
+    "code": "6240110",
+    "desc": "4\"YELLOW SOLID LINE(PVT.EDGE&NO PASSING ZONE)-FAST DRY PAINT",
+    "qty": 556088.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 14,
+      "ext": 7785232
+     }
+    }
+   },
+   {
+    "line": "0350",
+    "code": "6240112",
+    "desc": "6\" YELLOW SOLID LINE ON CURB/MEDIAN - FAST DRY PAINT",
+    "qty": 890.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 55,
+      "ext": 48950
+     }
+    }
+   },
+   {
+    "line": "0360",
+    "code": "6271005",
+    "desc": "4\" WHITE BROKEN LINES(GAPS EXCL.)THERMOPLASTIC- 90 MIL.",
+    "qty": 8640.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 48,
+      "ext": 414720
+     }
+    }
+   },
+   {
+    "line": "0370",
+    "code": "6271010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES) THERMO.- 90 MIL.",
+    "qty": 116594.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 48,
+      "ext": 5596512
+     }
+    }
+   },
+   {
+    "line": "0380",
+    "code": "6271015",
+    "desc": "8\" WHITE SOLID LINES THERMOPLASTIC - 125 MIL.",
+    "qty": 1930.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 330,
+      "ext": 636900
+     }
+    }
+   },
+   {
+    "line": "0390",
+    "code": "6271023",
+    "desc": "12IN X 18IN WHITE TRIANG. YIELD BAR (GAPS EXC)THERMO-125MIL",
+    "qty": 40.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 330,
+      "ext": 13200
+     }
+    }
+   },
+   {
+    "line": "0400",
+    "code": "6271025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAG LINES)-THERMO.-125 MIL",
+    "qty": 1544.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 880,
+      "ext": 1358720
+     }
+    }
+   },
+   {
+    "line": "0410",
+    "code": "6271030",
+    "desc": "WHITE SINGLE ARROWS (LT, STRGHT, RT) THERMO.-125 MIL.",
+    "qty": 8.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 6600,
+      "ext": 52800
+     }
+    }
+   },
+   {
+    "line": "0420",
+    "code": "6271035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\" - THERMOPLASTIC - 125 MIL.",
+    "qty": 5.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 6600,
+      "ext": 33000
+     }
+    }
+   },
+   {
+    "line": "0430",
+    "code": "6271040",
+    "desc": "WHITE COMBINATION ARROWS(STR&RT.OR STR& LT)THERMO-125MIL",
+    "qty": 10.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 7700,
+      "ext": 77000
+     }
+    }
+   },
+   {
+    "line": "0440",
+    "code": "6271064",
+    "desc": "4\" YELLOW BROKEN LINES(GAPS EXC)THERMOPLASTIC - 90 MIL.",
+    "qty": 6240.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 48,
+      "ext": 299520
+     }
+    }
+   },
+   {
+    "line": "0450",
+    "code": "6271074",
+    "desc": "4\" YELLOW SOLID LINES(PVT.EDGE LINES) THERMO- 90 MIL.",
+    "qty": 162499.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 48,
+      "ext": 7799952
+     }
+    }
+   },
+   {
+    "line": "0460",
+    "code": "6300005",
+    "desc": "PERMANENT CLEAR PAVEMENT MARKERS- MONO-DIR.- 4\"X4\"",
+    "qty": 562.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 550,
+      "ext": 309100
+     }
+    }
+   },
+   {
+    "line": "0470",
+    "code": "6301005",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS MONO-DIR.- 4\"X 4\" PERM. YEL.",
+    "qty": 472.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 550,
+      "ext": 259600
+     }
+    }
+   },
+   {
+    "line": "0480",
+    "code": "6301100",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS BI-DIR.- 4\"X4\"",
+    "qty": 1593.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 550,
+      "ext": 876150
+     }
+    }
+   },
+   {
+    "line": "0490",
+    "code": "6321000",
+    "desc": "MILLED-IN RUMBLE STRIP",
+    "qty": 20.944,
+    "unit": "MI",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 100650,
+      "ext": 2108014
+     }
+    }
+   },
+   {
+    "line": "0500",
+    "code": "6750275",
+    "desc": "FURNISH & INSTALL 1.0\" SCHEDULE 80 PVC CONDUIT",
+    "qty": 880.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 2120,
+      "ext": 1865600
+     }
+    }
+   },
+   {
+    "line": "0510",
+    "code": "6770413",
+    "desc": "FURNISH & INSTL NO. 14 COPPER WIRE,1-CONDUCTOR FOR LOOP WIRE",
+    "qty": 15300.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 165,
+      "ext": 2524500
+     }
+    }
+   },
+   {
+    "line": "0520",
+    "code": "6780495",
+    "desc": "SAWCUT FOR LOOP DETECTOR",
+    "qty": 4930.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 1125,
+      "ext": 5546250
+     }
+    }
+   },
+   {
+    "line": "0530",
+    "code": "6800508",
+    "desc": "F&I-12\"X12\"X12\"D.ELEC.FLUSH UNDGRD.ENCLOS- (STR.POLY.CONC.)HD",
+    "qty": 17.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 77000,
+      "ext": 1309000
+     }
+    }
+   },
+   {
+    "line": "0540",
+    "code": "7204900",
+    "desc": "DETECTABLE WARNING MATERIAL",
+    "qty": 112.5,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 8250,
+      "ext": 928125
+     }
+    }
+   },
+   {
+    "line": "0550",
+    "code": "7209000",
+    "desc": "PEDESTRIAN RAMP CONSTRUCTION",
+    "qty": 225.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 35750,
+      "ext": 8043750
+     }
+    }
+   },
+   {
+    "line": "0560",
+    "code": "7209100",
+    "desc": "SURFACE APPLIED DETECTABLE WARNING",
+    "qty": 320.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 7700,
+      "ext": 2464000
+     }
+    }
+   },
+   {
+    "line": "0570",
+    "code": "8051151",
+    "desc": "MT3 LEADING END TREATMENT TL3",
+    "qty": 48.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 342500,
+      "ext": 16440000
+     }
+    }
+   },
+   {
+    "line": "0580",
+    "code": "8052100",
+    "desc": "MGS3 GR STANDARD SHOULDER",
+    "qty": 350.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 2950,
+      "ext": 1032500
+     }
+    }
+   },
+   {
+    "line": "0590",
+    "code": "8052150",
+    "desc": "MGS3CS GR COMPRESSED SHOULDER",
+    "qty": 5625.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 4280,
+      "ext": 24075000
+     }
+    }
+   },
+   {
+    "line": "0600",
+    "code": "8053001",
+    "desc": "PREMASH W-BEAM COMPRESSED SHLDR 9' POST",
+    "qty": 450.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 4425,
+      "ext": 1991250
+     }
+    }
+   },
+   {
+    "line": "0610",
+    "code": "8057100",
+    "desc": "PREMASH TYPE T TL3 LEADING 50'",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 300360,
+      "ext": 1201440
+     }
+    }
+   },
+   {
+    "line": "0620",
+    "code": "8100102",
+    "desc": "PERMANENT GRASSING FOR NON-PERMITTED RESURFACING PROJECTS",
+    "qty": 10.585,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 313500,
+      "ext": 3318398
+     }
+    }
+   },
+   {
+    "line": "0630",
+    "code": "8153000",
+    "desc": "SILT FENCE",
+    "qty": 600.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 303,
+      "ext": 181800
+     }
+    }
+   },
+   {
+    "line": "0640",
+    "code": "8153090",
+    "desc": "REPLACE/REPAIR SILT FENCE",
+    "qty": 60.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 303,
+      "ext": 18180
+     }
+    }
+   },
+   {
+    "line": "0650",
+    "code": "8154050",
+    "desc": "REMOVAL OF SILT RETAINED BY SILT FENCE ( ) indicates item is bid as Lump Sum",
+    "qty": 150.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "SATTERFIELD CONSTRUCTION COMPANY, INC.": {
+      "unit": 280,
+      "ext": 42000
+     }
+    }
+   }
+  ],
+  "nItems": 65,
+  "reconciled": true,
+  "hardware": 0,
+  "residuals": {
+   "SATTERFIELD CONSTRUCTION COMPANY, INC.": 0.0
+  },
+  "badLines": []
+ }
+]

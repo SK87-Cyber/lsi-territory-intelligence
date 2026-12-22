@@ -1,0 +1,5016 @@
+[
+ {
+  "call": "010",
+  "cid": "0452120",
+  "county_raw": "Anderson",
+  "desc": "",
+  "tip": "",
+  "let": "November 10, 2026",
+  "ranking": [
+   {
+    "name": "S AND S CONSTRUCTION, INC. OF ANDERSON",
+    "total": 693989063
+   },
+   {
+    "name": "EAGLE CONSTRUCTION COMPANY",
+    "total": 748430621
+   },
+   {
+    "name": "MOUNTAIN CREEK CONTRACTORS, INC.",
+    "total": 762883772
+   },
+   {
+    "name": "THRIFT DEVELOPMENT CORPORATION",
+    "total": 798511415
+   },
+   {
+    "name": "REEVES CONSTRUCTION COMPANY",
+    "total": 798670785
+   },
+   {
+    "name": "UNIVERSAL CIVIL CONSTRUCTION, LLC",
+    "total": 865253673
+   },
+   {
+    "name": "KING ASPHALT, INC.",
+    "total": 897941949
+   },
+   {
+    "name": "PALMETTO CORP. OF CONWAY",
+    "total": 924394160
+   }
+  ],
+  "items": [
+   {
+    "line": "0010",
+    "code": "1031000",
+    "desc": "MOBILIZATION 1031000",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 21250000,
+      "ext": 21250000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 34000000,
+      "ext": 34000000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 38000000,
+      "ext": 38000000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 18908750,
+      "ext": 18908750
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 31500000,
+      "ext": 31500000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 43000000,
+      "ext": 43000000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 28112500,
+      "ext": 28112500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 46000000,
+      "ext": 46000000
+     }
+    }
+   },
+   {
+    "line": "0020",
+    "code": "1032010",
+    "desc": "BONDS AND INSURANCE 1032010",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 10328900,
+      "ext": 10328900
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 12600000,
+      "ext": 12600000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 21850000,
+      "ext": 21850000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 7715200,
+      "ext": 7715200
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 13000000,
+      "ext": 13000000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 25000000,
+      "ext": 25000000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 3600000,
+      "ext": 3600000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 18400000,
+      "ext": 18400000
+     }
+    }
+   },
+   {
+    "line": "0030",
+    "code": "1050800",
+    "desc": "CONSTRUCTION STAKES, LINES & GRADES 1050800",
+    "qty": 1.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 4965000,
+      "ext": 4965000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 6900000,
+      "ext": 6900000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 4500000,
+      "ext": 4500000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 4800000,
+      "ext": 4800000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 8000000,
+      "ext": 8000000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 6500000,
+      "ext": 6500000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 9252500,
+      "ext": 9252500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 12582093,
+      "ext": 12582093
+     }
+    }
+   },
+   {
+    "line": "0040",
+    "code": "1052001",
+    "desc": "UTILITY STAKING 1052001",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 173500,
+      "ext": 173500
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 700000,
+      "ext": 700000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 250000,
+      "ext": 250000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 1000000,
+      "ext": 1000000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 730000,
+      "ext": 730000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 1350000,
+      "ext": 1350000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 686000,
+      "ext": 686000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1550000,
+      "ext": 1550000
+     }
+    }
+   },
+   {
+    "line": "0050",
+    "code": "1052100",
+    "desc": "SMALL PUBLIC WATER RELOCATION NO. ____ HAMMOND WATER",
+    "qty": 1.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 47000000,
+      "ext": 47000000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 43202000,
+      "ext": 43202000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 39067000,
+      "ext": 39067000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 49682300,
+      "ext": 49682300
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 46500000,
+      "ext": 46500000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 50000000,
+      "ext": 50000000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 46000000,
+      "ext": 46000000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 43202000,
+      "ext": 43202000
+     }
+    }
+   },
+   {
+    "line": "0060",
+    "code": "1080300",
+    "desc": "CPM PROGRESS SCHEDULE 1080300",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 1550000,
+      "ext": 1550000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 250000,
+      "ext": 250000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 1970000,
+      "ext": 1970000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 1759500,
+      "ext": 1759500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 3000000,
+      "ext": 3000000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 1800000,
+      "ext": 1800000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 2500000,
+      "ext": 2500000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1100000,
+      "ext": 1100000
+     }
+    }
+   },
+   {
+    "line": "0070",
+    "code": "2011000",
+    "desc": "CLEARING & GRUBBING WITHIN RIGHT OF WAY 2011000",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 18700000,
+      "ext": 18700000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 12850000,
+      "ext": 12850000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 20000000,
+      "ext": 20000000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 8625000,
+      "ext": 8625000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 18500000,
+      "ext": 18500000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 17000000,
+      "ext": 17000000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 35000000,
+      "ext": 35000000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 46500000,
+      "ext": 46500000
+     }
+    }
+   },
+   {
+    "line": "0080",
+    "code": "2021000",
+    "desc": "REMOVAL OF STRUCTURES & OBSTRUCTIONS 2021000",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 1000000,
+      "ext": 1000000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1250000,
+      "ext": 1250000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 10000000,
+      "ext": 10000000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 4222500,
+      "ext": 4222500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 7500000,
+      "ext": 7500000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 3200000,
+      "ext": 3200000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 2875000,
+      "ext": 2875000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 13000000,
+      "ext": 13000000
+     }
+    }
+   },
+   {
+    "line": "0090",
+    "code": "2025000",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING ASPHALT PAVEMENT 2025000",
+    "qty": 3043.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 1263,
+      "ext": 3843309
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 800,
+      "ext": 2434400
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 1000,
+      "ext": 3043000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 2950,
+      "ext": 8976850
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1115,
+      "ext": 3392945
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 2100,
+      "ext": 6390300
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 1115,
+      "ext": 3392945
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2000,
+      "ext": 6086000
+     }
+    }
+   },
+   {
+    "line": "0100",
+    "code": "2031000",
+    "desc": "UNCLASSIFIED EXCAVATION 2031000",
+    "qty": 5611.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 2400,
+      "ext": 13466400
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 3011,
+      "ext": 16894721
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 2100,
+      "ext": 11783100
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 990,
+      "ext": 5554890
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 4425,
+      "ext": 24828675
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 4500,
+      "ext": 25249500
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 2185,
+      "ext": 12260035
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 5210,
+      "ext": 29233310
+     }
+    }
+   },
+   {
+    "line": "0110",
+    "code": "2033000",
+    "desc": "BORROW EXCAVATION 2033000",
+    "qty": 31669.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 2796,
+      "ext": 88546524
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 3225,
+      "ext": 102132525
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 2850,
+      "ext": 90256650
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 4980,
+      "ext": 157711620
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 3500,
+      "ext": 110841500
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 3950,
+      "ext": 125092550
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 4310,
+      "ext": 136493390
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 4645,
+      "ext": 147102505
+     }
+    }
+   },
+   {
+    "line": "0120",
+    "code": "2033100",
+    "desc": "BORROW PIT SET-UP",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 180000,
+      "ext": 180000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 3000000,
+      "ext": 3000000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 2500000,
+      "ext": 2500000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 1926000,
+      "ext": 1926000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 2500000,
+      "ext": 2500000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 3500000,
+      "ext": 3500000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 1560000,
+      "ext": 1560000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 11500000,
+      "ext": 11500000
+     }
+    }
+   },
+   {
+    "line": "0130",
+    "code": "2034000",
+    "desc": "MUCK EXCAVATION 2034000",
+    "qty": 590.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 2400,
+      "ext": 1416000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 4800,
+      "ext": 2832000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 2000,
+      "ext": 1180000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 6750,
+      "ext": 3982500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 2240,
+      "ext": 1321600
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 5500,
+      "ext": 3245000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 11525,
+      "ext": 6799750
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7905,
+      "ext": 4663950
+     }
+    }
+   },
+   {
+    "line": "0140",
+    "code": "2036020",
+    "desc": "GEOTEXTILE, SEPARATION 2036020",
+    "qty": 1580.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 497,
+      "ext": 785260
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 525,
+      "ext": 829500
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 2000,
+      "ext": 3160000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 480,
+      "ext": 758400
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1680,
+      "ext": 2654400
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 300,
+      "ext": 474000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 465,
+      "ext": 734700
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1500,
+      "ext": 2370000
+     }
+    }
+   },
+   {
+    "line": "0150",
+    "code": "2041000",
+    "desc": "STRUCTURE EXCAVATION FOR CULVERTS 2041000",
+    "qty": 2900.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 2400,
+      "ext": 6960000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1900,
+      "ext": 5510000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 8000,
+      "ext": 23200000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 5680,
+      "ext": 16472000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 6150,
+      "ext": 17835000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 5225,
+      "ext": 15152500
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 8470,
+      "ext": 24563000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 5500,
+      "ext": 15950000
+     }
+    }
+   },
+   {
+    "line": "0160",
+    "code": "2052000",
+    "desc": "NO. 57 STONE FOR BACKFILL 2052000",
+    "qty": 750.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 6900,
+      "ext": 5175000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 6900,
+      "ext": 5175000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 12500,
+      "ext": 9375000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 10637,
+      "ext": 7977750
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 9515,
+      "ext": 7136250
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 8800,
+      "ext": 6600000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 10375,
+      "ext": 7781250
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 8500,
+      "ext": 6375000
+     }
+    }
+   },
+   {
+    "line": "0170",
+    "code": "2081001",
+    "desc": "FINE GRADING 2081001",
+    "qty": 12595.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 1000,
+      "ext": 12595000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 100,
+      "ext": 1259500
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 1200,
+      "ext": 15114000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 300,
+      "ext": 3778500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 865,
+      "ext": 10894675
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 450,
+      "ext": 5667750
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 305,
+      "ext": 3841475
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 290,
+      "ext": 3652550
+     }
+    }
+   },
+   {
+    "line": "0180",
+    "code": "2103000",
+    "desc": "FLOWABLE FILL 2103000",
+    "qty": 100.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 35000,
+      "ext": 3500000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 45000,
+      "ext": 4500000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 30000,
+      "ext": 3000000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 32360,
+      "ext": 3236000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 36400,
+      "ext": 3640000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 39000,
+      "ext": 3900000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 55250,
+      "ext": 5525000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 35500,
+      "ext": 3550000
+     }
+    }
+   },
+   {
+    "line": "0190",
+    "code": "3059900",
+    "desc": "MAINTENANCE STONE 3059900",
+    "qty": 300.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 3970,
+      "ext": 1191000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 4725,
+      "ext": 1417500
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 10000,
+      "ext": 3000000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 5100,
+      "ext": 1530000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 8700,
+      "ext": 2610000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 5950,
+      "ext": 1785000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 8700,
+      "ext": 2610000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 15200,
+      "ext": 4560000
+     }
+    }
+   },
+   {
+    "line": "0200",
+    "code": "4011004",
+    "desc": "LIQUID ASPHALT BINDER PG64-22 4011004",
+    "qty": 314.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 80000,
+      "ext": 25120000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 89000,
+      "ext": 27946000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 86000,
+      "ext": 27004000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 82500,
+      "ext": 25905000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 86000,
+      "ext": 27004000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 91500,
+      "ext": 28731000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 86000,
+      "ext": 27004000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 77000,
+      "ext": 24178000
+     }
+    }
+   },
+   {
+    "line": "0210",
+    "code": "4012100",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 10\"UNIF 4012100",
+    "qty": 150.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 21000,
+      "ext": 3150000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 24000,
+      "ext": 3600000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 22000,
+      "ext": 3300000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 30250,
+      "ext": 4537500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 22500,
+      "ext": 3375000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 24750,
+      "ext": 3712500
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 22000,
+      "ext": 3300000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 18115,
+      "ext": 2717250
+     }
+    }
+   },
+   {
+    "line": "0220",
+    "code": "4013990",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT (VARIABLE) 4013990",
+    "qty": 966.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 2000,
+      "ext": 1932000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1400,
+      "ext": 1352400
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 1200,
+      "ext": 1159200
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 1770,
+      "ext": 1709820
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 3800,
+      "ext": 3670800
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 1350,
+      "ext": 1304100
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 1200,
+      "ext": 1159200
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1185,
+      "ext": 1144710
+     }
+    }
+   },
+   {
+    "line": "0230",
+    "code": "4020310",
+    "desc": "ASPHALT BASE COURSE - TYPE A 4020310",
+    "qty": 3971.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 11900,
+      "ext": 47254900
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 10100,
+      "ext": 40107100
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 9800,
+      "ext": 38915800
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 11070,
+      "ext": 43958970
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 8975,
+      "ext": 35639725
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 11025,
+      "ext": 43780275
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 9800,
+      "ext": 38915800
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 13240,
+      "ext": 52576040
+     }
+    }
+   },
+   {
+    "line": "0240",
+    "code": "4030320",
+    "desc": "ASPHALT INTERMEDIATE COURSE TYPE B 4030320",
+    "qty": 1087.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 13000,
+      "ext": 14131000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 13300,
+      "ext": 14457100
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 12750,
+      "ext": 13859250
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 11275,
+      "ext": 12255925
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 15250,
+      "ext": 16576750
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 14350,
+      "ext": 15598450
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 12750,
+      "ext": 13859250
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 17155,
+      "ext": 18647485
+     }
+    }
+   },
+   {
+    "line": "0250",
+    "code": "4040320",
+    "desc": "ASPHALT SURFACE COURSE TYPE B 4040320",
+    "qty": 1387.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 13100,
+      "ext": 18169700
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 13400,
+      "ext": 18585800
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 13000,
+      "ext": 18031000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 12760,
+      "ext": 17698120
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 13200,
+      "ext": 18308400
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 14625,
+      "ext": 20284875
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 13000,
+      "ext": 18031000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 15435,
+      "ext": 21408345
+     }
+    }
+   },
+   {
+    "line": "0260",
+    "code": "5019010",
+    "desc": "STAINED CONCRETE PAVEMENT (8\" UNIFORM) 5019010",
+    "qty": 1158.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 18515,
+      "ext": 21440370
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 21500,
+      "ext": 24897000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 16915,
+      "ext": 19587570
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 18610,
+      "ext": 21550380
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 20500,
+      "ext": 23739000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 20925,
+      "ext": 24231150
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 19250,
+      "ext": 22291500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 25625,
+      "ext": 29673750
+     }
+    }
+   },
+   {
+    "line": "0270",
+    "code": "6011000",
+    "desc": "TRAFFIC CONTROL 6011000",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 16450000,
+      "ext": 16450000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 36850000,
+      "ext": 36850000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 45000000,
+      "ext": 45000000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 41644950,
+      "ext": 41644950
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 27500000,
+      "ext": 27500000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 35000000,
+      "ext": 35000000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 80000000,
+      "ext": 80000000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 50800000,
+      "ext": 50800000
+     }
+    }
+   },
+   {
+    "line": "0280",
+    "code": "6041200",
+    "desc": "BARRICADE - TYPE III 6041200",
+    "qty": 204.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 4000,
+      "ext": 816000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 3000,
+      "ext": 612000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 2250,
+      "ext": 459000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 2480,
+      "ext": 505920
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 3915,
+      "ext": 798660
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 3150,
+      "ext": 642600
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 2425,
+      "ext": 494700
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2100,
+      "ext": 428400
+     }
+    }
+   },
+   {
+    "line": "0290",
+    "code": "6051120",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (GROUND MOUNTED) 6051120",
+    "qty": 716.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 660,
+      "ext": 472560
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 950,
+      "ext": 680200
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 600,
+      "ext": 429600
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 660,
+      "ext": 472560
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 785,
+      "ext": 562060
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 1125,
+      "ext": 805500
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 655,
+      "ext": 468980
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 740,
+      "ext": 529840
+     }
+    }
+   },
+   {
+    "line": "0300",
+    "code": "6051125",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (BARRICADE MOUNTED) 6051125",
+    "qty": 200.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 700,
+      "ext": 140000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 950,
+      "ext": 190000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 625,
+      "ext": 125000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 625,
+      "ext": 125000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 785,
+      "ext": 157000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 984,
+      "ext": 196800
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 665,
+      "ext": 133000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 740,
+      "ext": 148000
+     }
+    }
+   },
+   {
+    "line": "0310",
+    "code": "6053120",
+    "desc": "TEMPORARY POLYETHYLENE WATER-FILLED BARRIER",
+    "qty": 60.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 4500,
+      "ext": 270000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 12500,
+      "ext": 750000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 7500,
+      "ext": 450000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 14020,
+      "ext": 841200
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 56000,
+      "ext": 3360000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 10125,
+      "ext": 607500
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 8040,
+      "ext": 482400
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7500,
+      "ext": 450000
+     }
+    }
+   },
+   {
+    "line": "0320",
+    "code": "6062000",
+    "desc": "CONSTRUCTION ZONE ELECTRIC CHANGEABLE MESSAGE SIGN (TRAILER 6062000",
+    "qty": 5.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 800000,
+      "ext": 4000000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1700000,
+      "ext": 8500000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 500000,
+      "ext": 2500000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 900000,
+      "ext": 4500000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 839500,
+      "ext": 4197500
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 506000,
+      "ext": 2530000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 3832500,
+      "ext": 19162500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 990000,
+      "ext": 4950000
+     }
+    }
+   },
+   {
+    "line": "0330",
+    "code": "608100B",
+    "desc": "TYPE B - FLASHING LIGHT",
+    "qty": 32.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 10100,
+      "ext": 323200
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 16000,
+      "ext": 512000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 4000,
+      "ext": 128000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 4400,
+      "ext": 140800
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 14000,
+      "ext": 448000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 5625,
+      "ext": 180000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 4300,
+      "ext": 137600
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 12500,
+      "ext": 400000
+     }
+    }
+   },
+   {
+    "line": "0340",
+    "code": "6092100",
+    "desc": "TEMPORARY CLEAR PAVEMENT MARKERS MONO-DIR.- 4\"X4\" 6092100",
+    "qty": 20.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 750,
+      "ext": 15000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 950,
+      "ext": 19000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 800,
+      "ext": 16000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 770,
+      "ext": 15400
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 785,
+      "ext": 15700
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 950,
+      "ext": 19000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 750,
+      "ext": 15000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 700,
+      "ext": 14000
+     }
+    }
+   },
+   {
+    "line": "0350",
+    "code": "6092150",
+    "desc": "TEMPORARY YELLOW PAVEMENT MARKERS MONO-DIR.- 4\"X4\" 6092150",
+    "qty": 220.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 750,
+      "ext": 165000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 950,
+      "ext": 209000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 800,
+      "ext": 176000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 770,
+      "ext": 169400
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 785,
+      "ext": 172700
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 950,
+      "ext": 209000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 750,
+      "ext": 165000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 700,
+      "ext": 154000
+     }
+    }
+   },
+   {
+    "line": "0360",
+    "code": "6240005",
+    "desc": "4\" WHITE BROKEN LINES -(GAPS EXCLUDED)-FAST DRY PAINT 6240005",
+    "qty": 420.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 20,
+      "ext": 8400
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 17,
+      "ext": 7140
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 15,
+      "ext": 6300
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 17,
+      "ext": 7140
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 17,
+      "ext": 7140
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 16,
+      "ext": 6720
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 16,
+      "ext": 6720
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 15,
+      "ext": 6300
+     }
+    }
+   },
+   {
+    "line": "0370",
+    "code": "6240010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES)-FAST DRY PAINT 6240010",
+    "qty": 26270.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 20,
+      "ext": 525400
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 17,
+      "ext": 446590
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 15,
+      "ext": 394050
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 17,
+      "ext": 446590
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 17,
+      "ext": 446590
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 16,
+      "ext": 420320
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 16,
+      "ext": 420320
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 15,
+      "ext": 394050
+     }
+    }
+   },
+   {
+    "line": "0380",
+    "code": "6240015",
+    "desc": "8\"WHITE SOLID LINES (CROSSWALK& CHANNELIZATION)FAST DRY PAINT 6240015",
+    "qty": 120.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 30,
+      "ext": 3600
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 17,
+      "ext": 2040
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 25,
+      "ext": 3000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 33,
+      "ext": 3960
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 34,
+      "ext": 4080
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 16,
+      "ext": 1920
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 33,
+      "ext": 3960
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 30,
+      "ext": 3600
+     }
+    }
+   },
+   {
+    "line": "0390",
+    "code": "6240025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAGONAL LINES)-FAST DRY PAINT 6240025",
+    "qty": 180.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 165,
+      "ext": 29700
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 115,
+      "ext": 20700
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 100,
+      "ext": 18000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 165,
+      "ext": 29700
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 170,
+      "ext": 30600
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 110,
+      "ext": 19800
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 160,
+      "ext": 28800
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 150,
+      "ext": 27000
+     }
+    }
+   },
+   {
+    "line": "0400",
+    "code": "6240030",
+    "desc": "WHITE SINGLE ARROW (LEFT, STRAIGHT, RIGHT)-FAST DRY PAINT 6240030",
+    "qty": 15.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 4000,
+      "ext": 60000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1150,
+      "ext": 17250
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 2000,
+      "ext": 30000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 3850,
+      "ext": 57750
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 3920,
+      "ext": 58800
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 1110,
+      "ext": 16650
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 3750,
+      "ext": 56250
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 3500,
+      "ext": 52500
+     }
+    }
+   },
+   {
+    "line": "0410",
+    "code": "6240110",
+    "desc": "4\"YELLOW SOLID LINE(PVT.EDGE&NO PASSING ZONE)-FAST DRY PAINT 6240110",
+    "qty": 33900.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 20,
+      "ext": 678000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 17,
+      "ext": 576300
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 15,
+      "ext": 508500
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 17,
+      "ext": 576300
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 17,
+      "ext": 576300
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 16,
+      "ext": 542400
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 16,
+      "ext": 542400
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 15,
+      "ext": 508500
+     }
+    }
+   },
+   {
+    "line": "0420",
+    "code": "6240112",
+    "desc": "6\" YELLOW SOLID LINE ON CURB/MEDIAN - FAST DRY PAINT 6240112",
+    "qty": 969.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 25,
+      "ext": 24225
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 170,
+      "ext": 164730
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 100,
+      "ext": 96900
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 30,
+      "ext": 29070
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 28,
+      "ext": 27132
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 165,
+      "ext": 159885
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 27,
+      "ext": 26163
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 25,
+      "ext": 24225
+     }
+    }
+   },
+   {
+    "line": "0430",
+    "code": "6271005",
+    "desc": "4\" WHITE BROKEN LINES(GAPS EXCL.)THERMOPLASTIC- 90 MIL. 6271005",
+    "qty": 400.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 92,
+      "ext": 36800
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 115,
+      "ext": 46000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 70,
+      "ext": 28000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 94,
+      "ext": 37600
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 95,
+      "ext": 38000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 110,
+      "ext": 44000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 90,
+      "ext": 36000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 85,
+      "ext": 34000
+     }
+    }
+   },
+   {
+    "line": "0440",
+    "code": "6271010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES) THERMO.- 90 MIL. 6271010",
+    "qty": 4600.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 92,
+      "ext": 423200
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 85,
+      "ext": 391000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 70,
+      "ext": 322000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 94,
+      "ext": 432400
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 95,
+      "ext": 437000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 80,
+      "ext": 368000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 90,
+      "ext": 414000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 85,
+      "ext": 391000
+     }
+    }
+   },
+   {
+    "line": "0450",
+    "code": "6271015",
+    "desc": "8\" WHITE SOLID LINES THERMOPLASTIC - 125 MIL. 6271015",
+    "qty": 450.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 220,
+      "ext": 99000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 310,
+      "ext": 139500
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 300,
+      "ext": 135000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 220,
+      "ext": 99000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 225,
+      "ext": 101250
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 305,
+      "ext": 137250
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 215,
+      "ext": 96750
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 200,
+      "ext": 90000
+     }
+    }
+   },
+   {
+    "line": "0460",
+    "code": "6271024",
+    "desc": "24IN X 36IN WHITE TRIANG. YIELD BAR (GAPS EXC)THERMO-125MIL 6271024",
+    "qty": 125.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 1100,
+      "ext": 137500
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1700,
+      "ext": 212500
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 400,
+      "ext": 50000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 1100,
+      "ext": 137500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1120,
+      "ext": 140000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 1670,
+      "ext": 208750
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 1075,
+      "ext": 134375
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1000,
+      "ext": 125000
+     }
+    }
+   },
+   {
+    "line": "0470",
+    "code": "6271030",
+    "desc": "WHITE SINGLE ARROWS (LT, STRGHT, RT) THERMO.-125 MIL. 6271030",
+    "qty": 5.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 10000,
+      "ext": 50000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 17000,
+      "ext": 85000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 7500,
+      "ext": 37500
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 9350,
+      "ext": 46750
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 9515,
+      "ext": 47575
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 16650,
+      "ext": 83250
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 9250,
+      "ext": 46250
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 8500,
+      "ext": 42500
+     }
+    }
+   },
+   {
+    "line": "0480",
+    "code": "6271035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\" - THERMOPLASTIC - 125 MIL. 6271035",
+    "qty": 5.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 10000,
+      "ext": 50000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 17000,
+      "ext": 85000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 10000,
+      "ext": 50000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 9350,
+      "ext": 46750
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 9515,
+      "ext": 47575
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 16650,
+      "ext": 83250
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 9250,
+      "ext": 46250
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 8500,
+      "ext": 42500
+     }
+    }
+   },
+   {
+    "line": "0490",
+    "code": "6271074",
+    "desc": "4\" YELLOW SOLID LINES(PVT.EDGE LINES) THERMO- 90 MIL. 6271074",
+    "qty": 10600.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 92,
+      "ext": 975200
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 85,
+      "ext": 901000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 70,
+      "ext": 742000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 94,
+      "ext": 996400
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 95,
+      "ext": 1007000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 80,
+      "ext": 848000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 90,
+      "ext": 954000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 85,
+      "ext": 901000
+     }
+    }
+   },
+   {
+    "line": "0500",
+    "code": "6300005",
+    "desc": "PERMANENT CLEAR PAVEMENT MARKERS- MONO-DIR.- 4\"X4\" 6300005",
+    "qty": 20.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 750,
+      "ext": 15000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 950,
+      "ext": 19000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 800,
+      "ext": 16000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 770,
+      "ext": 15400
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 785,
+      "ext": 15700
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 945,
+      "ext": 18900
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 750,
+      "ext": 15000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 700,
+      "ext": 14000
+     }
+    }
+   },
+   {
+    "line": "0510",
+    "code": "6301005",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS MONO-DIR.- 4\"X 4\" PERM. YEL. 6301005",
+    "qty": 220.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 750,
+      "ext": 165000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 950,
+      "ext": 209000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 800,
+      "ext": 176000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 770,
+      "ext": 169400
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 785,
+      "ext": 172700
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 945,
+      "ext": 207900
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 750,
+      "ext": 165000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 700,
+      "ext": 154000
+     }
+    }
+   },
+   {
+    "line": "0520",
+    "code": "6319505",
+    "desc": "REMOVAL OF PAVEMENT MARKINGS 6319505",
+    "qty": 1160.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 200,
+      "ext": 232000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 290,
+      "ext": 336400
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 100,
+      "ext": 116000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 110,
+      "ext": 127600
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 115,
+      "ext": 133400
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 275,
+      "ext": 319000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 107,
+      "ext": 124120
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 100,
+      "ext": 116000
+     }
+    }
+   },
+   {
+    "line": "0530",
+    "code": "6510105",
+    "desc": "FLAT SHEET, TYPE III, FIXED SZ. & MSG. SIGN 6510105",
+    "qty": 111.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 2900,
+      "ext": 321900
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 3000,
+      "ext": 333000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 2600,
+      "ext": 288600
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 2860,
+      "ext": 317460
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 2800,
+      "ext": 310800
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 2400,
+      "ext": 266400
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 2775,
+      "ext": 308025
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2100,
+      "ext": 233100
+     }
+    }
+   },
+   {
+    "line": "0540",
+    "code": "6510109",
+    "desc": "FLAT SHEET,TYPE-XI, FLUORESCENT, FIXED SIZE & MSG SIGN 6510109",
+    "qty": 250.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 3050,
+      "ext": 762500
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 4000,
+      "ext": 1000000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 2750,
+      "ext": 687500
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 3025,
+      "ext": 756250
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 2800,
+      "ext": 700000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 2750,
+      "ext": 687500
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 2950,
+      "ext": 737500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 3300,
+      "ext": 825000
+     }
+    }
+   },
+   {
+    "line": "0550",
+    "code": "6531210",
+    "desc": "U-SECTION POST FOR SIGN SUPPORTS - 3P 6531210",
+    "qty": 645.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 1200,
+      "ext": 774000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 2200,
+      "ext": 1419000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 1100,
+      "ext": 709500
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 1210,
+      "ext": 780450
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1680,
+      "ext": 1083600
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 1670,
+      "ext": 1077150
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 1180,
+      "ext": 761100
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1800,
+      "ext": 1161000
+     }
+    }
+   },
+   {
+    "line": "0560",
+    "code": "6581000",
+    "desc": "DESIGN & INSTALLATION OF RDWY. LIGHTING ELECTRICAL SYSTEM 6581000",
+    "qty": 1.0,
+    "unit": "EACH",
+    "lump": true,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 8100000,
+      "ext": 8100000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 9500000,
+      "ext": 9500000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 9050000,
+      "ext": 9050000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 9955000,
+      "ext": 9955000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 9500000,
+      "ext": 9500000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 10500000,
+      "ext": 10500000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 8421000,
+      "ext": 8421000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7500000,
+      "ext": 7500000
+     }
+    }
+   },
+   {
+    "line": "0565",
+    "code": "6581000",
+    "desc": "DESIGN & INSTALLATION OF RDWY. LIGHTING ELECTRICAL SYSTEM 01",
+    "qty": 1.0,
+    "unit": "EACH",
+    "lump": true,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 8100000,
+      "ext": 8100000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 9500000,
+      "ext": 9500000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 9050000,
+      "ext": 9050000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 9955000,
+      "ext": 9955000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 9500000,
+      "ext": 9500000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 10500000,
+      "ext": 10500000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 8421000,
+      "ext": 8421000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7500000,
+      "ext": 7500000
+     }
+    }
+   },
+   {
+    "line": "0570",
+    "code": "6581145",
+    "desc": "SGL.LIGHT STD.35'HT.AL.POLE- INCL TOP TENON MT. 6581145",
+    "qty": 18.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 1450000,
+      "ext": 26100000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1300000,
+      "ext": 23400000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 1250000,
+      "ext": 22500000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 1375000,
+      "ext": 24750000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1400000,
+      "ext": 25200000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 1400000,
+      "ext": 25200000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 1475000,
+      "ext": 26550000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1300000,
+      "ext": 23400000
+     }
+    }
+   },
+   {
+    "line": "0580",
+    "code": "7011402",
+    "desc": "CONC. FOR STRUCTURES - CLASS 4000(CULVERT) 7011402",
+    "qty": 546.1,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 159000,
+      "ext": 86829900
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 93500,
+      "ext": 51060350
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 120000,
+      "ext": 65532000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 160600,
+      "ext": 87703660
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 117500,
+      "ext": 64166750
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 192500,
+      "ext": 105124250
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 153500,
+      "ext": 83826350
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 105000,
+      "ext": 57340500
+     }
+    }
+   },
+   {
+    "line": "0590",
+    "code": "7031100",
+    "desc": "REINF. STEEL FOR STRUCTURES (ROADWAY) 7031100",
+    "qty": 105644.0,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 275,
+      "ext": 29052100
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 560,
+      "ext": 59160640
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 235,
+      "ext": 24826340
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 275,
+      "ext": 29052100
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 265,
+      "ext": 27995660
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 280,
+      "ext": 29580320
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 270,
+      "ext": 28523880
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 235,
+      "ext": 24826340
+     }
+    }
+   },
+   {
+    "line": "0600",
+    "code": "7143612",
+    "desc": "12\" SMOOTH WALL PIPE 7143612",
+    "qty": 84.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 11000,
+      "ext": 924000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 5000,
+      "ext": 420000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 10000,
+      "ext": 840000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 8630,
+      "ext": 724920
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 17900,
+      "ext": 1503600
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 6000,
+      "ext": 504000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 12500,
+      "ext": 1050000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 13995,
+      "ext": 1175580
+     }
+    }
+   },
+   {
+    "line": "0610",
+    "code": "7143618",
+    "desc": "18\" SMOOTH WALL PIPE 7143618",
+    "qty": 1524.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 12475,
+      "ext": 19011900
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 5850,
+      "ext": 8915400
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 13000,
+      "ext": 19812000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 9385,
+      "ext": 14302740
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 16000,
+      "ext": 24384000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 10500,
+      "ext": 16002000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 12500,
+      "ext": 19050000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 12775,
+      "ext": 19469100
+     }
+    }
+   },
+   {
+    "line": "0620",
+    "code": "7143624",
+    "desc": "24\" SMOOTH WALL PIPE 7143624",
+    "qty": 212.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 12650,
+      "ext": 2681800
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 8200,
+      "ext": 1738400
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 15000,
+      "ext": 3180000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 19925,
+      "ext": 4224100
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 17800,
+      "ext": 3773600
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 13900,
+      "ext": 2946800
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 15500,
+      "ext": 3286000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 20185,
+      "ext": 4279220
+     }
+    }
+   },
+   {
+    "line": "0630",
+    "code": "7143630",
+    "desc": "30\" SMOOTH WALL PIPE 7143630",
+    "qty": 312.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 13800,
+      "ext": 4305600
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 10500,
+      "ext": 3276000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 18000,
+      "ext": 5616000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 21625,
+      "ext": 6747000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 22200,
+      "ext": 6926400
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 17600,
+      "ext": 5491200
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 19000,
+      "ext": 5928000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 24805,
+      "ext": 7739160
+     }
+    }
+   },
+   {
+    "line": "0640",
+    "code": "7143636",
+    "desc": "36\" SMOOTH WALL PIPE 7143636",
+    "qty": 52.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 17500,
+      "ext": 910000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 14600,
+      "ext": 759200
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 20000,
+      "ext": 1040000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 24405,
+      "ext": 1269060
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 23500,
+      "ext": 1222000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 24500,
+      "ext": 1274000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 26500,
+      "ext": 1378000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 31500,
+      "ext": 1638000
+     }
+    }
+   },
+   {
+    "line": "0650",
+    "code": "7191008",
+    "desc": "CATCH BASIN -TYPE 1 WITH STANDARD 6' X 6' BOX 7191008",
+    "qty": 1.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 755000,
+      "ext": 755000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1300000,
+      "ext": 1300000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 600000,
+      "ext": 600000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 904750,
+      "ext": 904750
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 965000,
+      "ext": 965000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 970000,
+      "ext": 970000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 1225000,
+      "ext": 1225000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1382500,
+      "ext": 1382500
+     }
+    }
+   },
+   {
+    "line": "0660",
+    "code": "7191205",
+    "desc": "CATCH BASIN -TYPE 9 7191205",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 315000,
+      "ext": 630000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 400000,
+      "ext": 800000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 550000,
+      "ext": 1100000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 579360,
+      "ext": 1158720
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 360000,
+      "ext": 720000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 475000,
+      "ext": 950000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 600000,
+      "ext": 1200000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 515000,
+      "ext": 1030000
+     }
+    }
+   },
+   {
+    "line": "0670",
+    "code": "7191605",
+    "desc": "CATCH BASIN -TYPE 16 7191605",
+    "qty": 19.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 650000,
+      "ext": 12350000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 750000,
+      "ext": 14250000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 750000,
+      "ext": 14250000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 726410,
+      "ext": 13801790
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 669000,
+      "ext": 12711000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 850000,
+      "ext": 16150000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 950000,
+      "ext": 18050000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 782500,
+      "ext": 14867500
+     }
+    }
+   },
+   {
+    "line": "0680",
+    "code": "7191625",
+    "desc": "CATCH BASIN -TYPE 17 7191625",
+    "qty": 3.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 850000,
+      "ext": 2550000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 980000,
+      "ext": 2940000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 950000,
+      "ext": 2850000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 929580,
+      "ext": 2788740
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 791000,
+      "ext": 2373000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 950000,
+      "ext": 2850000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 982500,
+      "ext": 2947500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1124500,
+      "ext": 3373500
+     }
+    }
+   },
+   {
+    "line": "0690",
+    "code": "7191650",
+    "desc": "CATCH BASIN -TYPE 18 7191650",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 1050000,
+      "ext": 2100000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1200000,
+      "ext": 2400000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 1100000,
+      "ext": 2200000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 1178600,
+      "ext": 2357200
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 991500,
+      "ext": 1983000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 1050000,
+      "ext": 2100000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 1075000,
+      "ext": 2150000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1178000,
+      "ext": 2356000
+     }
+    }
+   },
+   {
+    "line": "0700",
+    "code": "7192020",
+    "desc": "DROP INLET (24\" X 36\") 7192020",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 315000,
+      "ext": 630000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 400000,
+      "ext": 800000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 500000,
+      "ext": 1000000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 393320,
+      "ext": 786640
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 350500,
+      "ext": 701000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 435000,
+      "ext": 870000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 582500,
+      "ext": 1165000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 445000,
+      "ext": 890000
+     }
+    }
+   },
+   {
+    "line": "0710",
+    "code": "7192105",
+    "desc": "MANHOLE 7192105",
+    "qty": 7.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 350000,
+      "ext": 2450000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 440000,
+      "ext": 3080000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 700000,
+      "ext": 4900000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 439330,
+      "ext": 3075310
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 372000,
+      "ext": 2604000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 455000,
+      "ext": 3185000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 570000,
+      "ext": 3990000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 524500,
+      "ext": 3671500
+     }
+    }
+   },
+   {
+    "line": "0720",
+    "code": "7192280",
+    "desc": "60\" X 72\" JUNCTION BOX 7192280",
+    "qty": 1.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 900000,
+      "ext": 900000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1100000,
+      "ext": 1100000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 900000,
+      "ext": 900000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 805090,
+      "ext": 805090
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 824000,
+      "ext": 824000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 1100000,
+      "ext": 1100000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 1075000,
+      "ext": 1075000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1144000,
+      "ext": 1144000
+     }
+    }
+   },
+   {
+    "line": "0730",
+    "code": "7196000",
+    "desc": "EXTRA DEPTH OF BOX 7196000",
+    "qty": 25.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 50000,
+      "ext": 1250000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 55000,
+      "ext": 1375000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 50000,
+      "ext": 1250000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 35000,
+      "ext": 875000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 77500,
+      "ext": 1937500
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 90000,
+      "ext": 2250000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 34750,
+      "ext": 868750
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 41500,
+      "ext": 1037500
+     }
+    }
+   },
+   {
+    "line": "0740",
+    "code": "7199100",
+    "desc": "BEVELING OF PIPE END 7199100",
+    "qty": 11.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 25000,
+      "ext": 275000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 60000,
+      "ext": 660000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 40000,
+      "ext": 440000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 30000,
+      "ext": 330000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 108500,
+      "ext": 1193500
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 31500,
+      "ext": 346500
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 53350,
+      "ext": 586850
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 196500,
+      "ext": 2161500
+     }
+    }
+   },
+   {
+    "line": "0750",
+    "code": "7203210",
+    "desc": "CONCRETE CURB AND GUTTER(2'-0\") VERTICAL FACE 7203210",
+    "qty": 4116.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 3200,
+      "ext": 13171200
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 3500,
+      "ext": 14406000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 2955,
+      "ext": 12162780
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 3255,
+      "ext": 13397580
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 4815,
+      "ext": 19818540
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 3700,
+      "ext": 15229200
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 3825,
+      "ext": 15743700
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 3910,
+      "ext": 16093560
+     }
+    }
+   },
+   {
+    "line": "0760",
+    "code": "7204100",
+    "desc": "CONCRETE SIDEWALK(4\" UNIFORM) 7204100",
+    "qty": 2311.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 7515,
+      "ext": 17367165
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 9300,
+      "ext": 21492300
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 6815,
+      "ext": 15749465
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 7500,
+      "ext": 17332500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 8950,
+      "ext": 20683450
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 8700,
+      "ext": 20105700
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 8625,
+      "ext": 19932375
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7475,
+      "ext": 17274725
+     }
+    }
+   },
+   {
+    "line": "0770",
+    "code": "7204900",
+    "desc": "DETECTABLE WARNING MATERIAL 7204900",
+    "qty": 168.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 5500,
+      "ext": 924000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 17500,
+      "ext": 2940000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 5000,
+      "ext": 840000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 5500,
+      "ext": 924000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 5600,
+      "ext": 940800
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 5850,
+      "ext": 982800
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 5360,
+      "ext": 900480
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 5300,
+      "ext": 890400
+     }
+    }
+   },
+   {
+    "line": "0780",
+    "code": "7205000",
+    "desc": "CONCRETE DRIVEWAY(6\" UNIFORM) 7205000",
+    "qty": 178.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 12000,
+      "ext": 2136000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 12800,
+      "ext": 2278400
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 10900,
+      "ext": 1940200
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 11990,
+      "ext": 2134220
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 18600,
+      "ext": 3310800
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 14250,
+      "ext": 2536500
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 11650,
+      "ext": 2073700
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 16010,
+      "ext": 2849780
+     }
+    }
+   },
+   {
+    "line": "0790",
+    "code": "7206000",
+    "desc": "CONCRETE MEDIAN 7206000",
+    "qty": 236.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 10600,
+      "ext": 2501600
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 12800,
+      "ext": 3020800
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 10055,
+      "ext": 2372980
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 11065,
+      "ext": 2611340
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 11250,
+      "ext": 2655000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 11800,
+      "ext": 2784800
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 10750,
+      "ext": 2537000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 19515,
+      "ext": 4605540
+     }
+    }
+   },
+   {
+    "line": "0800",
+    "code": "7209000",
+    "desc": "PEDESTRIAN RAMP CONSTRUCTION 7209000",
+    "qty": 255.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 14065,
+      "ext": 3586575
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 36000,
+      "ext": 9180000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 12365,
+      "ext": 3153075
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 13605,
+      "ext": 3469275
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 16850,
+      "ext": 4296750
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 15700,
+      "ext": 4003500
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 13500,
+      "ext": 3442500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 18325,
+      "ext": 4672875
+     }
+    }
+   },
+   {
+    "line": "0810",
+    "code": "8021206",
+    "desc": "6\" PERFORATED PIPE UNDERDRAIN W/ GEOTEXTILE 8021206",
+    "qty": 330.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 800,
+      "ext": 264000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 4750,
+      "ext": 1567500
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 3000,
+      "ext": 990000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 2130,
+      "ext": 702900
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 8550,
+      "ext": 2821500
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 4200,
+      "ext": 1386000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 5500,
+      "ext": 1815000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 4275,
+      "ext": 1410750
+     }
+    }
+   },
+   {
+    "line": "0820",
+    "code": "8034120",
+    "desc": "12\" TEMPORARY PIPE SLOPE DRAIN 8034120",
+    "qty": 160.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 1085,
+      "ext": 173600
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 4250,
+      "ext": 680000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 1500,
+      "ext": 240000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 2800,
+      "ext": 448000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 4900,
+      "ext": 784000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 4600,
+      "ext": 736000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 6000,
+      "ext": 960000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 6435,
+      "ext": 1029600
+     }
+    }
+   },
+   {
+    "line": "0830",
+    "code": "8041010",
+    "desc": "RIP-RAP (CLASS A) 8041010",
+    "qty": 274.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 9300,
+      "ext": 2548200
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 7925,
+      "ext": 2171450
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 12500,
+      "ext": 3425000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 10000,
+      "ext": 2740000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 12500,
+      "ext": 3425000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 10500,
+      "ext": 2877000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 15700,
+      "ext": 4301800
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 18500,
+      "ext": 5069000
+     }
+    }
+   },
+   {
+    "line": "0840",
+    "code": "8041020",
+    "desc": "RIP-RAP (CLASS B) 8041020",
+    "qty": 188.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 10500,
+      "ext": 1974000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 8600,
+      "ext": 1616800
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 14000,
+      "ext": 2632000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 10625,
+      "ext": 1997500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 14100,
+      "ext": 2650800
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 11500,
+      "ext": 2162000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 17119,
+      "ext": 3218372
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 14500,
+      "ext": 2726000
+     }
+    }
+   },
+   {
+    "line": "0850",
+    "code": "8041030",
+    "desc": "RIP-RAP (CLASS C) 8041030",
+    "qty": 1320.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 11800,
+      "ext": 15576000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 10250,
+      "ext": 13530000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 15000,
+      "ext": 19800000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 12950,
+      "ext": 17094000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 11950,
+      "ext": 15774000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 11500,
+      "ext": 15180000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 16150,
+      "ext": 21318000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 15500,
+      "ext": 20460000
+     }
+    }
+   },
+   {
+    "line": "0860",
+    "code": "8048210",
+    "desc": "GEOTEXTILE FOR EROSION CONTROL UNDER RIPRAP(CLASS 2)TYPE C 8048210",
+    "qty": 1344.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 450,
+      "ext": 604800
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 375,
+      "ext": 504000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 800,
+      "ext": 1075200
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 480,
+      "ext": 645120
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1225,
+      "ext": 1646400
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 280,
+      "ext": 376320
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 120,
+      "ext": 161280
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 290,
+      "ext": 389760
+     }
+    }
+   },
+   {
+    "line": "0870",
+    "code": "8051151",
+    "desc": "MT3 LEADING END TREATMENT TL3 8051151",
+    "qty": 1.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 490000,
+      "ext": 490000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 530000,
+      "ext": 530000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 421140,
+      "ext": 421140
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 385000,
+      "ext": 385000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 391500,
+      "ext": 391500
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 435000,
+      "ext": 435000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 423500,
+      "ext": 423500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 395000,
+      "ext": 395000
+     }
+    }
+   },
+   {
+    "line": "0880",
+    "code": "8051710",
+    "desc": "MB TRAILING END TREATMENT 8051710",
+    "qty": 1.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 330000,
+      "ext": 330000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 360000,
+      "ext": 360000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 272796,
+      "ext": 272796
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 242000,
+      "ext": 242000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 246299,
+      "ext": 246299
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 250000,
+      "ext": 250000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 241500,
+      "ext": 241500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 225000,
+      "ext": 225000
+     }
+    }
+   },
+   {
+    "line": "0890",
+    "code": "8052150",
+    "desc": "MGS3CS GR COMPRESSED SHOULDER 8052150",
+    "qty": 175.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 4900,
+      "ext": 857500
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 4900,
+      "ext": 857500
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 5417,
+      "ext": 947975
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 4400,
+      "ext": 770000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 4475,
+      "ext": 783125
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 3600,
+      "ext": 630000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 3500,
+      "ext": 612500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 3250,
+      "ext": 568750
+     }
+    }
+   },
+   {
+    "line": "0900",
+    "code": "8068301",
+    "desc": "TEMPORARY BARRIER FENCE (ORANGE) 8068301",
+    "qty": 1672.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 300,
+      "ext": 501600
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 295,
+      "ext": 493240
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 375,
+      "ext": 627000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 350,
+      "ext": 585200
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 420,
+      "ext": 702240
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 225,
+      "ext": 376200
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 230,
+      "ext": 384560
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 250,
+      "ext": 418000
+     }
+    }
+   },
+   {
+    "line": "0910",
+    "code": "8091010",
+    "desc": "RIGHT OF WAY MARKER(REBAR AND CAP) 8091010",
+    "qty": 166.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 14900,
+      "ext": 2473400
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 22500,
+      "ext": 3735000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 5000,
+      "ext": 830000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 10925,
+      "ext": 1813550
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 10000,
+      "ext": 1660000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 22500,
+      "ext": 3735000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 20500,
+      "ext": 3403000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 8400,
+      "ext": 1394400
+     }
+    }
+   },
+   {
+    "line": "0920",
+    "code": "8091050",
+    "desc": "RIGHT OF WAY PLAT 8091050",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 450000,
+      "ext": 450000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 500000,
+      "ext": 500000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 500000,
+      "ext": 500000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 653200,
+      "ext": 653200
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 503500,
+      "ext": 503500
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 565000,
+      "ext": 565000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 718000,
+      "ext": 718000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 741000,
+      "ext": 741000
+     }
+    }
+   },
+   {
+    "line": "0930",
+    "code": "8100100",
+    "desc": "PERMANENT COVER 8100100",
+    "qty": 4.733,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 115000,
+      "ext": 544295
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 155000,
+      "ext": 733615
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 137413,
+      "ext": 650376
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 121000,
+      "ext": 572693
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 154000,
+      "ext": 728882
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 210000,
+      "ext": 993930
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 198000,
+      "ext": 937134
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 110000,
+      "ext": 520630
+     }
+    }
+   },
+   {
+    "line": "0940",
+    "code": "8100200",
+    "desc": "TEMPORARY COVER 8100200",
+    "qty": 2.367,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 95000,
+      "ext": 224865
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 110000,
+      "ext": 260370
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 118124,
+      "ext": 279600
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 104500,
+      "ext": 247352
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 134500,
+      "ext": 318362
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 157500,
+      "ext": 372803
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 133500,
+      "ext": 315995
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 95000,
+      "ext": 224865
+     }
+    }
+   },
+   {
+    "line": "0950",
+    "code": "8104005",
+    "desc": "FERTILIZER (NITROGEN) 8104005",
+    "qty": 473.0,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 100,
+      "ext": 47300
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 150,
+      "ext": 70950
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 325,
+      "ext": 153725
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 85,
+      "ext": 40205
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 365,
+      "ext": 172645
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 280,
+      "ext": 132440
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 240,
+      "ext": 113520
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 75,
+      "ext": 35475
+     }
+    }
+   },
+   {
+    "line": "0960",
+    "code": "8104010",
+    "desc": "FERTILIZER (PHOSPHORIC ACID) 8104010",
+    "qty": 473.0,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 100,
+      "ext": 47300
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 150,
+      "ext": 70950
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 325,
+      "ext": 153725
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 85,
+      "ext": 40205
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 365,
+      "ext": 172645
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 280,
+      "ext": 132440
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 240,
+      "ext": 113520
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 75,
+      "ext": 35475
+     }
+    }
+   },
+   {
+    "line": "0970",
+    "code": "8104015",
+    "desc": "FERTILIZER (POTASH) 8104015",
+    "qty": 473.0,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 100,
+      "ext": 47300
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 150,
+      "ext": 70950
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 325,
+      "ext": 153725
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 85,
+      "ext": 40205
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 365,
+      "ext": 172645
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 280,
+      "ext": 132440
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 240,
+      "ext": 113520
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 75,
+      "ext": 35475
+     }
+    }
+   },
+   {
+    "line": "0980",
+    "code": "8105005",
+    "desc": "AGRICULTURAL GRANULAR LIME 8105005",
+    "qty": 9465.0,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 50,
+      "ext": 473250
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 90,
+      "ext": 851850
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 40,
+      "ext": 378600
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 30,
+      "ext": 283950
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 45,
+      "ext": 425925
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 40,
+      "ext": 378600
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 75,
+      "ext": 709875
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 25,
+      "ext": 236625
+     }
+    }
+   },
+   {
+    "line": "0990",
+    "code": "8109050",
+    "desc": "SELECTIVE WATERING 8109050",
+    "qty": 135750.0,
+    "unit": "GAL",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 1,
+      "ext": 135750
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 15,
+      "ext": 2036250
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 9,
+      "ext": 1221750
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 2,
+      "ext": 271500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 10,
+      "ext": 1357500
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 3,
+      "ext": 407250
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 11,
+      "ext": 1493250
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 5,
+      "ext": 678750
+     }
+    }
+   },
+   {
+    "line": "1000",
+    "code": "8109901",
+    "desc": "MOWING 8109901",
+    "qty": 14.2,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 1000,
+      "ext": 14200
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 52500,
+      "ext": 745500
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 45000,
+      "ext": 639000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 47500,
+      "ext": 674500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 50000,
+      "ext": 710000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 40000,
+      "ext": 568000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 53500,
+      "ext": 759700
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 55000,
+      "ext": 781000
+     }
+    }
+   },
+   {
+    "line": "1010",
+    "code": "8151150",
+    "desc": "TEMPORARY EROSION CONTROL BLANKET (ECB) 8151150",
+    "qty": 6131.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 185,
+      "ext": 1134235
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 210,
+      "ext": 1287510
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 168,
+      "ext": 1030008
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 185,
+      "ext": 1134235
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 190,
+      "ext": 1164890
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 185,
+      "ext": 1134235
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 150,
+      "ext": 919650
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 165,
+      "ext": 1011615
+     }
+    }
+   },
+   {
+    "line": "1020",
+    "code": "8151151",
+    "desc": "TURF REINFORCEMENT MATTING (TRM) TYPE 1 8151151",
+    "qty": 814.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 400,
+      "ext": 325600
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 450,
+      "ext": 366300
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 380,
+      "ext": 309320
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 435,
+      "ext": 354090
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 425,
+      "ext": 345950
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 530,
+      "ext": 431420
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 640,
+      "ext": 520960
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 395,
+      "ext": 321530
+     }
+    }
+   },
+   {
+    "line": "1030",
+    "code": "8151152",
+    "desc": "TURF REINFORCEMENT MATTING (TRM) TYPE 2 8151152",
+    "qty": 266.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 400,
+      "ext": 106400
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 450,
+      "ext": 119700
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 400,
+      "ext": 106400
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 435,
+      "ext": 115710
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 450,
+      "ext": 119700
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 600,
+      "ext": 159600
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 640,
+      "ext": 170240
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 395,
+      "ext": 105070
+     }
+    }
+   },
+   {
+    "line": "1040",
+    "code": "8151203",
+    "desc": "HYDRAULIC EROSION CONTROL PRODUCT (HECP) - TYPE 3 8151203",
+    "qty": 14.198,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 350000,
+      "ext": 4969300
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 335000,
+      "ext": 4756330
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 290041,
+      "ext": 4118002
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 385000,
+      "ext": 5466230
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 325000,
+      "ext": 4614350
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 410000,
+      "ext": 5821180
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 447500,
+      "ext": 6353605
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 350000,
+      "ext": 4969300
+     }
+    }
+   },
+   {
+    "line": "1050",
+    "code": "8152004",
+    "desc": "INLET STRUCTURE FILTER - TYPE F (WEIGHTED) 8152004",
+    "qty": 730.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 1150,
+      "ext": 839500
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1200,
+      "ext": 876000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 1500,
+      "ext": 1095000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 1090,
+      "ext": 795700
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1680,
+      "ext": 1226400
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 1100,
+      "ext": 803000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 1925,
+      "ext": 1405250
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1094,
+      "ext": 798620
+     }
+    }
+   },
+   {
+    "line": "1060",
+    "code": "8152006",
+    "desc": "INLET STRUCTURE FILTER- TYPE F (NON-WEIGHTED) 8152006",
+    "qty": 775.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 1150,
+      "ext": 891250
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1200,
+      "ext": 930000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 1300,
+      "ext": 1007500
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 970,
+      "ext": 751750
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1455,
+      "ext": 1127625
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 1100,
+      "ext": 852500
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 1235,
+      "ext": 957125
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 973,
+      "ext": 754075
+     }
+    }
+   },
+   {
+    "line": "1070",
+    "code": "8153000",
+    "desc": "SILT FENCE 8153000",
+    "qty": 5268.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 285,
+      "ext": 1501380
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 390,
+      "ext": 2054520
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 300,
+      "ext": 1580400
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 350,
+      "ext": 1843800
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 335,
+      "ext": 1764780
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 350,
+      "ext": 1843800
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 295,
+      "ext": 1554060
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 285,
+      "ext": 1501380
+     }
+    }
+   },
+   {
+    "line": "1080",
+    "code": "8153090",
+    "desc": "REPLACE/REPAIR SILT FENCE 8153090",
+    "qty": 527.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 400,
+      "ext": 210800
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 600,
+      "ext": 316200
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 410,
+      "ext": 216070
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 350,
+      "ext": 184450
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 460,
+      "ext": 242420
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 300,
+      "ext": 158100
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 400,
+      "ext": 210800
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 497,
+      "ext": 261919
+     }
+    }
+   },
+   {
+    "line": "1090",
+    "code": "8154000",
+    "desc": "SILT BASINS 8154000",
+    "qty": 157.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 2400,
+      "ext": 376800
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 2500,
+      "ext": 392500
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 3000,
+      "ext": 471000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 990,
+      "ext": 155430
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 4000,
+      "ext": 628000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 3000,
+      "ext": 471000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 2700,
+      "ext": 423900
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 6325,
+      "ext": 993025
+     }
+    }
+   },
+   {
+    "line": "1100",
+    "code": "8154010",
+    "desc": "CLEANING SILT BASINS 8154010",
+    "qty": 202.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 2400,
+      "ext": 484800
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 2500,
+      "ext": 505000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 3500,
+      "ext": 707000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 2600,
+      "ext": 525200
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 3055,
+      "ext": 617110
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 4500,
+      "ext": 909000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 5975,
+      "ext": 1206950
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 940,
+      "ext": 189880
+     }
+    }
+   },
+   {
+    "line": "1110",
+    "code": "8154050",
+    "desc": "REMOVAL OF SILT RETAINED BY SILT FENCE 8154050",
+    "qty": 1422.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 25,
+      "ext": 35550
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 500,
+      "ext": 711000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 1000,
+      "ext": 1422000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 650,
+      "ext": 924300
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1955,
+      "ext": 2780010
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 275,
+      "ext": 391050
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 445,
+      "ext": 632790
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 284,
+      "ext": 403848
+     }
+    }
+   },
+   {
+    "line": "1120",
+    "code": "8156200",
+    "desc": "CLEANING INLET STRUCTURE FILTERS 8156200",
+    "qty": 395.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 1000,
+      "ext": 395000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 15000,
+      "ext": 5925000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 10000,
+      "ext": 3950000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 17500,
+      "ext": 6912500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 7800,
+      "ext": 3081000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 11000,
+      "ext": 4345000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 13500,
+      "ext": 5332500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 14400,
+      "ext": 5688000
+     }
+    }
+   },
+   {
+    "line": "1130",
+    "code": "8156205",
+    "desc": "INLET STRUCTURE FILTER - TYPE D1 8156205",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 30000,
+      "ext": 60000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 90000,
+      "ext": 180000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 150000,
+      "ext": 300000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 73850,
+      "ext": 147700
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 73300,
+      "ext": 146600
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 40000,
+      "ext": 80000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 84500,
+      "ext": 169000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 61930,
+      "ext": 123860
+     }
+    }
+   },
+   {
+    "line": "1140",
+    "code": "8156210",
+    "desc": "INLET STRUCTURE FILTER - TYPE B 8156210",
+    "qty": 14.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 25000,
+      "ext": 350000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 45000,
+      "ext": 630000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 80000,
+      "ext": 1120000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 29490,
+      "ext": 412860
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 44800,
+      "ext": 627200
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 30000,
+      "ext": 420000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 38500,
+      "ext": 539000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 28855,
+      "ext": 403970
+     }
+    }
+   },
+   {
+    "line": "1150",
+    "code": "8156219",
+    "desc": "INLET STRUCTURE FILTER - TYPE A 8156219",
+    "qty": 642.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 400,
+      "ext": 256800
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1400,
+      "ext": 898800
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 1800,
+      "ext": 1155600
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 535,
+      "ext": 343470
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 675,
+      "ext": 433350
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 800,
+      "ext": 513600
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 1675,
+      "ext": 1075350
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1105,
+      "ext": 709410
+     }
+    }
+   },
+   {
+    "line": "1160",
+    "code": "8156410",
+    "desc": "AGGREGATE NO.5 OR 57 FOR EROSION CONTROL 8156410",
+    "qty": 94.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 6900,
+      "ext": 648600
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 6675,
+      "ext": 627450
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 17500,
+      "ext": 1645000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 8500,
+      "ext": 799000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 11750,
+      "ext": 1104500
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 8200,
+      "ext": 770800
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 4300,
+      "ext": 404200
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 11280,
+      "ext": 1060320
+     }
+    }
+   },
+   {
+    "line": "1170",
+    "code": "8156490",
+    "desc": "STABILIZED CONSTRUCTION ENTRANCE 8156490",
+    "qty": 1100.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "S AND S CONSTRUCTION, INC. OF ANDERSON": {
+      "unit": 1988,
+      "ext": 2186800
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 3000,
+      "ext": 3300000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 3000,
+      "ext": 3300000
+     },
+     "THRIFT DEVELOPMENT CORPORATION": {
+      "unit": 2000,
+      "ext": 2200000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 3650,
+      "ext": 4015000
+     },
+     "UNIVERSAL CIVIL CONSTRUCTION, LLC": {
+      "unit": 2300,
+      "ext": 2530000
+     },
+     "KING ASPHALT, INC.": {
+      "unit": 5000,
+      "ext": 5500000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 3465,
+      "ext": 3811500
+     }
+    }
+   }
+  ],
+  "nItems": 118,
+  "reconciled": true,
+  "hardware": 0,
+  "residuals": {
+   "S AND S CONSTRUCTION, INC. OF ANDERSON": 0.0,
+   "EAGLE CONSTRUCTION COMPANY": 0.0,
+   "MOUNTAIN CREEK CONTRACTORS, INC.": 0.0,
+   "THRIFT DEVELOPMENT CORPORATION": 0.0,
+   "REEVES CONSTRUCTION COMPANY": 0.0,
+   "UNIVERSAL CIVIL CONSTRUCTION, LLC": 0.0,
+   "KING ASPHALT, INC.": 0.0,
+   "PALMETTO CORP. OF CONWAY": 0.0
+  },
+  "badLines": []
+ }
+]

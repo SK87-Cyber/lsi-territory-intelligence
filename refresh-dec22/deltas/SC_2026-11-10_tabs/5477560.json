@@ -1,0 +1,1704 @@
+[
+ {
+  "call": "240",
+  "cid": "5477560",
+  "county_raw": "Cherokee, York",
+  "desc": "",
+  "tip": "",
+  "let": "November 10, 2026",
+  "ranking": [
+   {
+    "name": "KING ASPHALT, INC.",
+    "total": 1001547221
+   },
+   {
+    "name": "ROGERS GROUP, INC.",
+    "total": 1077755200
+   }
+  ],
+  "items": [
+   {
+    "line": "0010",
+    "code": "1031000",
+    "desc": "MOBILIZATION",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 50000000,
+      "ext": 50000000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 53575000,
+      "ext": 53575000
+     }
+    }
+   },
+   {
+    "line": "0020",
+    "code": "1032010",
+    "desc": "BONDS AND INSURANCE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 30000000,
+      "ext": 30000000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 20260097,
+      "ext": 20260097
+     }
+    }
+   },
+   {
+    "line": "0030",
+    "code": "1071403",
+    "desc": "RAILROAD INSURANCE AND FLAGGING NS",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 2650000,
+      "ext": 2650000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 5256000,
+      "ext": 5256000
+     }
+    }
+   },
+   {
+    "line": "0040",
+    "code": "2014000",
+    "desc": "SELECTED CLEARING & GRUBBING",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 11000000,
+      "ext": 11000000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 7000000,
+      "ext": 7000000
+     }
+    }
+   },
+   {
+    "line": "0050",
+    "code": "2023000",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING PAVEMENT",
+    "qty": 197.5,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 4500,
+      "ext": 888750
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 5800,
+      "ext": 1145500
+     }
+    }
+   },
+   {
+    "line": "0060",
+    "code": "2024100",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING CURB",
+    "qty": 276.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1600,
+      "ext": 441600
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1950,
+      "ext": 538200
+     }
+    }
+   },
+   {
+    "line": "0070",
+    "code": "2025000",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING ASPHALT PAVEMENT",
+    "qty": 14.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 4500,
+      "ext": 63000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 41000,
+      "ext": 574000
+     }
+    }
+   },
+   {
+    "line": "0080",
+    "code": "2027801",
+    "desc": "REMOVAL OF EXIST. GUARDRAIL",
+    "qty": 4195.5,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 100,
+      "ext": 419550
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 120,
+      "ext": 503460
+     }
+    }
+   },
+   {
+    "line": "0090",
+    "code": "2031000",
+    "desc": "UNCLASSIFIED EXCAVATION",
+    "qty": 3006.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 4500,
+      "ext": 13527000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 10000,
+      "ext": 30060000
+     }
+    }
+   },
+   {
+    "line": "0100",
+    "code": "2033000",
+    "desc": "BORROW EXCAVATION",
+    "qty": 1919.8,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 4150,
+      "ext": 7967170
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 14800,
+      "ext": 28413040
+     }
+    }
+   },
+   {
+    "line": "0110",
+    "code": "2035000",
+    "desc": "STATION GRADING",
+    "qty": 107.87,
+    "unit": "STA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 200000,
+      "ext": 21574000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 410000,
+      "ext": 44226700
+     }
+    }
+   },
+   {
+    "line": "0120",
+    "code": "3059001",
+    "desc": "ADDITIONAL ROCK FOR FULL DEPTH RECLAMATION",
+    "qty": 2796.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 5300,
+      "ext": 14818800
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 6050,
+      "ext": 16915800
+     }
+    }
+   },
+   {
+    "line": "0130",
+    "code": "3059900",
+    "desc": "MAINTENANCE STONE",
+    "qty": 255.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 7900,
+      "ext": 2014500
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 13300,
+      "ext": 3391500
+     }
+    }
+   },
+   {
+    "line": "0140",
+    "code": "3063222",
+    "desc": "CEMENT MODIFIED RECYCLED BASE (8\" UNIF)-CURING METHOD B",
+    "qty": 20148.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1040,
+      "ext": 20953920
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1100,
+      "ext": 22162800
+     }
+    }
+   },
+   {
+    "line": "0150",
+    "code": "3063232",
+    "desc": "CEMENT MODIFIED RECYCLED BASE (10\" UNIF)-CURING METHOD B",
+    "qty": 36081.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1040,
+      "ext": 37524240
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1125,
+      "ext": 40591125
+     }
+    }
+   },
+   {
+    "line": "0160",
+    "code": "3063242",
+    "desc": "CEMENT MODIFIED RECYCLED BASE (12\" UNIF)-CURING METHOD B",
+    "qty": 46787.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1070,
+      "ext": 50062090
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 915,
+      "ext": 42810105
+     }
+    }
+   },
+   {
+    "line": "0170",
+    "code": "3064000",
+    "desc": "PORTLAND CEMENT FOR CEMENT MODIFIED RECYCLED BASE COURSE",
+    "qty": 3599.5,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 24500,
+      "ext": 88187750
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 25000,
+      "ext": 89987500
+     }
+    }
+   },
+   {
+    "line": "0180",
+    "code": "4011004",
+    "desc": "LIQUID ASPHALT BINDER PG64-22",
+    "qty": 1514.841,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 89100,
+      "ext": 134972333
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 81500,
+      "ext": 123459542
+     }
+    }
+   },
+   {
+    "line": "0190",
+    "code": "4011500",
+    "desc": "ARAMID FIBER",
+    "qty": 232.962,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 11150,
+      "ext": 2597526
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 6600,
+      "ext": 1537549
+     }
+    }
+   },
+   {
+    "line": "0200",
+    "code": "4012060",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 6\" UNIF.",
+    "qty": 20.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 72500,
+      "ext": 1450000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 132000,
+      "ext": 2640000
+     }
+    }
+   },
+   {
+    "line": "0210",
+    "code": "4012080",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 8\" UNIF",
+    "qty": 40.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 65900,
+      "ext": 2636000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 105000,
+      "ext": 4200000
+     }
+    }
+   },
+   {
+    "line": "0220",
+    "code": "4012100",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 10\"UNIF",
+    "qty": 10.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 89600,
+      "ext": 896000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 185000,
+      "ext": 1850000
+     }
+    }
+   },
+   {
+    "line": "0230",
+    "code": "4012120",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 12\"UNIF",
+    "qty": 2735.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 16100,
+      "ext": 44033500
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 18000,
+      "ext": 49230000
+     }
+    }
+   },
+   {
+    "line": "0240",
+    "code": "4013120",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT 2.0\"",
+    "qty": 13494.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 370,
+      "ext": 4992780
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 275,
+      "ext": 3710850
+     }
+    }
+   },
+   {
+    "line": "0250",
+    "code": "4013990",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT (VARIABLE)",
+    "qty": 8619.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1180,
+      "ext": 10170420
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1400,
+      "ext": 12066600
+     }
+    }
+   },
+   {
+    "line": "0260",
+    "code": "4020320",
+    "desc": "ASPHALT BASE COURSE - TYPE B",
+    "qty": 1620.432,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 9500,
+      "ext": 15394104
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 9500,
+      "ext": 15394104
+     }
+    }
+   },
+   {
+    "line": "0270",
+    "code": "4030330",
+    "desc": "ASPHALT INTERMEDIATE COURSE TYPE C",
+    "qty": 8351.213,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 8700,
+      "ext": 72655553
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 8800,
+      "ext": 73490674
+     }
+    }
+   },
+   {
+    "line": "0280",
+    "code": "4040320",
+    "desc": "ASPHALT SURFACE COURSE TYPE B",
+    "qty": 4941.004,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 9180,
+      "ext": 45358417
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 9000,
+      "ext": 44469036
+     }
+    }
+   },
+   {
+    "line": "0290",
+    "code": "4040340",
+    "desc": "ASPHALT SURFACE COURSE TYPE C",
+    "qty": 9869.977,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 9800,
+      "ext": 96725775
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 9200,
+      "ext": 90803788
+     }
+    }
+   },
+   {
+    "line": "0300",
+    "code": "4040360",
+    "desc": "ASPHALT SURFACE COURSE TYPE E",
+    "qty": 443.52,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 8300,
+      "ext": 3681216
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 14500,
+      "ext": 6431040
+     }
+    }
+   },
+   {
+    "line": "0310",
+    "code": "4047220",
+    "desc": "DRIVEWAY PAVING-SURFACE TYPE C",
+    "qty": 1486.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 26500,
+      "ext": 39379000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 23000,
+      "ext": 34178000
+     }
+    }
+   },
+   {
+    "line": "0320",
+    "code": "4060010",
+    "desc": "ASPHALT SURFACE TREAT (SINGLE TREATMENT)",
+    "qty": 103016.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 300,
+      "ext": 30904800
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 225,
+      "ext": 23178600
+     }
+    }
+   },
+   {
+    "line": "0330",
+    "code": "5013990",
+    "desc": "MILLING EXISTING CONCRETE PAV.(VARIABLE)",
+    "qty": 90.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 12590,
+      "ext": 1133100
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 14800,
+      "ext": 1332000
+     }
+    }
+   },
+   {
+    "line": "0340",
+    "code": "5021011",
+    "desc": "FULL DEPTH CONCRETE PAVEMENT PATCH - 8\"",
+    "qty": 250.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 30000,
+      "ext": 7500000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 93500,
+      "ext": 23375000
+     }
+    }
+   },
+   {
+    "line": "0350",
+    "code": "6011000",
+    "desc": "TRAFFIC CONTROL",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 63900000,
+      "ext": 63900000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 64956000,
+      "ext": 64956000
+     }
+    }
+   },
+   {
+    "line": "0360",
+    "code": "6051120",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (GROUND MOUNTED)",
+    "qty": 2239.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 650,
+      "ext": 1455350
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 700,
+      "ext": 1567300
+     }
+    }
+   },
+   {
+    "line": "0370",
+    "code": "609138A",
+    "desc": "PAVEMENT MARKINGS (TEMPORARY PAINT) 24\"X36\" WHITE TRIANGLE YIELD BAR",
+    "qty": 20.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 500,
+      "ext": 10000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 500,
+      "ext": 10000
+     }
+    }
+   },
+   {
+    "line": "0380",
+    "code": "6240005",
+    "desc": "4\" WHITE BROKEN LINES -(GAPS EXCLUDED)-FAST DRY PAINT",
+    "qty": 6510.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 17,
+      "ext": 110670
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 18,
+      "ext": 117180
+     }
+    }
+   },
+   {
+    "line": "0390",
+    "code": "6240010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES)-FAST DRY PAINT",
+    "qty": 294676.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 17,
+      "ext": 5009492
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 18,
+      "ext": 5304168
+     }
+    }
+   },
+   {
+    "line": "0400",
+    "code": "6240025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAGONAL LINES)-FAST DRY PAINT",
+    "qty": 1399.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 100,
+      "ext": 139900
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 100,
+      "ext": 139900
+     }
+    }
+   },
+   {
+    "line": "0410",
+    "code": "6240030",
+    "desc": "WHITE SINGLE ARROW (LEFT, STRAIGHT, RIGHT)-FAST DRY PAINT",
+    "qty": 8.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1500,
+      "ext": 12000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1550,
+      "ext": 12400
+     }
+    }
+   },
+   {
+    "line": "0420",
+    "code": "6240035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\"- FAST DRY PAINT",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1500,
+      "ext": 6000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1550,
+      "ext": 6200
+     }
+    }
+   },
+   {
+    "line": "0430",
+    "code": "6240045",
+    "desc": "RAILROAD CROSSING SYMBOLS - FAST DRY PAINT",
+    "qty": 6.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 2500,
+      "ext": 15000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 2600,
+      "ext": 15600
+     }
+    }
+   },
+   {
+    "line": "0440",
+    "code": "6240105",
+    "desc": "4\" YELLOW BROKEN LINES(GAPS EXC) - FAST DRY PAINT",
+    "qty": 5110.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 17,
+      "ext": 86870
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 18,
+      "ext": 91980
+     }
+    }
+   },
+   {
+    "line": "0450",
+    "code": "6240110",
+    "desc": "4\"YELLOW SOLID LINE(PVT.EDGE&NO PASSING ZONE)-FAST DRY PAINT",
+    "qty": 285847.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 17,
+      "ext": 4859399
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 18,
+      "ext": 5145246
+     }
+    }
+   },
+   {
+    "line": "0460",
+    "code": "6240112",
+    "desc": "6\" YELLOW SOLID LINE ON CURB/MEDIAN - FAST DRY PAINT",
+    "qty": 92.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 150,
+      "ext": 13800
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 150,
+      "ext": 13800
+     }
+    }
+   },
+   {
+    "line": "0470",
+    "code": "6261010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES) EPOXY PAINT SLOW CURE",
+    "qty": 244.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1000,
+      "ext": 244000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1000,
+      "ext": 244000
+     }
+    }
+   },
+   {
+    "line": "0480",
+    "code": "6261110",
+    "desc": "4\"YELLOW SOLID LINES- PVT.EDGE&NO PASSING ZONE - EPOXY PAINT SLOW CURE",
+    "qty": 244.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1000,
+      "ext": 244000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1000,
+      "ext": 244000
+     }
+    }
+   },
+   {
+    "line": "0490",
+    "code": "6271005",
+    "desc": "4\" WHITE BROKEN LINES(GAPS EXCL.)THERMOPLASTIC- 90 MIL.",
+    "qty": 4660.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 65,
+      "ext": 302900
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 70,
+      "ext": 326200
+     }
+    }
+   },
+   {
+    "line": "0500",
+    "code": "6271010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES) THERMO.- 90 MIL.",
+    "qty": 86371.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 48,
+      "ext": 4145808
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 50,
+      "ext": 4318550
+     }
+    }
+   },
+   {
+    "line": "0510",
+    "code": "6271024",
+    "desc": "24IN X 36IN WHITE TRIANG. YIELD BAR (GAPS EXC)THERMO-125MIL",
+    "qty": 10.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 2500,
+      "ext": 25000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 2600,
+      "ext": 26000
+     }
+    }
+   },
+   {
+    "line": "0520",
+    "code": "6271025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAG LINES)-THERMO.-125 MIL",
+    "qty": 853.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1000,
+      "ext": 853000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1015,
+      "ext": 865795
+     }
+    }
+   },
+   {
+    "line": "0530",
+    "code": "6271030",
+    "desc": "WHITE SINGLE ARROWS (LT, STRGHT, RT) THERMO.-125 MIL.",
+    "qty": 8.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 10000,
+      "ext": 80000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 10100,
+      "ext": 80800
+     }
+    }
+   },
+   {
+    "line": "0540",
+    "code": "6271035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\" - THERMOPLASTIC - 125 MIL.",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 15000,
+      "ext": 60000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 15200,
+      "ext": 60800
+     }
+    }
+   },
+   {
+    "line": "0550",
+    "code": "6271045",
+    "desc": "RAILROAD CROSSING SYMBOLS - THERMOPLASTIC - 125 MIL.",
+    "qty": 6.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 50000,
+      "ext": 300000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 50500,
+      "ext": 303000
+     }
+    }
+   },
+   {
+    "line": "0560",
+    "code": "6271064",
+    "desc": "4\" YELLOW BROKEN LINES(GAPS EXC)THERMOPLASTIC - 90 MIL.",
+    "qty": 4710.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 48,
+      "ext": 226080
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 50,
+      "ext": 235500
+     }
+    }
+   },
+   {
+    "line": "0570",
+    "code": "6271074",
+    "desc": "4\" YELLOW SOLID LINES(PVT.EDGE LINES) THERMO- 90 MIL.",
+    "qty": 78342.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 48,
+      "ext": 3760416
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 50,
+      "ext": 3917100
+     }
+    }
+   },
+   {
+    "line": "0580",
+    "code": "6300005",
+    "desc": "PERMANENT CLEAR PAVEMENT MARKERS- MONO-DIR.- 4\"X4\"",
+    "qty": 210.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 750,
+      "ext": 157500
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 755,
+      "ext": 158550
+     }
+    }
+   },
+   {
+    "line": "0590",
+    "code": "6301005",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS MONO-DIR.- 4\"X 4\" PERM. YEL.",
+    "qty": 200.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 750,
+      "ext": 150000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 755,
+      "ext": 151000
+     }
+    }
+   },
+   {
+    "line": "0600",
+    "code": "6301100",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS BI-DIR.- 4\"X4\"",
+    "qty": 852.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 750,
+      "ext": 639000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 755,
+      "ext": 643260
+     }
+    }
+   },
+   {
+    "line": "0610",
+    "code": "6321000",
+    "desc": "MILLED-IN RUMBLE STRIP",
+    "qty": 15.038,
+    "unit": "MI",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 175000,
+      "ext": 2631650
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 122000,
+      "ext": 1834636
+     }
+    }
+   },
+   {
+    "line": "0620",
+    "code": "6887971",
+    "desc": "FURNISH & INSTALL RADAR FOR STOP BAR DETECTION, INC 150' CABLE & MOUNTING HARDWARE",
+    "qty": 1.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1550000,
+      "ext": 1550000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 2340000,
+      "ext": 2340000
+     }
+    }
+   },
+   {
+    "line": "0630",
+    "code": "6887972",
+    "desc": "FURNISH & INSTALL CABINET INTERFACE COMPONENTS FOR RADAR DETECTION",
+    "qty": 1.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1550000,
+      "ext": 1550000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1650000,
+      "ext": 1650000
+     }
+    }
+   },
+   {
+    "line": "0640",
+    "code": "6887973",
+    "desc": "FURNISH & INSTALL RADAR FOR SETBACK DETECTION, INC 150' CABLE & MOUNTING HARDWARE",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1550000,
+      "ext": 3100000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1640000,
+      "ext": 3280000
+     }
+    }
+   },
+   {
+    "line": "0650",
+    "code": "7143615",
+    "desc": "15\" SMOOTH WALL PIPE",
+    "qty": 568.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 12900,
+      "ext": 7327200
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 31100,
+      "ext": 17664800
+     }
+    }
+   },
+   {
+    "line": "0660",
+    "code": "7143618",
+    "desc": "18\" SMOOTH WALL PIPE",
+    "qty": 16.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 46300,
+      "ext": 740800
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 67400,
+      "ext": 1078400
+     }
+    }
+   },
+   {
+    "line": "0670",
+    "code": "7149999",
+    "desc": "CLEANING EXISTING PIPE",
+    "qty": 378.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 6500,
+      "ext": 2457000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 12500,
+      "ext": 4725000
+     }
+    }
+   },
+   {
+    "line": "0680",
+    "code": "7197052",
+    "desc": "CONCRETE COLLAR FOR UP TO 24\" PIPE",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 300000,
+      "ext": 600000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 470000,
+      "ext": 940000
+     }
+    }
+   },
+   {
+    "line": "0690",
+    "code": "7198291",
+    "desc": "CATCH BASIN T-17 (CONVERT C.B. TYPE 5)",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 475000,
+      "ext": 950000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 640000,
+      "ext": 1280000
+     }
+    }
+   },
+   {
+    "line": "0700",
+    "code": "7203110",
+    "desc": "CONCRETE CURB AND GUTTER(1'-6\") VERTICAL FACE",
+    "qty": 145.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 5400,
+      "ext": 783000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 3000,
+      "ext": 435000
+     }
+    }
+   },
+   {
+    "line": "0710",
+    "code": "7203210",
+    "desc": "CONCRETE CURB AND GUTTER(2'-0\") VERTICAL FACE",
+    "qty": 184.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 6100,
+      "ext": 1122400
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 3200,
+      "ext": 588800
+     }
+    }
+   },
+   {
+    "line": "0720",
+    "code": "7204100",
+    "desc": "CONCRETE SIDEWALK(4\" UNIFORM)",
+    "qty": 36.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 11000,
+      "ext": 396000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 14400,
+      "ext": 518400
+     }
+    }
+   },
+   {
+    "line": "0730",
+    "code": "7204900",
+    "desc": "DETECTABLE WARNING MATERIAL",
+    "qty": 12.5,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 6000,
+      "ext": 75000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 6400,
+      "ext": 80000
+     }
+    }
+   },
+   {
+    "line": "0740",
+    "code": "7205000",
+    "desc": "CONCRETE DRIVEWAY(6\" UNIFORM)",
+    "qty": 61.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 12200,
+      "ext": 744200
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 15800,
+      "ext": 963800
+     }
+    }
+   },
+   {
+    "line": "0750",
+    "code": "7206000",
+    "desc": "CONCRETE MEDIAN",
+    "qty": 48.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 13000,
+      "ext": 624000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 19200,
+      "ext": 921600
+     }
+    }
+   },
+   {
+    "line": "0760",
+    "code": "7209000",
+    "desc": "PEDESTRIAN RAMP CONSTRUCTION",
+    "qty": 25.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 15500,
+      "ext": 387500
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 21400,
+      "ext": 535000
+     }
+    }
+   },
+   {
+    "line": "0770",
+    "code": "7261127",
+    "desc": "RESEAL DECK EXPANSION JOINT",
+    "qty": 900.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 2500,
+      "ext": 2250000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 10500,
+      "ext": 9450000
+     }
+    }
+   },
+   {
+    "line": "0780",
+    "code": "8051050",
+    "desc": "PREMASH W-BEAM STRONG POST SYSTEM WSP3",
+    "qty": 812.5,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 2600,
+      "ext": 2112500
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 2600,
+      "ext": 2112500
+     }
+    }
+   },
+   {
+    "line": "0790",
+    "code": "8051151",
+    "desc": "MT3 LEADING END TREATMENT TL3",
+    "qty": 18.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 320000,
+      "ext": 5760000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 340000,
+      "ext": 6120000
+     }
+    }
+   },
+   {
+    "line": "0800",
+    "code": "8051155",
+    "desc": "MT2 LEADING END TREATMENT TL2",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 310000,
+      "ext": 1240000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 320000,
+      "ext": 1280000
+     }
+    }
+   },
+   {
+    "line": "0810",
+    "code": "8052100",
+    "desc": "MGS3 GR STANDARD SHOULDER",
+    "qty": 1275.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 2650,
+      "ext": 3378750
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 2725,
+      "ext": 3474375
+     }
+    }
+   },
+   {
+    "line": "0820",
+    "code": "8052150",
+    "desc": "MGS3CS GR COMPRESSED SHOULDER",
+    "qty": 525.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 3350,
+      "ext": 1758750
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 3550,
+      "ext": 1863750
+     }
+    }
+   },
+   {
+    "line": "0830",
+    "code": "8053250",
+    "desc": "PREMASH THRIEBEAM BRIDGE CONN TBBC3",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 310000,
+      "ext": 1240000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 293000,
+      "ext": 1172000
+     }
+    }
+   },
+   {
+    "line": "0840",
+    "code": "8053255",
+    "desc": "MTBBC2 MASH THRIE-BEAM BARRIER CONNECTOR TL2",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 195000,
+      "ext": 780000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 200000,
+      "ext": 800000
+     }
+    }
+   },
+   {
+    "line": "0850",
+    "code": "8055801",
+    "desc": "PREMASH W-BEAM MEDIUM SHOP BENT SYSTEM",
+    "qty": 75.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 3600,
+      "ext": 270000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 3700,
+      "ext": 277500
+     }
+    }
+   },
+   {
+    "line": "0860",
+    "code": "8057100",
+    "desc": "PREMASH TYPE T TL3 LEADING 50'",
+    "qty": 6.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 300000,
+      "ext": 1800000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 315000,
+      "ext": 1890000
+     }
+    }
+   },
+   {
+    "line": "0870",
+    "code": "8071000",
+    "desc": "RESET FENCE",
+    "qty": 217.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1700,
+      "ext": 368900
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1950,
+      "ext": 423150
+     }
+    }
+   },
+   {
+    "line": "0880",
+    "code": "8100102",
+    "desc": "PERMANENT GRASSING FOR NON-PERMITTED RESURFACING PROJECTS",
+    "qty": 3.94,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 479300,
+      "ext": 1888442
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 515000,
+      "ext": 2029100
+     }
+    }
+   },
+   {
+    "line": "0890",
+    "code": "8151110",
+    "desc": "TEMPORARY EROSION CONTROL BLANKET (ECB)",
+    "qty": 0.3,
+    "unit": "MSY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 181500,
+      "ext": 54450
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 191500,
+      "ext": 57450
+     }
+    }
+   },
+   {
+    "line": "0900",
+    "code": "8152007",
+    "desc": "SEDIMENT TUBES FOR DITCH CHECKS",
+    "qty": 120.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1125,
+      "ext": 135000
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 1200,
+      "ext": 144000
+     }
+    }
+   },
+   {
+    "line": "0910",
+    "code": "8153000",
+    "desc": "SILT FENCE",
+    "qty": 150.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 370,
+      "ext": 55500
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 500,
+      "ext": 75000
+     }
+    }
+   },
+   {
+    "line": "0920",
+    "code": "8153090",
+    "desc": "REPLACE/REPAIR SILT FENCE",
+    "qty": 50.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 477,
+      "ext": 23850
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 500,
+      "ext": 25000
+     }
+    }
+   },
+   {
+    "line": "0930",
+    "code": "8154050",
+    "desc": "REMOVAL OF SILT RETAINED BY SILT FENCE ( ) indicates item is bid as Lump Sum",
+    "qty": 50.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 265,
+      "ext": 13250
+     },
+     "ROGERS GROUP, INC.": {
+      "unit": 280,
+      "ext": 14000
+     }
+    }
+   }
+  ],
+  "nItems": 93,
+  "reconciled": true,
+  "hardware": 0,
+  "residuals": {
+   "KING ASPHALT, INC.": 0.0,
+   "ROGERS GROUP, INC.": 0.0
+  },
+  "badLines": []
+ }
+]

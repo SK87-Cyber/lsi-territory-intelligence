@@ -1,0 +1,1834 @@
+[
+ {
+  "call": "040",
+  "cid": "1478230",
+  "county_raw": "Clarendon",
+  "desc": "",
+  "tip": "",
+  "let": "November 10, 2026",
+  "ranking": [
+   {
+    "name": "PALMETTO CORP. OF CONWAY",
+    "total": 640734014
+   },
+   {
+    "name": "C.R. JACKSON, INC.",
+    "total": 654234279
+   },
+   {
+    "name": "L. DEAN WEAVER COMPANY LLC",
+    "total": 685154097
+   },
+   {
+    "name": "COOGLER CONSTRUCTION, INC.",
+    "total": 936997221
+   }
+  ],
+  "items": [
+   {
+    "line": "0010",
+    "code": "1031000",
+    "desc": "MOBILIZATION",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 18400000,
+      "ext": 18400000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 32700000,
+      "ext": 32700000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 33570000,
+      "ext": 33570000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 77606000,
+      "ext": 77606000
+     }
+    }
+   },
+   {
+    "line": "0020",
+    "code": "1032010",
+    "desc": "BONDS AND INSURANCE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 12500000,
+      "ext": 12500000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 19600000,
+      "ext": 19600000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 9720000,
+      "ext": 9720000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 7640800,
+      "ext": 7640800
+     }
+    }
+   },
+   {
+    "line": "0030",
+    "code": "1050800",
+    "desc": "CONSTRUCTION STAKES, LINES & GRADES",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 950000,
+      "ext": 1900000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 4500000,
+      "ext": 9000000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 999500,
+      "ext": 1999000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2000000,
+      "ext": 4000000
+     }
+    }
+   },
+   {
+    "line": "0040",
+    "code": "2023000",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING PAVEMENT",
+    "qty": 235.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 4725,
+      "ext": 1110375
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 3500,
+      "ext": 822500
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 1500,
+      "ext": 352500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 5000,
+      "ext": 1175000
+     }
+    }
+   },
+   {
+    "line": "0050",
+    "code": "2027801",
+    "desc": "REMOVAL OF EXIST. GUARDRAIL",
+    "qty": 840.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 100,
+      "ext": 84000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 100,
+      "ext": 84000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 100,
+      "ext": 84000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 500,
+      "ext": 420000
+     }
+    }
+   },
+   {
+    "line": "0060",
+    "code": "2031000",
+    "desc": "UNCLASSIFIED EXCAVATION",
+    "qty": 720.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1775,
+      "ext": 1278000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 6000,
+      "ext": 4320000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 4000,
+      "ext": 2880000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 7500,
+      "ext": 5400000
+     }
+    }
+   },
+   {
+    "line": "0070",
+    "code": "2033000",
+    "desc": "BORROW EXCAVATION",
+    "qty": 2018.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 4300,
+      "ext": 8677400
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 4200,
+      "ext": 8475600
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 7300,
+      "ext": 14731400
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 9500,
+      "ext": 19171000
+     }
+    }
+   },
+   {
+    "line": "0080",
+    "code": "2036000",
+    "desc": "EXCAVATION FOR SHOULDER PAVING",
+    "qty": 287.232,
+    "unit": "STA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2645,
+      "ext": 759729
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 5300,
+      "ext": 1522330
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 4175,
+      "ext": 1199194
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 6120,
+      "ext": 1757860
+     }
+    }
+   },
+   {
+    "line": "0090",
+    "code": "2072000",
+    "desc": "HAULING OF EXCAVATED SHOULDER MATERIAL",
+    "qty": 287.232,
+    "unit": "STA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 5370,
+      "ext": 1542436
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 5800,
+      "ext": 1665946
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 5865,
+      "ext": 1684616
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 6500,
+      "ext": 1867008
+     }
+    }
+   },
+   {
+    "line": "0100",
+    "code": "3059001",
+    "desc": "ADDITIONAL ROCK FOR FULL DEPTH RECLAMATION",
+    "qty": 5005.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7540,
+      "ext": 37737700
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 5400,
+      "ext": 27027000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 7600,
+      "ext": 38038000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 12100,
+      "ext": 60560500
+     }
+    }
+   },
+   {
+    "line": "0110",
+    "code": "3059900",
+    "desc": "MAINTENANCE STONE",
+    "qty": 32.1,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 15000,
+      "ext": 481500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 17000,
+      "ext": 545700
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 12500,
+      "ext": 401250
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 7500,
+      "ext": 240750
+     }
+    }
+   },
+   {
+    "line": "0120",
+    "code": "3063232",
+    "desc": "CEMENT MODIFIED RECYCLED BASE (10\" UNIF)-CURING METHOD B",
+    "qty": 117550.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 620,
+      "ext": 72881000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 600,
+      "ext": 70530000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 770,
+      "ext": 90513500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 910,
+      "ext": 106970500
+     }
+    }
+   },
+   {
+    "line": "0130",
+    "code": "3064000",
+    "desc": "PORTLAND CEMENT FOR CEMENT MODIFIED RECYCLED BASE COURSE",
+    "qty": 4115.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 22000,
+      "ext": 90530000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 19800,
+      "ext": 81477000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 22100,
+      "ext": 90941500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 22000,
+      "ext": 90530000
+     }
+    }
+   },
+   {
+    "line": "0140",
+    "code": "3104000",
+    "desc": "HMA SHOULDER WIDENING COURSE",
+    "qty": 1436.16,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 6760,
+      "ext": 9708442
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 6600,
+      "ext": 9478656
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 7250,
+      "ext": 10412160
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 13008,
+      "ext": 18681569
+     }
+    }
+   },
+   {
+    "line": "0150",
+    "code": "4011004",
+    "desc": "LIQUID ASPHALT BINDER PG64-22",
+    "qty": 1342.02,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 71000,
+      "ext": 95283420
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 80000,
+      "ext": 107361600
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 80000,
+      "ext": 107361600
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 93900,
+      "ext": 126015678
+     }
+    }
+   },
+   {
+    "line": "0160",
+    "code": "4011500",
+    "desc": "ARAMID FIBER",
+    "qty": 1550.0,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 6500,
+      "ext": 10075000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 6000,
+      "ext": 9300000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 6500,
+      "ext": 10075000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 7134,
+      "ext": 11057700
+     }
+    }
+   },
+   {
+    "line": "0170",
+    "code": "4012040",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 4\" UNIF.",
+    "qty": 1810.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 4230,
+      "ext": 7656300
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 4150,
+      "ext": 7511500
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 3700,
+      "ext": 6697000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 6100,
+      "ext": 11041000
+     }
+    }
+   },
+   {
+    "line": "0180",
+    "code": "4012080",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 8\" UNIF",
+    "qty": 1400.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 8905,
+      "ext": 12467000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 10400,
+      "ext": 14560000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 7350,
+      "ext": 10290000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 7000,
+      "ext": 9800000
+     }
+    }
+   },
+   {
+    "line": "0190",
+    "code": "4013115",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT 1.5\"",
+    "qty": 2170.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 395,
+      "ext": 857150
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 425,
+      "ext": 922250
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 115,
+      "ext": 249550
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 300,
+      "ext": 651000
+     }
+    }
+   },
+   {
+    "line": "0200",
+    "code": "4013117",
+    "desc": "MILLING EXISTING ASPHALT",
+    "qty": 7450.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 280,
+      "ext": 2086000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 425,
+      "ext": 3166250
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 90,
+      "ext": 670500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 300,
+      "ext": 2235000
+     }
+    }
+   },
+   {
+    "line": "0210",
+    "code": "4013120",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT 2.0\"",
+    "qty": 48660.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 225,
+      "ext": 10948500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 171,
+      "ext": 8320860
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 95,
+      "ext": 4622700
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 300,
+      "ext": 14598000
+     }
+    }
+   },
+   {
+    "line": "0220",
+    "code": "4013990",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT (VARIABLE)",
+    "qty": 4800.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 890,
+      "ext": 4272000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 350,
+      "ext": 1680000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 900,
+      "ext": 4320000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 300,
+      "ext": 1440000
+     }
+    }
+   },
+   {
+    "line": "0230",
+    "code": "4040320",
+    "desc": "ASPHALT SURFACE COURSE TYPE B",
+    "qty": 4905.247,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 8400,
+      "ext": 41204075
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 8400,
+      "ext": 41204075
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 8050,
+      "ext": 39487238
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 12882,
+      "ext": 63189392
+     }
+    }
+   },
+   {
+    "line": "0240",
+    "code": "4040340",
+    "desc": "ASPHALT SURFACE COURSE TYPE C",
+    "qty": 14134.87,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7970,
+      "ext": 112654914
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 7400,
+      "ext": 104598038
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 7300,
+      "ext": 103184551
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 12282,
+      "ext": 173604473
+     }
+    }
+   },
+   {
+    "line": "0250",
+    "code": "4040350",
+    "desc": "ASPHALT SURFACE COURSE TYPE D",
+    "qty": 726.16,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10490,
+      "ext": 7617418
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 8400,
+      "ext": 6099744
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 10300,
+      "ext": 7479448
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 19890,
+      "ext": 14443322
+     }
+    }
+   },
+   {
+    "line": "0260",
+    "code": "4047230",
+    "desc": "DRIVEWAY PAVING-SURFACE TYPE D",
+    "qty": 965.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 16650,
+      "ext": 16067250
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 15500,
+      "ext": 14957500
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 17600,
+      "ext": 16984000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 28542,
+      "ext": 27543030
+     }
+    }
+   },
+   {
+    "line": "0270",
+    "code": "6011000",
+    "desc": "TRAFFIC CONTROL",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 23006000,
+      "ext": 23006000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 30200000,
+      "ext": 30200000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 36297000,
+      "ext": 36297000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 27355160,
+      "ext": 27355160
+     }
+    }
+   },
+   {
+    "line": "0280",
+    "code": "6051120",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (GROUND MOUNTED)",
+    "qty": 2300.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 600,
+      "ext": 1380000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 600,
+      "ext": 1380000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 650,
+      "ext": 1495000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 822,
+      "ext": 1890600
+     }
+    }
+   },
+   {
+    "line": "0290",
+    "code": "6240005",
+    "desc": "4\" WHITE BROKEN LINES -(GAPS EXCLUDED)-FAST DRY PAINT",
+    "qty": 2610.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10,
+      "ext": 26100
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 9,
+      "ext": 23490
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 10,
+      "ext": 26100
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 14,
+      "ext": 37584
+     }
+    }
+   },
+   {
+    "line": "0300",
+    "code": "6240010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES)-FAST DRY PAINT",
+    "qty": 341480.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10,
+      "ext": 3414800
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 10,
+      "ext": 3414800
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 10,
+      "ext": 3414800
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 14,
+      "ext": 4917312
+     }
+    }
+   },
+   {
+    "line": "0310",
+    "code": "6240015",
+    "desc": "8\"WHITE SOLID LINES (CROSSWALK& CHANNELIZATION)FAST DRY PAINT",
+    "qty": 2440.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1,
+      "ext": 2440
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1,
+      "ext": 2440
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 1,
+      "ext": 2440
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 30,
+      "ext": 73200
+     }
+    }
+   },
+   {
+    "line": "0320",
+    "code": "6240025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAGONAL LINES)-FAST DRY PAINT",
+    "qty": 1620.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 100,
+      "ext": 162000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 100,
+      "ext": 162000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 100,
+      "ext": 162000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 120,
+      "ext": 194400
+     }
+    }
+   },
+   {
+    "line": "0330",
+    "code": "6240030",
+    "desc": "WHITE SINGLE ARROW (LEFT, STRAIGHT, RIGHT)-FAST DRY PAINT",
+    "qty": 6.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1000,
+      "ext": 6000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 2500,
+      "ext": 15000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 1000,
+      "ext": 6000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1200,
+      "ext": 7200
+     }
+    }
+   },
+   {
+    "line": "0340",
+    "code": "6240035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\"- FAST DRY PAINT",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1000,
+      "ext": 4000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 3000,
+      "ext": 12000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 1000,
+      "ext": 4000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1200,
+      "ext": 4800
+     }
+    }
+   },
+   {
+    "line": "0350",
+    "code": "6240040",
+    "desc": "WHITE COMBINATION ARROW(STR.& RT.OR STR.& LT.)FAST DRY PAINT",
+    "qty": 6.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1000,
+      "ext": 6000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 3500,
+      "ext": 21000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 1000,
+      "ext": 6000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1200,
+      "ext": 7200
+     }
+    }
+   },
+   {
+    "line": "0360",
+    "code": "6240105",
+    "desc": "4\" YELLOW BROKEN LINES(GAPS EXC) - FAST DRY PAINT",
+    "qty": 24240.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 12,
+      "ext": 290880
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 9,
+      "ext": 218160
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 12,
+      "ext": 290880
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 14,
+      "ext": 349056
+     }
+    }
+   },
+   {
+    "line": "0370",
+    "code": "6240110",
+    "desc": "4\"YELLOW SOLID LINE(PVT.EDGE&NO PASSING ZONE)-FAST DRY PAINT",
+    "qty": 212410.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 12,
+      "ext": 2548920
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 10,
+      "ext": 2124100
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 12,
+      "ext": 2548920
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 14,
+      "ext": 3058704
+     }
+    }
+   },
+   {
+    "line": "0380",
+    "code": "6240112",
+    "desc": "6\" YELLOW SOLID LINE ON CURB/MEDIAN - FAST DRY PAINT",
+    "qty": 135.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 250,
+      "ext": 33750
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 500,
+      "ext": 67500
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 250,
+      "ext": 33750
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 60,
+      "ext": 8100
+     }
+    }
+   },
+   {
+    "line": "0390",
+    "code": "6251005",
+    "desc": "4\" WHITE BROKEN LINES(GAPS EXCL.)PERM.PVMT.MARKING",
+    "qty": 480.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 46,
+      "ext": 22080
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 75,
+      "ext": 36000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 46,
+      "ext": 22080
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 54,
+      "ext": 25920
+     }
+    }
+   },
+   {
+    "line": "0400",
+    "code": "6251007",
+    "desc": "6\" WHITE BROKEN LINES(GAPS EXCL.)PERM.PVMT.MARKING",
+    "qty": 460.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 64,
+      "ext": 29440
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 100,
+      "ext": 46000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 64,
+      "ext": 29440
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 78,
+      "ext": 35880
+     }
+    }
+   },
+   {
+    "line": "0410",
+    "code": "6251010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES) PERM.PVMT.MARKING",
+    "qty": 111860.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 46,
+      "ext": 5145560
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 44,
+      "ext": 4921840
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 46,
+      "ext": 5145560
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 54,
+      "ext": 6040440
+     }
+    }
+   },
+   {
+    "line": "0420",
+    "code": "6251012",
+    "desc": "6\" WHITE SOLID LINES (PVT. EDGE LINES) PERM.PVMT.MARKING",
+    "qty": 21020.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 64,
+      "ext": 1345280
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 70,
+      "ext": 1471400
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 64,
+      "ext": 1345280
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 78,
+      "ext": 1639560
+     }
+    }
+   },
+   {
+    "line": "0430",
+    "code": "6251015",
+    "desc": "8\" WHITE SOLID LINES PERM.PVMT.MARKINGS",
+    "qty": 1220.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 250,
+      "ext": 305000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 450,
+      "ext": 549000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 250,
+      "ext": 305000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 360,
+      "ext": 439200
+     }
+    }
+   },
+   {
+    "line": "0440",
+    "code": "6251025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAG LINES)- PERM.PVMT.MARKING",
+    "qty": 810.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 750,
+      "ext": 607500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1000,
+      "ext": 810000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 750,
+      "ext": 607500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 960,
+      "ext": 777600
+     }
+    }
+   },
+   {
+    "line": "0450",
+    "code": "6251030",
+    "desc": "WHITE SINGLE ARROWS (LT, STRGHT, RT) PERM.PVMT.MARKING",
+    "qty": 3.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 15000,
+      "ext": 45000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 12500,
+      "ext": 37500
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 15000,
+      "ext": 45000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 7800,
+      "ext": 23400
+     }
+    }
+   },
+   {
+    "line": "0460",
+    "code": "6251035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\" - PERM.PVMT.MARKING",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 15000,
+      "ext": 30000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 13500,
+      "ext": 27000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 15000,
+      "ext": 30000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 7800,
+      "ext": 15600
+     }
+    }
+   },
+   {
+    "line": "0470",
+    "code": "6251040",
+    "desc": "WHITE COMBINATION ARROWS(STR&RT.OR STR& LT)PERM.PVMT.MARKING",
+    "qty": 3.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 15000,
+      "ext": 45000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 15000,
+      "ext": 45000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 15000,
+      "ext": 45000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 9000,
+      "ext": 27000
+     }
+    }
+   },
+   {
+    "line": "0480",
+    "code": "6251064",
+    "desc": "4\" YELLOW BROKEN LINES(GAPS EXC)PERM.PVMT.MARKING",
+    "qty": 9120.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 46,
+      "ext": 419520
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 44,
+      "ext": 401280
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 46,
+      "ext": 419520
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 54,
+      "ext": 492480
+     }
+    }
+   },
+   {
+    "line": "0490",
+    "code": "6251074",
+    "desc": "4\" YELLOW SOLID LINES(PVT.EDGE LINES) PERM.PVMT.MARKING",
+    "qty": 86030.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 46,
+      "ext": 3957380
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 44,
+      "ext": 3785320
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 46,
+      "ext": 3957380
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 54,
+      "ext": 4645620
+     }
+    }
+   },
+   {
+    "line": "0500",
+    "code": "6280055",
+    "desc": "BIKE LANE SYMBOL -PREFORMED THERMO - 60MIL",
+    "qty": 11.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 22500,
+      "ext": 247500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 17500,
+      "ext": 192500
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 22500,
+      "ext": 247500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 19200,
+      "ext": 211200
+     }
+    }
+   },
+   {
+    "line": "0510",
+    "code": "6280056",
+    "desc": "BIKE LANE ARROW - PREFORMED THERMO - 60MIL",
+    "qty": 17.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 12500,
+      "ext": 212500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 12500,
+      "ext": 212500
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 12500,
+      "ext": 212500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 9600,
+      "ext": 163200
+     }
+    }
+   },
+   {
+    "line": "0520",
+    "code": "6300005",
+    "desc": "PERMANENT CLEAR PAVEMENT MARKERS- MONO-DIR.- 4\"X4\"",
+    "qty": 13.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 600,
+      "ext": 7800
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 400,
+      "ext": 5200
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 600,
+      "ext": 7800
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 600,
+      "ext": 7800
+     }
+    }
+   },
+   {
+    "line": "0530",
+    "code": "6301100",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS BI-DIR.- 4\"X4\"",
+    "qty": 930.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 600,
+      "ext": 558000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 400,
+      "ext": 372000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 600,
+      "ext": 558000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 600,
+      "ext": 558000
+     }
+    }
+   },
+   {
+    "line": "0540",
+    "code": "6321000",
+    "desc": "MILLED-IN RUMBLE STRIP",
+    "qty": 33.22,
+    "unit": "MI",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 47500,
+      "ext": 1577950
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 50000,
+      "ext": 1661000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 47500,
+      "ext": 1577950
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 126648,
+      "ext": 4207247
+     }
+    }
+   },
+   {
+    "line": "0550",
+    "code": "6750275",
+    "desc": "FURNISH & INSTALL 1.0\" SCHEDULE 80 PVC CONDUIT",
+    "qty": 40.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1811,
+      "ext": 72440
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1880,
+      "ext": 75200
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 1880,
+      "ext": 75200
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2173,
+      "ext": 86928
+     }
+    }
+   },
+   {
+    "line": "0560",
+    "code": "6770413",
+    "desc": "FURNISH & INSTL NO. 14 COPPER WIRE,1-CONDUCTOR FOR LOOP WIRE",
+    "qty": 1200.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 118,
+      "ext": 141600
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 210,
+      "ext": 252000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 210,
+      "ext": 252000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 142,
+      "ext": 169920
+     }
+    }
+   },
+   {
+    "line": "0570",
+    "code": "6780495",
+    "desc": "SAWCUT FOR LOOP DETECTOR",
+    "qty": 400.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 995,
+      "ext": 398000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1040,
+      "ext": 416000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 1040,
+      "ext": 416000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1194,
+      "ext": 477600
+     }
+    }
+   },
+   {
+    "line": "0580",
+    "code": "7204100",
+    "desc": "CONCRETE SIDEWALK(4\" UNIFORM)",
+    "qty": 60.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7845,
+      "ext": 470700
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 8000,
+      "ext": 480000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 8450,
+      "ext": 507000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 8500,
+      "ext": 510000
+     }
+    }
+   },
+   {
+    "line": "0590",
+    "code": "7204900",
+    "desc": "DETECTABLE WARNING MATERIAL",
+    "qty": 120.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 3205,
+      "ext": 384600
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 6000,
+      "ext": 720000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 6640,
+      "ext": 796800
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2133,
+      "ext": 255960
+     }
+    }
+   },
+   {
+    "line": "0600",
+    "code": "7206000",
+    "desc": "CONCRETE MEDIAN",
+    "qty": 75.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 9525,
+      "ext": 714375
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 9500,
+      "ext": 712500
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 14000,
+      "ext": 1050000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 11000,
+      "ext": 825000
+     }
+    }
+   },
+   {
+    "line": "0610",
+    "code": "7209000",
+    "desc": "PEDESTRIAN RAMP CONSTRUCTION",
+    "qty": 100.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10255,
+      "ext": 1025500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 11500,
+      "ext": 1150000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 17500,
+      "ext": 1750000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 9500,
+      "ext": 950000
+     }
+    }
+   },
+   {
+    "line": "0620",
+    "code": "7209100",
+    "desc": "SURFACE APPLIED DETECTABLE WARNING",
+    "qty": 30.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 5495,
+      "ext": 164850
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 6000,
+      "ext": 180000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 6642,
+      "ext": 199260
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2133,
+      "ext": 63990
+     }
+    }
+   },
+   {
+    "line": "0630",
+    "code": "7261127",
+    "desc": "RESEAL DECK EXPANSION JOINT",
+    "qty": 420.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 5357,
+      "ext": 2249940
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 2500,
+      "ext": 1050000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 6000,
+      "ext": 2520000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 9000,
+      "ext": 3780000
+     }
+    }
+   },
+   {
+    "line": "0640",
+    "code": "8051151",
+    "desc": "MT3 LEADING END TREATMENT TL3",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 320000,
+      "ext": 640000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 320000,
+      "ext": 640000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 313949,
+      "ext": 627898
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 3759539,
+      "ext": 7519078
+     }
+    }
+   },
+   {
+    "line": "0650",
+    "code": "8052100",
+    "desc": "MGS3 GR STANDARD SHOULDER",
+    "qty": 400.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2750,
+      "ext": 1100000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 2750,
+      "ext": 1100000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 3827,
+      "ext": 1530800
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 4592,
+      "ext": 1836960
+     }
+    }
+   },
+   {
+    "line": "0660",
+    "code": "8053050",
+    "desc": "PREMASH THRIE STRONG POST GUARDRAIL",
+    "qty": 240.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 4250,
+      "ext": 1020000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 4250,
+      "ext": 1020000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 4170,
+      "ext": 1000800
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 5004,
+      "ext": 1200960
+     }
+    }
+   },
+   {
+    "line": "0670",
+    "code": "8057100",
+    "desc": "PREMASH TYPE T TL3 LEADING 50'",
+    "qty": 8.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 310000,
+      "ext": 2480000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 310000,
+      "ext": 2480000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 296904,
+      "ext": 2375232
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 356285,
+      "ext": 2850280
+     }
+    }
+   },
+   {
+    "line": "0680",
+    "code": "8100102",
+    "desc": "PERMANENT GRASSING FOR NON-PERMITTED RESURFACING PROJECTS",
+    "qty": 12.6,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 335000,
+      "ext": 4221000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 330000,
+      "ext": 4158000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 320000,
+      "ext": 4032000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 450000,
+      "ext": 5670000
+     }
+    }
+   },
+   {
+    "line": "0690",
+    "code": "8153000",
+    "desc": "SILT FENCE ( ) indicates item is bid as Lump Sum",
+    "qty": 4100.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 350,
+      "ext": 1435000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 160,
+      "ext": 656000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 300,
+      "ext": 1230000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 475,
+      "ext": 1947500
+     }
+    }
+   }
+  ],
+  "nItems": 69,
+  "reconciled": true,
+  "hardware": 0,
+  "residuals": {
+   "PALMETTO CORP. OF CONWAY": 0.0,
+   "C.R. JACKSON, INC.": 0.0,
+   "L. DEAN WEAVER COMPANY LLC": 0.0,
+   "COOGLER CONSTRUCTION, INC.": 0.0
+  },
+  "badLines": []
+ }
+]

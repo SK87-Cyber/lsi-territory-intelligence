@@ -1,0 +1,53 @@
+{
+ "add": [
+  {
+   "job": "2669121",
+   "line": "0970",
+   "code": "6888165",
+   "desc": "FURNISH & INSTALL SINGLE LUMINAIRE INCLDNG ARMS AND HARDWARE",
+   "qty": 2.0,
+   "unit": "EA",
+   "prices": {
+    "PALMETTO CORP. OF CONWAY": 3660.0,
+    "KING CONSTRUCTION SERVICES, INC.": 8280.0
+   },
+   "ruling": "ADD",
+   "reason": "",
+   "doc": "2669121.pdf",
+   "contract": {
+    "id": "2669121",
+    "tip": "P039385",
+    "county": "Horry",
+    "div": 5,
+    "districtLabel": "District 5",
+    "let": "Dec 9, 2025",
+    "low": "PALMETTO CORP. OF CONWAY",
+    "lowAmt": 5464999.24,
+    "bidders": 2,
+    "l2": 0,
+    "product": 0,
+    "split": {},
+    "nItems": 141,
+    "rng": [
+     0,
+     0
+    ],
+    "cls": "L2",
+    "desc": "Intersection Improvement US 501/L-8968/S-905",
+    "share": 0,
+    "award": "apparent",
+    "reconciled": true,
+    "residual": 0.0,
+    "awardDate": null,
+    "awardNote": "Apparent — SCDOT posts the certified tabulation about a month after the letting but publishes no award list beside it, so nothing here is confirmed awarded {SC-26}.",
+    "quantities": [],
+    "items": [],
+    "splitHw": {},
+    "lumN": 0,
+    "poleN": 0
+   }
+  }
+ ],
+ "out": [],
+ "basis": "Line read again from SCDOT's certified Tabulation of Bids for contract 2669121 (dated 1/6/2026, page 22 of 31); the tabulation's 141 lines re-add to both bidders' printed Contract Totals to the cent."
+}

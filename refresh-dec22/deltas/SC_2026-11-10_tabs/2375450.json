@@ -1,0 +1,1776 @@
+[
+ {
+  "call": "090",
+  "cid": "2375450",
+  "county_raw": "Greenville",
+  "desc": "",
+  "tip": "",
+  "let": "November 10, 2026",
+  "ranking": [
+   {
+    "name": "CIVIL PROS INC",
+    "total": 265669537
+   },
+   {
+    "name": "PALMETTO CORP. OF CONWAY",
+    "total": 396527275
+   }
+  ],
+  "items": [
+   {
+    "line": "0010",
+    "code": "1031000",
+    "desc": "MOBILIZATION",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 12500000,
+      "ext": 12500000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 19500000,
+      "ext": 19500000
+     }
+    }
+   },
+   {
+    "line": "0020",
+    "code": "1032010",
+    "desc": "BONDS AND INSURANCE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 2600000,
+      "ext": 2600000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7800000,
+      "ext": 7800000
+     }
+    }
+   },
+   {
+    "line": "0030",
+    "code": "1050800",
+    "desc": "CONSTRUCTION STAKES, LINES & GRADES",
+    "qty": 1.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 1000000,
+      "ext": 1000000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 5000000,
+      "ext": 5000000
+     }
+    }
+   },
+   {
+    "line": "0040",
+    "code": "1080300",
+    "desc": "CPM PROGRESS SCHEDULE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 1116500,
+      "ext": 1116500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1000000,
+      "ext": 1000000
+     }
+    }
+   },
+   {
+    "line": "0050",
+    "code": "2023000",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING PAVEMENT",
+    "qty": 300.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 1800,
+      "ext": 540000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 5740,
+      "ext": 1722000
+     }
+    }
+   },
+   {
+    "line": "0060",
+    "code": "2025000",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING ASPHALT PAVEMENT",
+    "qty": 355.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 1800,
+      "ext": 639000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 6470,
+      "ext": 2296850
+     }
+    }
+   },
+   {
+    "line": "0070",
+    "code": "2031200",
+    "desc": "SITE EXCAVATION",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 22000000,
+      "ext": 22000000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 25000000,
+      "ext": 25000000
+     }
+    }
+   },
+   {
+    "line": "0080",
+    "code": "3059900",
+    "desc": "MAINTENANCE STONE",
+    "qty": 100.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 7000,
+      "ext": 700000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 16000,
+      "ext": 1600000
+     }
+    }
+   },
+   {
+    "line": "0090",
+    "code": "4011004",
+    "desc": "LIQUID ASPHALT BINDER PG64-22",
+    "qty": 53.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 82500,
+      "ext": 4372500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 90000,
+      "ext": 4770000
+     }
+    }
+   },
+   {
+    "line": "0100",
+    "code": "4013120",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT 2.0\"",
+    "qty": 7850.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 357,
+      "ext": 2802450
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 455,
+      "ext": 3571750
+     }
+    }
+   },
+   {
+    "line": "0110",
+    "code": "4020320",
+    "desc": "ASPHALT BASE COURSE - TYPE B",
+    "qty": 50.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 26100,
+      "ext": 1305000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 23720,
+      "ext": 1186000
+     }
+    }
+   },
+   {
+    "line": "0120",
+    "code": "4030320",
+    "desc": "ASPHALT INTERMEDIATE COURSE TYPE B",
+    "qty": 25.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 46750,
+      "ext": 1168750
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 32675,
+      "ext": 816875
+     }
+    }
+   },
+   {
+    "line": "0130",
+    "code": "4040320",
+    "desc": "ASPHALT SURFACE COURSE TYPE B",
+    "qty": 900.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 18000,
+      "ext": 16200000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 15325,
+      "ext": 13792500
+     }
+    }
+   },
+   {
+    "line": "0140",
+    "code": "6011000",
+    "desc": "TRAFFIC CONTROL",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 23500000,
+      "ext": 23500000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 73414000,
+      "ext": 73414000
+     }
+    }
+   },
+   {
+    "line": "0150",
+    "code": "6051120",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (GROUND MOUNTED)",
+    "qty": 380.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 1200,
+      "ext": 456000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 600,
+      "ext": 228000
+     }
+    }
+   },
+   {
+    "line": "0160",
+    "code": "6240005",
+    "desc": "4\" WHITE BROKEN LINES -(GAPS EXCLUDED)-FAST DRY PAINT",
+    "qty": 2000.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 28,
+      "ext": 56000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 25,
+      "ext": 50000
+     }
+    }
+   },
+   {
+    "line": "0170",
+    "code": "6240010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES)-FAST DRY PAINT",
+    "qty": 1300.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 28,
+      "ext": 36400
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 25,
+      "ext": 32500
+     }
+    }
+   },
+   {
+    "line": "0180",
+    "code": "6240015",
+    "desc": "8\"WHITE SOLID LINES (CROSSWALK& CHANNELIZATION)FAST DRY PAINT",
+    "qty": 7400.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 55,
+      "ext": 407000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 50,
+      "ext": 370000
+     }
+    }
+   },
+   {
+    "line": "0190",
+    "code": "6240025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAGONAL LINES)-FAST DRY PAINT",
+    "qty": 4800.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 138,
+      "ext": 662400
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 125,
+      "ext": 600000
+     }
+    }
+   },
+   {
+    "line": "0200",
+    "code": "6240030",
+    "desc": "WHITE SINGLE ARROW (LEFT, STRAIGHT, RIGHT)-FAST DRY PAINT",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 3080,
+      "ext": 6160
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2800,
+      "ext": 5600
+     }
+    }
+   },
+   {
+    "line": "0210",
+    "code": "6240035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\"- FAST DRY PAINT",
+    "qty": 38.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 3080,
+      "ext": 117040
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2800,
+      "ext": 106400
+     }
+    }
+   },
+   {
+    "line": "0220",
+    "code": "6240040",
+    "desc": "WHITE COMBINATION ARROW(STR.& RT.OR STR.& LT.)FAST DRY PAINT",
+    "qty": 40.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 3080,
+      "ext": 123200
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2800,
+      "ext": 112000
+     }
+    }
+   },
+   {
+    "line": "0230",
+    "code": "6240110",
+    "desc": "4\"YELLOW SOLID LINE(PVT.EDGE&NO PASSING ZONE)-FAST DRY PAINT",
+    "qty": 1320.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 28,
+      "ext": 36960
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 25,
+      "ext": 33000
+     }
+    }
+   },
+   {
+    "line": "0240",
+    "code": "6240112",
+    "desc": "6\" YELLOW SOLID LINE ON CURB/MEDIAN - FAST DRY PAINT",
+    "qty": 38500.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 28,
+      "ext": 1078000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 25,
+      "ext": 962500
+     }
+    }
+   },
+   {
+    "line": "0250",
+    "code": "6240115",
+    "desc": "24\" YELLOW DIAGONAL LINES - FAST DRY PAINT",
+    "qty": 300.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 138,
+      "ext": 41400
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 125,
+      "ext": 37500
+     }
+    }
+   },
+   {
+    "line": "0260",
+    "code": "6271005",
+    "desc": "4\" WHITE BROKEN LINES(GAPS EXCL.)THERMOPLASTIC- 90 MIL.",
+    "qty": 1000.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 55,
+      "ext": 55000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 50,
+      "ext": 50000
+     }
+    }
+   },
+   {
+    "line": "0270",
+    "code": "6271010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES) THERMO.- 90 MIL.",
+    "qty": 650.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 55,
+      "ext": 35750
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 50,
+      "ext": 32500
+     }
+    }
+   },
+   {
+    "line": "0280",
+    "code": "6271015",
+    "desc": "8\" WHITE SOLID LINES THERMOPLASTIC - 125 MIL.",
+    "qty": 3700.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 110,
+      "ext": 407000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 100,
+      "ext": 370000
+     }
+    }
+   },
+   {
+    "line": "0290",
+    "code": "6271025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAG LINES)-THERMO.-125 MIL",
+    "qty": 2400.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 770,
+      "ext": 1848000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 700,
+      "ext": 1680000
+     }
+    }
+   },
+   {
+    "line": "0300",
+    "code": "6271030",
+    "desc": "WHITE SINGLE ARROWS (LT, STRGHT, RT) THERMO.-125 MIL.",
+    "qty": 1.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 9350,
+      "ext": 9350
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 8500,
+      "ext": 8500
+     }
+    }
+   },
+   {
+    "line": "0310",
+    "code": "6271035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\" - THERMOPLASTIC - 125 MIL.",
+    "qty": 19.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 9350,
+      "ext": 177650
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 8500,
+      "ext": 161500
+     }
+    }
+   },
+   {
+    "line": "0320",
+    "code": "6271040",
+    "desc": "WHITE COMBINATION ARROWS(STR&RT.OR STR& LT)THERMO-125MIL",
+    "qty": 20.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 9350,
+      "ext": 187000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 8500,
+      "ext": 170000
+     }
+    }
+   },
+   {
+    "line": "0330",
+    "code": "6271074",
+    "desc": "4\" YELLOW SOLID LINES(PVT.EDGE LINES) THERMO- 90 MIL.",
+    "qty": 2360.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 55,
+      "ext": 129800
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 50,
+      "ext": 118000
+     }
+    }
+   },
+   {
+    "line": "0340",
+    "code": "6271080",
+    "desc": "24\" YELLOW SOLID LINES - THERMOPLASTIC - 125 MIL.",
+    "qty": 480.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 770,
+      "ext": 369600
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 700,
+      "ext": 336000
+     }
+    }
+   },
+   {
+    "line": "0350",
+    "code": "6300005",
+    "desc": "PERMANENT CLEAR PAVEMENT MARKERS- MONO-DIR.- 4\"X4\"",
+    "qty": 55.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 770,
+      "ext": 42350
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 700,
+      "ext": 38500
+     }
+    }
+   },
+   {
+    "line": "0360",
+    "code": "6301100",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS BI-DIR.- 4\"X4\"",
+    "qty": 280.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 770,
+      "ext": 215600
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 700,
+      "ext": 196000
+     }
+    }
+   },
+   {
+    "line": "0370",
+    "code": "6319505",
+    "desc": "REMOVAL OF PAVEMENT MARKINGS",
+    "qty": 2800.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 55,
+      "ext": 154000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 50,
+      "ext": 140000
+     }
+    }
+   },
+   {
+    "line": "0380",
+    "code": "6319506",
+    "desc": "REMOVAL OF EXISTING ARROW, WORD MESSAGE & SYMBOL MARKINGS",
+    "qty": 8.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 4950,
+      "ext": 39600
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 4500,
+      "ext": 36000
+     }
+    }
+   },
+   {
+    "line": "0390",
+    "code": "6510105",
+    "desc": "FLAT SHEET, TYPE III, FIXED SZ. & MSG. SIGN",
+    "qty": 36.5,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 3500,
+      "ext": 127750
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2600,
+      "ext": 94900
+     }
+    }
+   },
+   {
+    "line": "0400",
+    "code": "6510108",
+    "desc": "FLAT SHEET, TYPE XI, SIZE DETERMINED BY MSG, OVERHEAD",
+    "qty": 165.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 5250,
+      "ext": 866250
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 4000,
+      "ext": 660000
+     }
+    }
+   },
+   {
+    "line": "0410",
+    "code": "6513015",
+    "desc": "MOUNTING ASSEMBLY FOR F.S. SIGN ERCTD ON SPAN WIRE",
+    "qty": 22.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 57750,
+      "ext": 1270500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 40000,
+      "ext": 880000
+     }
+    }
+   },
+   {
+    "line": "0420",
+    "code": "6531210",
+    "desc": "U-SECTION POST FOR SIGN SUPPORTS - 3P",
+    "qty": 94.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 1260,
+      "ext": 118440
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1200,
+      "ext": 112800
+     }
+    }
+   },
+   {
+    "line": "0430",
+    "code": "6750025",
+    "desc": "FURNISH & INSTALL 3.0\" GALVANIZED RIGID CONDUIT",
+    "qty": 160.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 7875,
+      "ext": 1260000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7500,
+      "ext": 1200000
+     }
+    }
+   },
+   {
+    "line": "0440",
+    "code": "6750275",
+    "desc": "FURNISH & INSTALL 1.0\" SCHEDULE 80 PVC CONDUIT",
+    "qty": 375.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 1995,
+      "ext": 748125
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1200,
+      "ext": 450000
+     }
+    }
+   },
+   {
+    "line": "0450",
+    "code": "6750278",
+    "desc": "FURNISH & INSTALL 2.0\" SCHEDULE 80 PVC CONDUIT",
+    "qty": 440.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 2100,
+      "ext": 924000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1600,
+      "ext": 704000
+     }
+    }
+   },
+   {
+    "line": "0460",
+    "code": "675027C",
+    "desc": "FURNISH & INSTALL 3.0\" SCHEDULE 80 PVC CONDUIT",
+    "qty": 70.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 3885,
+      "ext": 271950
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2000,
+      "ext": 140000
+     }
+    }
+   },
+   {
+    "line": "0470",
+    "code": "6770388",
+    "desc": "FURNISH & INSTALL NO. 14 COPPER WIRE, 4 CONDUCTOR - BLACK",
+    "qty": 1710.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 557,
+      "ext": 952470
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 675,
+      "ext": 1154250
+     }
+    }
+   },
+   {
+    "line": "0480",
+    "code": "6770389",
+    "desc": "FURNISH & INSTALL NO. 14 COPPER WIRE, 4 CONDUCTOR - GRAY",
+    "qty": 1710.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 578,
+      "ext": 988380
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 675,
+      "ext": 1154250
+     }
+    }
+   },
+   {
+    "line": "0490",
+    "code": "6770393",
+    "desc": "FURNISH & INSTALL NO. 14 COPPER WIRE, 8 CONDUCTOR (BLACK)",
+    "qty": 5880.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 604,
+      "ext": 3551520
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 675,
+      "ext": 3969000
+     }
+    }
+   },
+   {
+    "line": "0500",
+    "code": "6770394",
+    "desc": "FURNISH & INSTALL NO. 14 COPPER WIRE, 8 CONDUCTOR (GRAY)",
+    "qty": 2410.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 630,
+      "ext": 1518300
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 675,
+      "ext": 1626750
+     }
+    }
+   },
+   {
+    "line": "0510",
+    "code": "6800499",
+    "desc": "FURNISH & INSTALL ELECTRICAL SERVICE FOR TRAFFIC SIGNAL",
+    "qty": 3.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 262500,
+      "ext": 787500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 150000,
+      "ext": 450000
+     }
+    }
+   },
+   {
+    "line": "0520",
+    "code": "6800518",
+    "desc": "F&I-13\"X24\"X18\"D.ELEC.FLUSH UNDGRD.ENCLOS- (STR.POLY.CONC.)HD",
+    "qty": 9.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 90825,
+      "ext": 817425
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 92500,
+      "ext": 832500
+     }
+    }
+   },
+   {
+    "line": "0530",
+    "code": "680052C",
+    "desc": "F&I-17\"X30\"X24\"D.ELEC.FLUSH UNDGRD.ENCLOS- (STR.POLY.CONC.)HD",
+    "qty": 3.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 120750,
+      "ext": 362250
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 110000,
+      "ext": 330000
+     }
+    }
+   },
+   {
+    "line": "0540",
+    "code": "682505D",
+    "desc": "FURNISH & INSTALL 13\" X 32' STEEL STRAIN POLE AND FOUNDATION",
+    "qty": 8.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 2100000,
+      "ext": 16800000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1750000,
+      "ext": 14000000
+     }
+    }
+   },
+   {
+    "line": "0550",
+    "code": "6825092",
+    "desc": "FURNISH & INSTALL 3/8\" GALVANIZED STEEL CABLE",
+    "qty": 1845.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 1050,
+      "ext": 1937250
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 600,
+      "ext": 1107000
+     }
+    }
+   },
+   {
+    "line": "0560",
+    "code": "6825484",
+    "desc": "FURNISH & INSTALL 10' BREAK- AWAY ALUM PEDESTAL POLE AND BASE",
+    "qty": 13.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 262500,
+      "ext": 3412500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 120000,
+      "ext": 1560000
+     }
+    }
+   },
+   {
+    "line": "0570",
+    "code": "6845511",
+    "desc": "F&I - CONTR 332/336 CABINET ASSEMBLY - BASE MOUNTED 01",
+    "qty": 3.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 2572500,
+      "ext": 7717500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2650000,
+      "ext": 7950000
+     }
+    }
+   },
+   {
+    "line": "0580",
+    "code": "6865720",
+    "desc": "FURNISH & INSTALL -12\" 4 SECTION SIGNAL HEAD",
+    "qty": 1.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 119070,
+      "ext": 119070
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 120000,
+      "ext": 120000
+     }
+    }
+   },
+   {
+    "line": "0590",
+    "code": "6865723",
+    "desc": "FURNISH & INSTALL - 12\" 3 SECTION SIGNAL HEAD 01",
+    "qty": 37.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 94290,
+      "ext": 3488730
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 97500,
+      "ext": 3607500
+     }
+    }
+   },
+   {
+    "line": "0600",
+    "code": "6865782",
+    "desc": "F&I - 1-WAY-1SECT.HAND/MAN COUNTDOWN PEDESTRIAN SIGNAL HEAD",
+    "qty": 24.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 103005,
+      "ext": 2472120
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 90000,
+      "ext": 2160000
+     }
+    }
+   },
+   {
+    "line": "0610",
+    "code": "6865797",
+    "desc": "F&I-PED PUSH BUT.SOLID STATE W/ TONE ASSEM 9\"X15\"&SIGN (R- 10-3E or R10-4a)",
+    "qty": 24.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 67725,
+      "ext": 1625400
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 100000,
+      "ext": 2400000
+     }
+    }
+   },
+   {
+    "line": "0620",
+    "code": "6865834",
+    "desc": "BACKPLATE W/ RETROREFL.BORDERS FOR TRAFF. SIG.",
+    "qty": 38.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 28875,
+      "ext": 1097250
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 27500,
+      "ext": 1045000
+     }
+    }
+   },
+   {
+    "line": "0630",
+    "code": "6885990",
+    "desc": "REMOVAL,SALVAGE,&DISP.OF EXISTING TRAF. SIGNAL EQUIPMENT",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 1191972,
+      "ext": 1191972
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 850000,
+      "ext": 850000
+     }
+    }
+   },
+   {
+    "line": "0640",
+    "code": "6886040",
+    "desc": "F&I - VIDEO DETECTION SYSTEM W/ ONE CAMERA, HARDWARE & LEAD-IN",
+    "qty": 3.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 3780000,
+      "ext": 11340000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 4700000,
+      "ext": 14100000
+     }
+    }
+   },
+   {
+    "line": "0650",
+    "code": "6886042",
+    "desc": "FURNISH & INSTALL VIDEO DETECTION CAMERA W/ HARDWARE & LEAD-IN",
+    "qty": 6.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 525000,
+      "ext": 3150000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 750000,
+      "ext": 4500000
+     }
+    }
+   },
+   {
+    "line": "0660",
+    "code": "6887941",
+    "desc": "REMOVE FOUNDATION FOR STEEL STRAIN POLE - 18\" BELOW GRADE",
+    "qty": 8.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 262500,
+      "ext": 2100000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 180000,
+      "ext": 1440000
+     }
+    }
+   },
+   {
+    "line": "0670",
+    "code": "6887951",
+    "desc": "FURNISH & INSTALL CONCRETE CABINET FOUNDATION",
+    "qty": 3.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 147000,
+      "ext": 441000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 110000,
+      "ext": 330000
+     }
+    }
+   },
+   {
+    "line": "0680",
+    "code": "6888082",
+    "desc": "FURNISH & INSTALL FACTORY TERMINATED PATCH PANEL",
+    "qty": 3.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 367500,
+      "ext": 1102500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 250000,
+      "ext": 750000
+     }
+    }
+   },
+   {
+    "line": "0690",
+    "code": "7143612",
+    "desc": "12\" SMOOTH WALL PIPE",
+    "qty": 16.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 45500,
+      "ext": 728000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 25850,
+      "ext": 413600
+     }
+    }
+   },
+   {
+    "line": "0700",
+    "code": "7143615",
+    "desc": "15\" SMOOTH WALL PIPE",
+    "qty": 272.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 12600,
+      "ext": 3427200
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 16375,
+      "ext": 4454000
+     }
+    }
+   },
+   {
+    "line": "0710",
+    "code": "7143618",
+    "desc": "18\" SMOOTH WALL PIPE",
+    "qty": 32.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 26300,
+      "ext": 841600
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 15575,
+      "ext": 498400
+     }
+    }
+   },
+   {
+    "line": "0720",
+    "code": "7191005",
+    "desc": "CATCH BASIN -TYPE 1 CB - TYPE 1",
+    "qty": 1.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 650000,
+      "ext": 650000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 555000,
+      "ext": 555000
+     }
+    }
+   },
+   {
+    "line": "0730",
+    "code": "7191250",
+    "desc": "CATCH BASIN -TYPE 9 MH",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 550000,
+      "ext": 1100000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 532500,
+      "ext": 1065000
+     }
+    }
+   },
+   {
+    "line": "0740",
+    "code": "7191605",
+    "desc": "CATCH BASIN -TYPE 16",
+    "qty": 1.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 650000,
+      "ext": 650000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1418500,
+      "ext": 1418500
+     }
+    }
+   },
+   {
+    "line": "0750",
+    "code": "7192205",
+    "desc": "24\" X 24\" JUNCTION BOX",
+    "qty": 1.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 500000,
+      "ext": 500000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 507500,
+      "ext": 507500
+     }
+    }
+   },
+   {
+    "line": "0760",
+    "code": "7196174",
+    "desc": "CATCH BASIN - TYPE 17 (TOP ONLY)",
+    "qty": 5.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 325000,
+      "ext": 1625000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 417500,
+      "ext": 2087500
+     }
+    }
+   },
+   {
+    "line": "0770",
+    "code": "7198392",
+    "desc": "JUNCTION BOX - CONVERT CB T- 16",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 750000,
+      "ext": 1500000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 403000,
+      "ext": 806000
+     }
+    }
+   },
+   {
+    "line": "0780",
+    "code": "7199200",
+    "desc": "4' SLOPE FLUME (6\" CURB STYLE WITH CUTOFFS)",
+    "qty": 10.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 37500,
+      "ext": 375000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 50675,
+      "ext": 506750
+     }
+    }
+   },
+   {
+    "line": "0790",
+    "code": "7203110",
+    "desc": "CONCRETE CURB AND GUTTER(1'-6\") VERTICAL FACE",
+    "qty": 1100.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 2465,
+      "ext": 2711500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 5925,
+      "ext": 6517500
+     }
+    }
+   },
+   {
+    "line": "0800",
+    "code": "7204100",
+    "desc": "CONCRETE SIDEWALK(4\" UNIFORM)",
+    "qty": 3220.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 7335,
+      "ext": 23618700
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 11045,
+      "ext": 35564900
+     }
+    }
+   },
+   {
+    "line": "0810",
+    "code": "7204600",
+    "desc": "CONCRETE SIDEWALK(6\" UNIFORM)",
+    "qty": 325.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 10735,
+      "ext": 3488875
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 21154,
+      "ext": 6875050
+     }
+    }
+   },
+   {
+    "line": "0820",
+    "code": "7204900",
+    "desc": "DETECTABLE WARNING MATERIAL",
+    "qty": 480.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 5500,
+      "ext": 2640000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 3475,
+      "ext": 1668000
+     }
+    }
+   },
+   {
+    "line": "0830",
+    "code": "7205000",
+    "desc": "CONCRETE DRIVEWAY(6\" UNIFORM)",
+    "qty": 180.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 11200,
+      "ext": 2016000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 27805,
+      "ext": 5004900
+     }
+    }
+   },
+   {
+    "line": "0840",
+    "code": "7206000",
+    "desc": "CONCRETE MEDIAN",
+    "qty": 3000.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 11200,
+      "ext": 33600000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 22200,
+      "ext": 66600000
+     }
+    }
+   },
+   {
+    "line": "0850",
+    "code": "7209000",
+    "desc": "PEDESTRIAN RAMP CONSTRUCTION",
+    "qty": 700.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 11500,
+      "ext": 8050000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 26815,
+      "ext": 18770500
+     }
+    }
+   },
+   {
+    "line": "0860",
+    "code": "8041020",
+    "desc": "RIP-RAP (CLASS B)",
+    "qty": 10.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 10000,
+      "ext": 100000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 38500,
+      "ext": 385000
+     }
+    }
+   },
+   {
+    "line": "0870",
+    "code": "8048210",
+    "desc": "GEOTEXTILE FOR EROSION CONTROL UNDER RIPRAP(CLASS 2)TYPE C",
+    "qty": 12.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 400,
+      "ext": 4800
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 275,
+      "ext": 3300
+     }
+    }
+   },
+   {
+    "line": "0880",
+    "code": "8100101",
+    "desc": "PERMANENT GRASSING FOR SMALL PROJECTS",
+    "qty": 1.7,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 450000,
+      "ext": 765000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 385000,
+      "ext": 654500
+     }
+    }
+   },
+   {
+    "line": "0890",
+    "code": "8151102",
+    "desc": "TURF REINFORCEMENT MATTING (TRM) TYPE 2",
+    "qty": 1.03,
+    "unit": "MSY",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 2500000,
+      "ext": 2575000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 395000,
+      "ext": 406850
+     }
+    }
+   },
+   {
+    "line": "0900",
+    "code": "8151110",
+    "desc": "TEMPORARY EROSION CONTROL BLANKET (ECB)",
+    "qty": 9.81,
+    "unit": "MSY",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 150000,
+      "ext": 1471500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 150000,
+      "ext": 1471500
+     }
+    }
+   },
+   {
+    "line": "0910",
+    "code": "8152004",
+    "desc": "INLET STRUCTURE FILTER - TYPE F (WEIGHTED)",
+    "qty": 32.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 3000,
+      "ext": 96000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1400,
+      "ext": 44800
+     }
+    }
+   },
+   {
+    "line": "0920",
+    "code": "8152006",
+    "desc": "INLET STRUCTURE FILTER- TYPE F (NON-WEIGHTED)",
+    "qty": 33.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 3000,
+      "ext": 99000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1350,
+      "ext": 44550
+     }
+    }
+   },
+   {
+    "line": "0930",
+    "code": "8152007",
+    "desc": "SEDIMENT TUBES FOR DITCH CHECKS",
+    "qty": 20.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 2100,
+      "ext": 42000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1500,
+      "ext": 30000
+     }
+    }
+   },
+   {
+    "line": "0940",
+    "code": "8153000",
+    "desc": "SILT FENCE",
+    "qty": 2850.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 500,
+      "ext": 1425000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 375,
+      "ext": 1068750
+     }
+    }
+   },
+   {
+    "line": "0950",
+    "code": "8153090",
+    "desc": "REPLACE/REPAIR SILT FENCE",
+    "qty": 285.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 500,
+      "ext": 142500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 550,
+      "ext": 156750
+     }
+    }
+   },
+   {
+    "line": "0960",
+    "code": "8154050",
+    "desc": "REMOVAL OF SILT RETAINED BY SILT FENCE",
+    "qty": 712.5,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 500,
+      "ext": 356250
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 580,
+      "ext": 413250
+     }
+    }
+   },
+   {
+    "line": "0970",
+    "code": "8156490",
+    "desc": "STABILIZED CONSTRUCTION ENTRANCE ( ) indicates item is bid as Lump Sum",
+    "qty": 550.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "CIVIL PROS INC": {
+      "unit": 2500,
+      "ext": 1375000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2750,
+      "ext": 1512500
+     }
+    }
+   }
+  ],
+  "nItems": 97,
+  "reconciled": true,
+  "hardware": 0,
+  "residuals": {
+   "CIVIL PROS INC": 0.0,
+   "PALMETTO CORP. OF CONWAY": 0.0
+  },
+  "badLines": []
+ }
+]

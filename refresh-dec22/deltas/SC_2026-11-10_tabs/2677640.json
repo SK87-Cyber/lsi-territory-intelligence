@@ -1,0 +1,1355 @@
+[
+ {
+  "call": "120",
+  "cid": "2677640",
+  "county_raw": "Horry",
+  "desc": "",
+  "tip": "",
+  "let": "November 10, 2026",
+  "ranking": [
+   {
+    "name": "KING ASPHALT, INC.",
+    "total": 783386413
+   },
+   {
+    "name": "PALMETTO CORP. OF CONWAY",
+    "total": 888045056
+   },
+   {
+    "name": "COASTAL ASPHALT, LLC",
+    "total": 934597758
+   }
+  ],
+  "items": [
+   {
+    "line": "0010",
+    "code": "1031000",
+    "desc": "MOBILIZATION",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 25000000,
+      "ext": 25000000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 15500000,
+      "ext": 15500000
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 11200000,
+      "ext": 11200000
+     }
+    }
+   },
+   {
+    "line": "0020",
+    "code": "1032010",
+    "desc": "BONDS AND INSURANCE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 2600000,
+      "ext": 2600000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 14700000,
+      "ext": 14700000
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 5200000,
+      "ext": 5200000
+     }
+    }
+   },
+   {
+    "line": "0030",
+    "code": "2023000",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING PAVEMENT",
+    "qty": 100.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 3500,
+      "ext": 350000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 4225,
+      "ext": 422500
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 2150,
+      "ext": 215000
+     }
+    }
+   },
+   {
+    "line": "0040",
+    "code": "2024100",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING CURB",
+    "qty": 50.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1400,
+      "ext": 70000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7920,
+      "ext": 396000
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 2100,
+      "ext": 105000
+     }
+    }
+   },
+   {
+    "line": "0050",
+    "code": "2033000",
+    "desc": "BORROW EXCAVATION",
+    "qty": 4122.2,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 7300,
+      "ext": 30092060
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 4450,
+      "ext": 18343790
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 5500,
+      "ext": 22672100
+     }
+    }
+   },
+   {
+    "line": "0060",
+    "code": "2036000",
+    "desc": "EXCAVATION FOR SHOULDER PAVING",
+    "qty": 1483.786,
+    "unit": "STA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 2700,
+      "ext": 4006222
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2180,
+      "ext": 3234653
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 5700,
+      "ext": 8457580
+     }
+    }
+   },
+   {
+    "line": "0070",
+    "code": "2072000",
+    "desc": "HAULING OF EXCAVATED SHOULDER MATERIAL",
+    "qty": 1483.786,
+    "unit": "STA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 5900,
+      "ext": 8754337
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2855,
+      "ext": 4236209
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 1200,
+      "ext": 1780543
+     }
+    }
+   },
+   {
+    "line": "0080",
+    "code": "3059900",
+    "desc": "MAINTENANCE STONE",
+    "qty": 101.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 7500,
+      "ext": 757500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 13000,
+      "ext": 1313000
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 6000,
+      "ext": 606000
+     }
+    }
+   },
+   {
+    "line": "0090",
+    "code": "3063242",
+    "desc": "CEMENT MODIFIED RECYCLED BASE (12\" UNIF)-CURING METHOD B",
+    "qty": 48693.328,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 685,
+      "ext": 33354930
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 575,
+      "ext": 27998664
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 659,
+      "ext": 32088903
+     }
+    }
+   },
+   {
+    "line": "0100",
+    "code": "3064000",
+    "desc": "PORTLAND CEMENT FOR CEMENT MODIFIED RECYCLED BASE COURSE",
+    "qty": 1533.84,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 21500,
+      "ext": 32977560
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 24000,
+      "ext": 36812160
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 24585,
+      "ext": 37709456
+     }
+    }
+   },
+   {
+    "line": "0110",
+    "code": "3104000",
+    "desc": "HMA SHOULDER WIDENING COURSE",
+    "qty": 7418.928,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 6340,
+      "ext": 47036004
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7915,
+      "ext": 58720815
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 7600,
+      "ext": 56383853
+     }
+    }
+   },
+   {
+    "line": "0120",
+    "code": "4011004",
+    "desc": "LIQUID ASPHALT BINDER PG64-22",
+    "qty": 2218.894,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 80000,
+      "ext": 177511520
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 70000,
+      "ext": 155322580
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 76000,
+      "ext": 168635944
+     }
+    }
+   },
+   {
+    "line": "0130",
+    "code": "4011500",
+    "desc": "ARAMID FIBER",
+    "qty": 6710.074,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 4400,
+      "ext": 29524326
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 6000,
+      "ext": 40260444
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 5500,
+      "ext": 36905407
+     }
+    }
+   },
+   {
+    "line": "0140",
+    "code": "4012080",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 8\" UNIF",
+    "qty": 10100.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 6950,
+      "ext": 70195000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7050,
+      "ext": 71205000
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 8700,
+      "ext": 87870000
+     }
+    }
+   },
+   {
+    "line": "0150",
+    "code": "4013120",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT 2.0\"",
+    "qty": 197870.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 100,
+      "ext": 19787000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 195,
+      "ext": 38584650
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 250,
+      "ext": 49467500
+     }
+    }
+   },
+   {
+    "line": "0160",
+    "code": "4013990",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT (VARIABLE)",
+    "qty": 590.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 665,
+      "ext": 392350
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1670,
+      "ext": 985300
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 1000,
+      "ext": 590000
+     }
+    }
+   },
+   {
+    "line": "0170",
+    "code": "4040320",
+    "desc": "ASPHALT SURFACE COURSE TYPE B",
+    "qty": 24511.53,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 6755,
+      "ext": 165575385
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 9680,
+      "ext": 237271610
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 9500,
+      "ext": 232859535
+     }
+    }
+   },
+   {
+    "line": "0180",
+    "code": "4040340",
+    "desc": "ASPHALT SURFACE COURSE TYPE C",
+    "qty": 5775.233,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 6560,
+      "ext": 37885528
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 8120,
+      "ext": 46894892
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 8600,
+      "ext": 49667004
+     }
+    }
+   },
+   {
+    "line": "0190",
+    "code": "4040350",
+    "desc": "ASPHALT SURFACE COURSE TYPE D",
+    "qty": 615.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 8295,
+      "ext": 5101425
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10750,
+      "ext": 6611250
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 9500,
+      "ext": 5842500
+     }
+    }
+   },
+   {
+    "line": "0200",
+    "code": "4047230",
+    "desc": "DRIVEWAY PAVING-SURFACE TYPE D",
+    "qty": 1476.875,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 13500,
+      "ext": 19937813
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 18500,
+      "ext": 27322188
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 14500,
+      "ext": 21414688
+     }
+    }
+   },
+   {
+    "line": "0210",
+    "code": "6011000",
+    "desc": "TRAFFIC CONTROL",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 25500000,
+      "ext": 25500000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 34005000,
+      "ext": 34005000
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 33600000,
+      "ext": 33600000
+     }
+    }
+   },
+   {
+    "line": "0220",
+    "code": "6051120",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (GROUND MOUNTED)",
+    "qty": 1799.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 605,
+      "ext": 1088395
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 600,
+      "ext": 1079400
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 600,
+      "ext": 1079400
+     }
+    }
+   },
+   {
+    "line": "0230",
+    "code": "6240005",
+    "desc": "4\" WHITE BROKEN LINES -(GAPS EXCLUDED)-FAST DRY PAINT",
+    "qty": 7164.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 10,
+      "ext": 71640
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10,
+      "ext": 71640
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 10,
+      "ext": 71640
+     }
+    }
+   },
+   {
+    "line": "0240",
+    "code": "6240010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES)-FAST DRY PAINT",
+    "qty": 674547.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 9,
+      "ext": 6070923
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 9,
+      "ext": 6070923
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 9,
+      "ext": 6070923
+     }
+    }
+   },
+   {
+    "line": "0250",
+    "code": "6240015",
+    "desc": "8\"WHITE SOLID LINES (CROSSWALK& CHANNELIZATION)FAST DRY PAINT",
+    "qty": 3030.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1,
+      "ext": 3030
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1,
+      "ext": 3030
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 1,
+      "ext": 3030
+     }
+    }
+   },
+   {
+    "line": "0260",
+    "code": "6240025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAGONAL LINES)-FAST DRY PAINT",
+    "qty": 1965.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 100,
+      "ext": 196500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 100,
+      "ext": 196500
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 100,
+      "ext": 196500
+     }
+    }
+   },
+   {
+    "line": "0270",
+    "code": "6240030",
+    "desc": "WHITE SINGLE ARROW (LEFT, STRAIGHT, RIGHT)-FAST DRY PAINT",
+    "qty": 51.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 500,
+      "ext": 25500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1,
+      "ext": 51
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 1,
+      "ext": 51
+     }
+    }
+   },
+   {
+    "line": "0280",
+    "code": "6240035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\"- FAST DRY PAINT",
+    "qty": 45.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 500,
+      "ext": 22500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1,
+      "ext": 45
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 1,
+      "ext": 45
+     }
+    }
+   },
+   {
+    "line": "0290",
+    "code": "6240040",
+    "desc": "WHITE COMBINATION ARROW(STR.& RT.OR STR.& LT.)FAST DRY PAINT",
+    "qty": 21.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 500,
+      "ext": 10500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1,
+      "ext": 21
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 1,
+      "ext": 21
+     }
+    }
+   },
+   {
+    "line": "0300",
+    "code": "6240043",
+    "desc": "WHITE LANE DROP ARROW (LEFT OR RIGHT)-FAST DRY PAINT",
+    "qty": 3.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 10000,
+      "ext": 30000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10000,
+      "ext": 30000
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 10000,
+      "ext": 30000
+     }
+    }
+   },
+   {
+    "line": "0310",
+    "code": "6240105",
+    "desc": "4\" YELLOW BROKEN LINES(GAPS EXC) - FAST DRY PAINT",
+    "qty": 36195.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 10,
+      "ext": 361950
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10,
+      "ext": 361950
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 10,
+      "ext": 361950
+     }
+    }
+   },
+   {
+    "line": "0320",
+    "code": "6240110",
+    "desc": "4\"YELLOW SOLID LINE(PVT.EDGE&NO PASSING ZONE)-FAST DRY PAINT",
+    "qty": 428295.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 9,
+      "ext": 3854655
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 9,
+      "ext": 3854655
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 9,
+      "ext": 3854655
+     }
+    }
+   },
+   {
+    "line": "0330",
+    "code": "6240112",
+    "desc": "6\" YELLOW SOLID LINE ON CURB/MEDIAN - FAST DRY PAINT",
+    "qty": 940.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 300,
+      "ext": 282000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 300,
+      "ext": 282000
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 300,
+      "ext": 282000
+     }
+    }
+   },
+   {
+    "line": "0340",
+    "code": "6271005",
+    "desc": "4\" WHITE BROKEN LINES(GAPS EXCL.)THERMOPLASTIC- 90 MIL.",
+    "qty": 2388.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 45,
+      "ext": 107460
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 45,
+      "ext": 107460
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 45,
+      "ext": 107460
+     }
+    }
+   },
+   {
+    "line": "0350",
+    "code": "6271010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES) THERMO.- 90 MIL.",
+    "qty": 224850.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 43,
+      "ext": 9668550
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 43,
+      "ext": 9668550
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 43,
+      "ext": 9668550
+     }
+    }
+   },
+   {
+    "line": "0360",
+    "code": "6271015",
+    "desc": "8\" WHITE SOLID LINES THERMOPLASTIC - 125 MIL.",
+    "qty": 900.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 500,
+      "ext": 450000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 500,
+      "ext": 450000
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 500,
+      "ext": 450000
+     }
+    }
+   },
+   {
+    "line": "0370",
+    "code": "6271023",
+    "desc": "12IN X 18IN WHITE TRIANG. YIELD BAR (GAPS EXC)THERMO-125MIL",
+    "qty": 93.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 3500,
+      "ext": 325500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 3500,
+      "ext": 325500
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 3500,
+      "ext": 325500
+     }
+    }
+   },
+   {
+    "line": "0380",
+    "code": "6271025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAG LINES)-THERMO.-125 MIL",
+    "qty": 655.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1000,
+      "ext": 655000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1000,
+      "ext": 655000
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 1000,
+      "ext": 655000
+     }
+    }
+   },
+   {
+    "line": "0390",
+    "code": "6271030",
+    "desc": "WHITE SINGLE ARROWS (LT, STRGHT, RT) THERMO.-125 MIL.",
+    "qty": 17.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 17500,
+      "ext": 297500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 17500,
+      "ext": 297500
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 17500,
+      "ext": 297500
+     }
+    }
+   },
+   {
+    "line": "0400",
+    "code": "6271035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\" - THERMOPLASTIC - 125 MIL.",
+    "qty": 15.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 20500,
+      "ext": 307500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 20500,
+      "ext": 307500
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 20500,
+      "ext": 307500
+     }
+    }
+   },
+   {
+    "line": "0410",
+    "code": "6271040",
+    "desc": "WHITE COMBINATION ARROWS(STR&RT.OR STR& LT)THERMO-125MIL",
+    "qty": 7.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 23000,
+      "ext": 161000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 23000,
+      "ext": 161000
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 23000,
+      "ext": 161000
+     }
+    }
+   },
+   {
+    "line": "0420",
+    "code": "6271041",
+    "desc": "WHITE COMBINATION FISH HOOK ARROW THERMO-125MIL",
+    "qty": 6.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 50000,
+      "ext": 300000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 50000,
+      "ext": 300000
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 50000,
+      "ext": 300000
+     }
+    }
+   },
+   {
+    "line": "0430",
+    "code": "6271043",
+    "desc": "WHITE LANE DROP ARROW(LT.OR RT.)THERMO-125MIL",
+    "qty": 1.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 50000,
+      "ext": 50000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 50000,
+      "ext": 50000
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 50000,
+      "ext": 50000
+     }
+    }
+   },
+   {
+    "line": "0440",
+    "code": "6271064",
+    "desc": "4\" YELLOW BROKEN LINES(GAPS EXC)THERMOPLASTIC - 90 MIL.",
+    "qty": 12065.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 45,
+      "ext": 542925
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 45,
+      "ext": 542925
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 45,
+      "ext": 542925
+     }
+    }
+   },
+   {
+    "line": "0450",
+    "code": "6271074",
+    "desc": "4\" YELLOW SOLID LINES(PVT.EDGE LINES) THERMO- 90 MIL.",
+    "qty": 142765.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 43,
+      "ext": 6138895
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 43,
+      "ext": 6138895
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 43,
+      "ext": 6138895
+     }
+    }
+   },
+   {
+    "line": "0460",
+    "code": "6300005",
+    "desc": "PERMANENT CLEAR PAVEMENT MARKERS- MONO-DIR.- 4\"X4\"",
+    "qty": 88.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 400,
+      "ext": 35200
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 400,
+      "ext": 35200
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 400,
+      "ext": 35200
+     }
+    }
+   },
+   {
+    "line": "0470",
+    "code": "6301100",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS BI-DIR.- 4\"X4\"",
+    "qty": 1753.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 400,
+      "ext": 701200
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 400,
+      "ext": 701200
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 400,
+      "ext": 701200
+     }
+    }
+   },
+   {
+    "line": "0480",
+    "code": "6321000",
+    "desc": "MILLED-IN RUMBLE STRIP",
+    "qty": 36.542,
+    "unit": "MI",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 50000,
+      "ext": 1827100
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 48000,
+      "ext": 1754016
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 50000,
+      "ext": 1827100
+     }
+    }
+   },
+   {
+    "line": "0490",
+    "code": "6750275",
+    "desc": "FURNISH & INSTALL 1.0\" SCHEDULE 80 PVC CONDUIT",
+    "qty": 180.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1870,
+      "ext": 336600
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1870,
+      "ext": 336600
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 2000,
+      "ext": 360000
+     }
+    }
+   },
+   {
+    "line": "0500",
+    "code": "6750278",
+    "desc": "FURNISH & INSTALL 2.0\" SCHEDULE 80 PVC CONDUIT",
+    "qty": 430.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1920,
+      "ext": 825600
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1920,
+      "ext": 825600
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 2500,
+      "ext": 1075000
+     }
+    }
+   },
+   {
+    "line": "0510",
+    "code": "675027S",
+    "desc": "FURNISH & INSTALL 2.0\" SCHD 80 PVC CONDUIT (DIRECTION.BORED)",
+    "qty": 450.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 2790,
+      "ext": 1255500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2790,
+      "ext": 1255500
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 3800,
+      "ext": 1710000
+     }
+    }
+   },
+   {
+    "line": "0520",
+    "code": "6770394",
+    "desc": "FURNISH & INSTALL NO. 14 COPPER WIRE, 8 CONDUCTOR (GRAY)",
+    "qty": 960.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 610,
+      "ext": 585600
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 610,
+      "ext": 585600
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 1000,
+      "ext": 960000
+     }
+    }
+   },
+   {
+    "line": "0530",
+    "code": "6770413",
+    "desc": "FURNISH & INSTL NO. 14 COPPER WIRE,1-CONDUCTOR FOR LOOP WIRE",
+    "qty": 5480.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 120,
+      "ext": 657600
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 120,
+      "ext": 657600
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 700,
+      "ext": 3836000
+     }
+    }
+   },
+   {
+    "line": "0540",
+    "code": "6780495",
+    "desc": "SAWCUT FOR LOOP DETECTOR",
+    "qty": 2224.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 1020,
+      "ext": 2268480
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1020,
+      "ext": 2268480
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 3200,
+      "ext": 7116800
+     }
+    }
+   },
+   {
+    "line": "0550",
+    "code": "6800518",
+    "desc": "F&I-13\"X24\"X18\"D.ELEC.FLUSH UNDGRD.ENCLOS- (STR.POLY.CONC.)HD",
+    "qty": 12.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 89000,
+      "ext": 1068000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 89000,
+      "ext": 1068000
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 450000,
+      "ext": 5400000
+     }
+    }
+   },
+   {
+    "line": "0560",
+    "code": "6885993",
+    "desc": "TEMPORARY ADJUSTMENT OF TRAFFIC SIGNAL EQUIPMENT",
+    "qty": 3.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 150000,
+      "ext": 450000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 150000,
+      "ext": 450000
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 3100000,
+      "ext": 9300000
+     }
+    }
+   },
+   {
+    "line": "0570",
+    "code": "7203210",
+    "desc": "CONCRETE CURB AND GUTTER(2'-0\") VERTICAL FACE",
+    "qty": 50.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 4000,
+      "ext": 200000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10715,
+      "ext": 535750
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 5300,
+      "ext": 265000
+     }
+    }
+   },
+   {
+    "line": "0580",
+    "code": "7204100",
+    "desc": "CONCRETE SIDEWALK(4\" UNIFORM)",
+    "qty": 50.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 8000,
+      "ext": 400000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 12760,
+      "ext": 638000
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 11475,
+      "ext": 573750
+     }
+    }
+   },
+   {
+    "line": "0590",
+    "code": "7205000",
+    "desc": "CONCRETE DRIVEWAY(6\" UNIFORM)",
+    "qty": 50.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 9000,
+      "ext": 450000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 15060,
+      "ext": 753000
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 12825,
+      "ext": 641250
+     }
+    }
+   },
+   {
+    "line": "0600",
+    "code": "8100102",
+    "desc": "PERMANENT GRASSING FOR NON-PERMITTED RESURFACING PROJECTS ( ) indicates item is bid as Lump Sum",
+    "qty": 13.41,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "KING ASPHALT, INC.": {
+      "unit": 365000,
+      "ext": 4894650
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 379214,
+      "ext": 5085260
+     },
+     "COASTAL ASPHALT, LLC": {
+      "unit": 490000,
+      "ext": 6570900
+     }
+    }
+   }
+  ],
+  "nItems": 60,
+  "reconciled": true,
+  "hardware": 0,
+  "residuals": {
+   "KING ASPHALT, INC.": 0.0,
+   "PALMETTO CORP. OF CONWAY": 0.0,
+   "COASTAL ASPHALT, LLC": 0.0
+  },
+  "badLines": []
+ }
+]

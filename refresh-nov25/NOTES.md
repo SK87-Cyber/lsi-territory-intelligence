@@ -152,3 +152,17 @@ To refresh: re-read both FRED tables, extend the month maps, and move `base` to 
 - verify.js constants moved: ladder let total 87974619 -> 88619739; $50k floor keeps 135 -> 136 (Tuscaloosa 20250725029 crossed $50,000).
 - Open: Georgia B1CBA2502084-0 needs the Jun 13, 2025 tabulation (Bid Express, sign-in). Kentucky 26-4109 to confirm against the Mar 26, 2026 Unit Bid Tabulations. Document-level sweeps for the other seven states. Other states' price histories were not re-run for contracts dropped by a failed add-up.
 - ALDOT had not posted tabulations for Sep 25 or Nov 6, 2026 as of Dec 2 (both addresses return 404).
+
+## Build 10.2aa, Dec 2, 2026: document sweep, Arkansas, Tennessee, Kentucky (scripts and data in accuracy-dec02/)
+- Arkansas: fetch the twenty Bid Tabulation Summaries from media.ark.org/ardot (AM and PM files per letting; Oct 2025 and Aug 2026 are single files), `pdftotext -layout` into one directory, then
+  `python3 -I accuracy-dec02/scripts/doc_sweep.py <dir> --json accuracy-dec02/data/ar_sweep.json` and
+  `python3 -I accuracy-dec02/scripts/apply_sweep.py AR accuracy-dec02/data/ar_sweep.json`. The second is a one-time patch; it asserts a line is not already on record.
+- The sweep reads names, and every 714-series line whatever its name. Special-provision numbers 904999 and 905504 to 905506 are LED roadway illumination poles ("assembly"); 714732 submersible luminaire is "luminaire" and leaves the dictionary's false-friend list.
+- verify.js constants moved: ladder let total 88619739 -> 88907226; $50k floor keeps 136 -> 137 (Benton 090433 crossed $50,000). New gate: every line the ledger says was added is on record at the printed price, and no ruled-out line is.
+- Build numbers may carry two letters (build.py, verify.js).
+- This build was rebuilt after the first session's workspace was lost. Arkansas was swept again and matched. Tennessee and Kentucky are restated from the sweep record (tn.gov refuses requests from this environment). The first build's correction of the Tennessee Jan 9, 2026 Summary of Bids link was not recoverable and is open.
+
+## Build 10.2ab, Dec 2, 2026: document sweep, Mississippi, South Carolina
+- South Carolina: `python3 -I accuracy-dec02/scripts/apply_sweep.py SC accuracy-dec02/data/sc_sweep.json` adds line 0970 (6888165) to contract 2669121 and moves the contract into the lighting list. The line and both bidders' prices are from info2.scdot.org/bidtabs/BidTabsDocuments/2669121.pdf.
+- verify.js constants moved: ladder let total 88907226 -> 88914546; lighting contracts 156 -> 157; South Carolina lighting 13 -> 14; award queue 18 -> 19 (South Carolina 13 -> 14, every one apparent). Roadways: South Carolina lighting contracts drawn 11 -> 12 (2669121 was already on the map as a road job).
+- Rebuilt after the first session's workspace was lost. Mississippi and the South Carolina exclusions are restated from the sweep record, not run again.
