@@ -105,7 +105,7 @@ if (gaT !== 7 || !t.has(ga,"pipeline")) { console.log("GA LAYER COVERAGE WRONG �
 { const GP = t.PIPELINE.GA || [];
   const pure = GP.filter(p => p.kind === "pure").length, lump = GP.filter(p => p.what.startsWith("LUMP SUM")).length;
   console.log(`GA pipeline: ${GP.length} projects (${pure} pure, ${lump} annual lump-sum years)`);
-  if (GP.length !== 15 || pure !== 14 || lump !== 10) { console.log("GA PIPELINE WRONG — expected 15 rows, 14 pure, 10 lump-sum years"); layerFail++; } }
+  if (GP.length !== 21 || pure !== 20 || lump !== 10) { console.log("GA PIPELINE WRONG — expected 21 rows, 20 pure, 10 lump-sum years"); layerFail++; } }
 // NC award record: 5 of 7 lighting contracts confirmed awarded after the owner-supplied stamped Item C (Sep 2, 2026)
 { const aw = t.NC_YEAR.lighting.filter(c => c.award === "awarded");
   console.log(`NC lighting awards: ${aw.length} of ${t.NC_YEAR.lighting.length} awarded (${aw.map(c=>c.id).join(", ")})`);
@@ -350,7 +350,7 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
     console.log(`freshness: ${layers} layers across eight states; stale (session-side) ${JSON.stringify(stale)}; stale awards ${JSON.stringify(awardStale)}; snapshots ${t.SNAPSHOTS.map(x => x.build).join(",")}; changes since ${first.build}: ${d0.length}, since ${last.build}: ${d1.length}; award queue ${q.length}; panels ${wc && ft ? "rendered" : "MISSING"}`);
     if (awardStale.length) console.log(`freshness: award artifact overdue for ${awardStale.join(", ")} — the agency's artifact is the only way out of apparent (GA: A260417 not posted)`);
     /* Dec 22, 2026 refresh: these programme and product-list layers were not re-read in the run (Alabama's report needs the owner's browser session; the others were outside what the run reached). The page shows them as STALE from its own clock; the build reports them and still refuses any stale layer not on this list. Remove an entry when its layer is re-read. */
-    const carried = ["NC:Programme", "NC:Product list", "GA:Programme", "AL:Programme", "MS:Programme", "TN:Programme", "AR:Programme"]; const staleNew = stale.filter(x => !carried.includes(x));
+    const carried = ["MS:Programme"];   /* the other six were re-read later on Dec 22, 2026; MDOT's proposed-projects pages returned a server error that day */ const staleNew = stale.filter(x => !carried.includes(x));
     if (stale.length) console.log("freshness: stale and carried, to re-read: " + stale.filter(x => carried.includes(x)).join(", "));
     if (!ok || staleNew.length || !wc || !ft || !chips) { console.log("FRESHNESS / DIFF WRONG" + (staleNew.length ? " — STALE LAYER: " + staleNew.join(", ") : "")); bidFail++; } }
   /* 9.3b — the money, state by state: FUND carries all ten fields for all eight states and every cite token in it resolves; the headline
@@ -448,7 +448,7 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
      layer reads UNKNOWN; the money board, every ladder and every price-book pair render. */
   { const NH = t.NHCCI, qs = Object.keys(NH.series); let ok = qs.length === 92 && NH.series["2003 Q1"] === 1 && NH.base === "2025 Q4" && Math.abs(NH.series["2025 Q4"] - 3.234373) < 1e-5;
     const f25 = t.nhFactor("Sep 9, 2025"), f26 = t.nhFactor("Aug 18, 2026"), f23 = t.nhFactor("Jan 15, 2003"); if (f25.held || !f26.held || Math.abs(f26.f - 1) > 1e-9 || Math.abs(f23.f - NH.series["2025 Q4"]) > 1e-6) ok = false;
-    const exp = { AL: [4, 25, true], GA: [0, 15, true], NC: [0, 14, true], SC: [0, 3, true], MS: [1, 1, true], AR: [0, 0, true], KY: [0, 0, false], TN: [0, 0, false] }; const got = {};
+    const exp = { AL: [4, 25, true], GA: [0, 21, true], NC: [0, 15, true], SC: [0, 3, true], MS: [1, 1, true], AR: [0, 0, true], KY: [0, 0, false], TN: [0, 0, false] }; const got = {};
     for (const id in exp) { const J = t.pipeJoin(id); got[id] = [J.let.length, J.carried.length, J.joinable]; if (J.let.length !== exp[id][0] || J.carried.length !== exp[id][1] || J.joinable !== exp[id][2]) ok = false; if (!exp[id][2] && J.unjoinable.length !== (t.PIPELINE[id] || []).length) ok = false; }
     const alJ = t.pipeJoin("AL"); if (!alJ.let.every(x => x.lit) || alJ.let.map(x => x.c.id).sort().join() !== "20250926015,20251107020,20251205011,20260828008")   /* Aug 28, 2026: the Exit 89 lighting upgrade (Section 751) joins its programme entry */ ok = false;
     let ladOk = true; t.STATES.forEach(s => { const L = t.ladder(s.id); if (L.read && (L.letK <= 0 || L.let <= 0)) ladOk = false; if (L.programmed && !L.costPublished) ladOk = false; if (s.id === "SC" && (L.awardLayer || L.awardedN)) ladOk = false; if (!t.PIPE_SNAPSHOT[s.id] || !t.PIPE_SNAPSHOT[s.id].asOf) ladOk = false; });

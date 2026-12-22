@@ -42,9 +42,34 @@ Territory: 157 → 166 lighting contracts; $88,914,546 → $97,972,511 of lighti
 ## Freshness
 - Re-read Dec 22: every public letting calendar (BX_READ); South Carolina's programme service (unchanged, same three projects);
   Tennessee's QPL (print date Dec 2, 2026) and Kentucky's List of Approved Materials (printed Dec 22, 2026): still no luminaire or pole list.
-- Not re-read, shown STALE on the page and listed in verify.js `carried`: Programme for NC, GA, AL, MS, TN, AR; NC product list.
-  Alabama's STIP report needs a browser session. TDOT's STIP_Projects service now returns 711 projects with one naming lighting
-  (the record's 16 came from the Sep 5 read), so Tennessee needs a full re-read, not a date change.
-- Lead, not in the record: NCDOT STIP line HL-0057, "Install overhead street lights", Mount Holly-Huntersville Road to I-85 North ramp,
+- Not re-read in the first run, then re-read the same day (Build 10.2ad, see "Re-checks" below): Programme for NC, GA, AL, TN, AR; NC product list.
+  Mississippi's programme is the one layer still STALE and listed in verify.js `carried`.
+- Found in the first run, added in the second: NCDOT STIP line HL-0057, "Install overhead street lights", Mount Holly-Huntersville Road to I-85 North ramp,
   construction year 2026. The Sep query matched LIGHTING and so missed "lights".
 - Roadways map: the new contracts are not placed on the map lines; each state's "not on the map" count grew.
+
+## Re-checks (Build 10.2ad, read Dec 22, 2026)
+`scripts/apply_rechecks.py`; the reads are in `rechecks/`.
+- Correction to the first run's note: Tennessee's service was never down to one lighting project. That query was case-sensitive.
+  Asked with UPPER(), the STIP_Projects service returns the same 21 hits as in September and the same 16 kept (15 with a PIN plus
+  Hendersonville's streetlight conversion); every estimated cost matches the record. Nothing changed.
+- Georgia: Project Hub (loaded Dec 22, 2026). Active projects with GDOT work type "Lighting": 20. Fourteen were on record; six were not
+  and are added (0018293 Clayton SR 3/US 19, 0020373 Whitfield I-75 at Carbondale Road, 0020608 Haralson I-20 at SR 100,
+  0021859 Bryan I-16 at SR 30/US 280, 0021860 Dooly I-75 at Hawkinsville Road, 0021872 Liberty I-95 at SR 38/US 84). Whether they are
+  new since September or were missed then is not known; the September query was not kept. The 2034 lump sum moved into the Construction
+  Work Program and the 2037 one moved to Long Range. Georgia pipeline 15 -> 21.
+- Alabama: the statewide report opens without a sign-in at cpmsapps.aldot.gov/OfficeEngineer/StipRpts/Hwy/StatewideHwy.pdf
+  (found by opening it once in a browser). Print date Dec 22, 2026; 2,062 projects (2,032 in October); al_stip_parse_oct26.py and
+  al_stip_emit_oct26.py: same 29 lighting projects, none new, none gone. CRPNU I059 (466) $681,000 -> $539,000; HSIP 0017 (597)
+  construction FY 2027 -> FY 2028 and total $11,738,000 -> $2,802,000 as the emitter adds it (the main block now lists only
+  preliminary engineering, right of way and utilities; not checked further). The emitter prints a fixed October date; ignore it.
+  NH-STPBH I059 (469) now prints with (470) under the Phase 2 description; the record's wording was left as it is.
+- North Carolina: STIP map service re-queried; Board minutes of Nov 5, 2026 searched (HS-2414C more construction money; I-2513AC
+  municipal agreement, Asheville pays up to $664,304 for betterments that include decorative lighting). HL-0057 added
+  (NC 24, Mecklenburg, $1,532,000, construction year 2026). NC pipeline 14 -> 15.
+- North Carolina approved products: the application answers a form post (group RWL). Twelve LED lighting entries as before, plus
+  NP26-10186, Transpo Industries, Pole-Safe Breakaway Light Pole Support.
+- Arkansas: 2025-2028 list (file dated Nov 10, 2025; 458 projects) and the 2027-2030 draft (Jun 2026): unchanged, no lighting project.
+  ardot.gov refused this session, so whether a final 2027-2030 STIP has been posted was not checked.
+- Mississippi: both Schedule of Proposed Projects pages returned HTTP 500 ("Login failed for user ...", a fault on MDOT's side),
+  at about 4:40 pm and again at about 5 pm Eastern. Not re-read.
