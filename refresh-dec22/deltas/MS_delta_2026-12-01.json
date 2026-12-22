@@ -1,0 +1,162 @@
+{
+ "letting": {
+  "id": "L261201",
+  "date": "Dec 1, 2026",
+  "iso": "2026-12-01",
+  "n": 3,
+  "low": 1155576.0,
+  "bids": 22,
+  "awarded": 3,
+  "rejected": 0,
+  "awardArtifact": true,
+  "tc": "MS-90",
+  "ac": "MS-91",
+  "read": 3,
+  "kind": "Special",
+  "awardDate": "December 8, 2026",
+  "unmatched": 0
+ },
+ "all": [
+  {
+   "id": "310486301",
+   "call": "01",
+   "tip": "MEP-1000-00(249) / 310486301",
+   "county": "District 1",
+   "div": 1,
+   "desc": "Districtwide Emergency Maintenance Contract for Storm Damage, known as State Project No. MEP-1000-00(249) / 310486301 in District 1.",
+   "let": "Dec 1, 2026",
+   "low": "Good Hope Recovery, LLC",
+   "lowAmt": 385192.0,
+   "bidders": [
+    [
+     "Good Hope Recovery, LLC",
+     385192.0
+    ],
+    [
+     "TFR Enterprises, Inc.",
+     502007.6
+    ],
+    [
+     "Looks Great Services of MS, Inc.",
+     502672.0
+    ],
+    [
+     "RPF Emergency Services, LLC",
+     524760.0
+    ],
+    [
+     "DRC Emergency Services, LLC",
+     641665.0
+    ],
+    [
+     "Gulf Coast Solutions, LLC",
+     765960.0
+    ],
+    [
+     "Holliday Construction, LLC",
+     1475366.4
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "estimate": 1297020.0
+  },
+  {
+   "id": "310488301",
+   "call": "02",
+   "tip": "MEP-3000-00(230) / 310488301",
+   "county": "District 3",
+   "div": 3,
+   "desc": "Districtwide Emergency Maintenance Contract for Storm Damage, known as State Project No. MEP-3000-00(230) / 310488301 in District 3.",
+   "let": "Dec 1, 2026",
+   "low": "Good Hope Recovery, LLC",
+   "lowAmt": 385192.0,
+   "bidders": [
+    [
+     "Good Hope Recovery, LLC",
+     385192.0
+    ],
+    [
+     "TFR Enterprises, Inc.",
+     502007.6
+    ],
+    [
+     "Looks Great Services of MS, Inc.",
+     502672.0
+    ],
+    [
+     "RPF Emergency Services, LLC",
+     524760.0
+    ],
+    [
+     "DRC Emergency Services, LLC",
+     641665.0
+    ],
+    [
+     "Gulf Coast Solutions, LLC",
+     765960.0
+    ],
+    [
+     "Holliday Construction, LLC",
+     1475366.4
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "estimate": 1297020.0
+  },
+  {
+   "id": "310490301",
+   "call": "03",
+   "tip": "MEP-6000-00(446) / 310490301",
+   "county": "District 6",
+   "div": 6,
+   "desc": "Districtwide Emergency Maintenance Contract for Storm Damage, known as State Project No. MEP-6000-00(446) / 310490301 in District 6.",
+   "let": "Dec 1, 2026",
+   "low": "Good Hope Recovery, LLC",
+   "lowAmt": 385192.0,
+   "bidders": [
+    [
+     "Good Hope Recovery, LLC",
+     385192.0
+    ],
+    [
+     "TFR Enterprises, Inc.",
+     502007.6
+    ],
+    [
+     "Looks Great Services of MS, Inc.",
+     502672.0
+    ],
+    [
+     "RPF Emergency Services, LLC",
+     524760.0
+    ],
+    [
+     "Dunn Roadbuilders, LLC",
+     619971.0
+    ],
+    [
+     "DRC Emergency Services, LLC",
+     641665.0
+    ],
+    [
+     "Gulf Coast Solutions, LLC",
+     765960.0
+    ],
+    [
+     "Holliday Construction, LLC",
+     1475366.4
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "estimate": 1297020.0
+  }
+ ],
+ "lighting": [],
+ "shared": []
+}

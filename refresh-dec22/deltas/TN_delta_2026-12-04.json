@@ -1,0 +1,2048 @@
+{
+ "letting": {
+  "id": "L261204",
+  "date": "Dec 4, 2026",
+  "iso": "2026-12-04",
+  "n": 59,
+  "low": 201982747.59,
+  "bids": 148,
+  "awarded": 57,
+  "rejected": 0,
+  "withdrawn": 2,
+  "awardArtifact": true,
+  "read": 57
+ },
+ "all": [
+  {
+   "id": "CN262901",
+   "call": "001",
+   "tip": "STP-8(52),33021-3231-14",
+   "county": "Hamilton",
+   "div": 2,
+   "desc": "THE GRADING, DRAINAGE, CONSTRUCTION OF RETAINING WALLS AND PAVING ON U.S. 127 (S.R. 8) FROM NEAR S.R. 27 (SUCK CREEK ROAD) (L.M. 13.96) TO NEAR PALISADES DRIVE (L.M. 17.01).",
+   "let": "Dec 4, 2026",
+   "low": "Wright Brothers Civil Construction, LLC",
+   "lowAmt": 21976358.2,
+   "bidders": [
+    [
+     "Wright Brothers Civil Construction, LLC",
+     21976358.2
+    ],
+    [
+     "Summers-Taylor, Inc.",
+     27879127.8
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN261903",
+   "call": "002",
+   "tip": "STP-62(64),65S062-F8-006",
+   "county": "Morgan",
+   "div": 1,
+   "desc": "THE RESURFACING ON S.R. 62 FROM S.R. 298 (L.M. 13.57) TO U.S. 27 (S.R. 29) (L.M. 20.16).",
+   "let": "Dec 4, 2026",
+   "low": "Rogers Group, Inc.",
+   "lowAmt": 1395000.0,
+   "bidders": [
+    [
+     "Rogers Group, Inc.",
+     1395000.0
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN261032",
+   "call": "003",
+   "tip": "STP/HSIP-33(165),05S033-F3-004,05S033-F8-004",
+   "county": "Blount",
+   "div": 1,
+   "desc": "THE RESURFACING ON S.R. 33 FROM NEAR CLARKS GROVE ROAD (L.M. 16.08) TO THE KNOX COUNTY LINE (L.M. 20.66).",
+   "let": "Dec 4, 2026",
+   "low": "Rogers Group, Inc.",
+   "lowAmt": 1062000.0,
+   "bidders": [
+    [
+     "Rogers Group, Inc.",
+     1062000.0
+    ],
+    [
+     "Three Rivers Construction, Inc.",
+     1099561.75
+    ],
+    [
+     "APAC-Atlantic, Inc.",
+     1111960.5
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN261083",
+   "call": "004",
+   "tip": "R1BVAR-M3-094",
+   "county": "Blount, Campbell, Knox, Loudon, And Roane",
+   "div": 1,
+   "desc": "THE DRAIN CLEANING ON VARIOUS INTERSTATE AND STATE ROUTES.",
+   "let": "Dec 4, 2026",
+   "low": "LoJac, LLC",
+   "lowAmt": 483900.0,
+   "bidders": [
+    [
+     "LoJac, LLC",
+     483900.0
+    ],
+    [
+     "Sweeping Corporation of America, LLC",
+     494700.0
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN262068",
+   "call": "005",
+   "tip": "HSIP-60(37),06009-3247-94",
+   "county": "Bradley",
+   "div": 2,
+   "desc": "THE GRADING, DRAINAGE, AND PAVING TO CONSTRUCT A J-TURN ON S.R. 60 FROM NEAR VISTA STREET TO NEAR GUTHRIE STREET NORTHWEST IN CLEVELAND (L.M. 16.31 - L.M. 16.61).",
+   "let": "Dec 4, 2026",
+   "low": "Summers-Taylor, Inc.",
+   "lowAmt": 2327281.8,
+   "bidders": [
+    [
+     "Summers-Taylor, Inc.",
+     2327281.8
+    ],
+    [
+     "APAC-Atlantic, Inc.",
+     2687538.85
+    ],
+    [
+     "Wright Brothers Civil Construction, LLC",
+     2828984.0
+    ],
+    [
+     "Adams Contracting, LLC",
+     3024001.5
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN262069",
+   "call": "006",
+   "tip": "STP/HSIP-74(14),06S074-F3-006,06S074-F8-006",
+   "county": "Bradley",
+   "div": 2,
+   "desc": "THE RESURFACING ON S.R. 74 FROM NEAR S.R. 60 (L.M. 15.55) TO U.S. 11E (S.R. 2) (L.M. 17.06).",
+   "let": "Dec 4, 2026",
+   "low": "Wright Brothers Construction Company, Inc.",
+   "lowAmt": 874047.0,
+   "bidders": [
+    [
+     "Wright Brothers Construction Company, Inc.",
+     874047.0
+    ],
+    [
+     "APAC-Atlantic, Inc.",
+     958491.34
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN262070",
+   "call": "007",
+   "tip": "NH-1(526),08S001-F8-006",
+   "county": "Cannon",
+   "div": 2,
+   "desc": "THE RESURFACING ON U.S. 70S (S.R. 1) FROM NEAR HOLLIS CREEK ROAD (L.M. 3.47) TO NEAR MEARS DRIVE (L.M. 5.70).",
+   "let": "Dec 4, 2026",
+   "low": "C.W. Matthews Contracting Co., Inc.",
+   "lowAmt": 1546575.35,
+   "bidders": [
+    [
+     "C.W. Matthews Contracting Co., Inc.",
+     1546575.35
+    ],
+    [
+     "Three Rivers Construction, Inc.",
+     1759193.06
+    ],
+    [
+     "Vulcan Construction Materials, LLC",
+     1768832.6
+    ],
+    [
+     "Rogers Group, Inc.",
+     1786224.25
+    ],
+    [
+     "Tinsley Asphalt, LLC",
+     1791955.26
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN264066",
+   "call": "008",
+   "tip": "09S022-S3-005,HSIP-22(91),09006-3219-94",
+   "county": "Carroll",
+   "div": 4,
+   "desc": "THE INDUSTRIAL ACCESS SUPPORT SERVING FORMULA 2.0, AND MISCELLANEOUS SAFETY IMPROVEMENTS ON S.R. 22 FROM NEAR OLD LOOP 22 TO S.R. 124.",
+   "let": "Dec 4, 2026",
+   "low": "Delta Contracting Company, LLC",
+   "lowAmt": 3453017.43,
+   "bidders": [
+    [
+     "Delta Contracting Company, LLC",
+     3453017.43
+    ],
+    [
+     "Murray Paving, Inc.",
+     4245885.27
+    ],
+    [
+     "Jones Bros. Contractors, LLC",
+     6403898.62
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN262071",
+   "call": "009",
+   "tip": "NH-52(120),14S052-F8-008",
+   "county": "Clay",
+   "div": 2,
+   "desc": "THE RESURFACING ON S.R. 52 FROM NEAR BAKERTON ROAD (L.M. 4.63) TO NEAR MOSS ESTATES LANE (L.M. 9.47).",
+   "let": "Dec 4, 2026",
+   "low": "Vulcan Construction Materials, LLC",
+   "lowAmt": 1550173.5,
+   "bidders": [
+    [
+     "Vulcan Construction Materials, LLC",
+     1550173.5
+    ],
+    [
+     "Rogers Group, Inc.",
+     1725000.0
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN261034",
+   "call": "010",
+   "tip": "STP/HSIP-35(88),15S035-F3-004,15S035-F8-004",
+   "county": "Cocke",
+   "div": 1,
+   "desc": "THE RESURFACING ON U.S. 321 (S.R. 35) FROM U.S. 25 (U.S. 70, S.R. 9) (L.M. 1.03) TO NEAR ST. TIDE HOLLOW ROAD (L.M. 4.40).",
+   "let": "Dec 4, 2026",
+   "low": "Newport Paving Company, Inc.",
+   "lowAmt": 2179169.86,
+   "bidders": [
+    [
+     "Newport Paving Company, Inc.",
+     2179169.86
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN262072",
+   "call": "011",
+   "tip": "NH-I-24-2(200),16I024-F8-009",
+   "county": "Coffee",
+   "div": 2,
+   "desc": "THE RESURFACING ON I-24 FROM SOUTH OF WATTENDORF MEMORIAL HIGHWAY (L.M. 20.79) TO NEAR PRAIRIE PLAINS ROAD (L.M. 24.79).",
+   "let": "Dec 4, 2026",
+   "low": "Rogers Group, Inc.",
+   "lowAmt": 4663024.0,
+   "bidders": [
+    [
+     "Rogers Group, Inc.",
+     4663024.0
+    ],
+    [
+     "C.W. Matthews Contracting Co., Inc.",
+     5562782.13
+    ],
+    [
+     "Tinsley Asphalt, LLC",
+     6083651.62
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN262065",
+   "call": "012",
+   "tip": "STP/HSIP-462(9),18S462-F3-002,18S462-F8-002",
+   "county": "Cumberland",
+   "div": 2,
+   "desc": "THE RESURFACING ON S.R. 462 FROM U.S. 70 (S.R. 1) (L.M. 0.00) TO U.S. 70N (S.R. 24) (L.M. 2.05).",
+   "let": "Dec 4, 2026",
+   "low": "Rogers Group, Inc.",
+   "lowAmt": 2283500.0,
+   "bidders": [
+    [
+     "Rogers Group, Inc.",
+     2283500.0
+    ],
+    [
+     "Vulcan Construction Materials, LLC",
+     2362728.0
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263069",
+   "call": "013",
+   "tip": "NH-I-40-5(167),19I040-F8-028,19I040-M3-031",
+   "county": "Davidson",
+   "div": 3,
+   "desc": "THE RESURFACING ON I-40 FROM NEAR OLD HICKORY BOULEVARD (L.M. 28.74) TO THE WILSON COUNTY LINE (L.M. 31.22), INCLUDING THIN EPOXY OVERLAY ON THE BRIDGE AT L.M. 31.02.",
+   "let": "Dec 4, 2026",
+   "low": "Vulcan Construction Materials, LLC",
+   "lowAmt": 5524109.85,
+   "bidders": [
+    [
+     "Vulcan Construction Materials, LLC",
+     5524109.85
+    ],
+    [
+     "Jones Bros. Contractors, LLC",
+     6175733.25
+    ],
+    [
+     "Three Rivers Construction, Inc.",
+     6881044.6
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263070",
+   "call": "014",
+   "tip": "NH-I-65-2(117),19I065-F8-016,19I065-M3-016",
+   "county": "Davidson",
+   "div": 3,
+   "desc": "THE RESURFACING ON I-65 FROM THE WILLIAMSON COUNTY LINE (L.M. 0.00) TO ARMORY DRIVE (L.M. 4.50), INCLUDING BRIDGE EXPANSION JOINT REPAIR AND THIN EPOXY OVERLAY.",
+   "let": "Dec 4, 2026",
+   "low": "Rogers Group, Inc.",
+   "lowAmt": 10481491.07,
+   "bidders": [
+    [
+     "Rogers Group, Inc.",
+     10481491.07
+    ],
+    [
+     "Vulcan Construction Materials, LLC",
+     11170225.65
+    ],
+    [
+     "Jones Bros. Contractors, LLC",
+     13656985.45
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263076",
+   "call": "015",
+   "tip": "R3SVAR-M3-140",
+   "county": "Davidson, Sumner, And Williamson",
+   "div": 3,
+   "desc": "THE DRAIN CLEANING ON VARIOUS STATE ROUTES.",
+   "let": "Dec 4, 2026",
+   "low": "LoJac, LLC",
+   "lowAmt": 475300.0,
+   "bidders": [
+    [
+     "LoJac, LLC",
+     475300.0
+    ],
+    [
+     "Sweeping Corporation of America, LLC",
+     495850.0
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN264067",
+   "call": "016",
+   "tip": "NH/HSIP-69(119),20S069-F3-006,20S069-F8-006,20S069-M3-008",
+   "county": "Decatur",
+   "div": 4,
+   "desc": "THE RESURFACING ON S.R. 69 FROM BROOKSIE ACCESS ROAD (L.M. 19.73) TO OLD TENNESSEE 69 (L.M. 31.50), INCLUDING BRIDGE REPAIR WORK.",
+   "let": "Dec 4, 2026",
+   "low": "Delta Contracting Company, LLC",
+   "lowAmt": 5981311.91,
+   "bidders": [
+    [
+     "Delta Contracting Company, LLC",
+     5981311.91
+    ],
+    [
+     "Jones Bros. Contractors, LLC",
+     7361526.95
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN264068",
+   "call": "018",
+   "tip": "NH/HSIP-3(185),23S003-F3-010,23S003-F8-010,23S003-M3-010",
+   "county": "Dyer",
+   "div": 4,
+   "desc": "THE RESURFACING ON U.S. 51 (S.R. 3) FROM SYLVAN ROAD (L.M. 11.79) TO RAMP 17C TO S.R. 77 (L.M. 17.87), INCLUDING BRIDGE EXPANSION JOINT REPAIR AND THIN EPOXY OVERLAY.",
+   "let": "Dec 4, 2026",
+   "low": "Ford Construction Company, LLC",
+   "lowAmt": 9451655.6,
+   "bidders": [
+    [
+     "Ford Construction Company, LLC",
+     9451655.6
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN261084",
+   "call": "019",
+   "tip": "NH-I-81-1(139),32I081-F8-002",
+   "county": "Hamblen",
+   "div": 1,
+   "desc": "THE RESURFACING ON I-81 FROM THE JEFFERSON COUNTY LINE (L.M. 0.00) TO NEAR EXIT 12 (L.M. 4.50).",
+   "let": "Dec 4, 2026",
+   "low": "APAC-Atlantic, Inc.",
+   "lowAmt": 6721710.25,
+   "bidders": [
+    [
+     "APAC-Atlantic, Inc.",
+     6721710.25
+    ],
+    [
+     "Summers-Taylor, Inc.",
+     7356847.95
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN262074",
+   "call": "020",
+   "tip": "NH-316(1),33S316-F8-001,NH/HSIP-17(44),33S017-F3-005,33S017-F8-",
+   "county": "Hamilton",
+   "div": 2,
+   "desc": "005,NH/HSIP-2(310),33S002-F3-014,33S002-F8-012,NH/HSIP-8(73),33S008-F3- 008,33S008-F8-008 THE RESURFACING ON VARIOUS STATE ROUTES IN DOWNTOWN CHATTANOOGA.",
+   "let": "Dec 4, 2026",
+   "low": "Wright Brothers Construction Company, Inc.",
+   "lowAmt": 1627626.0,
+   "bidders": [
+    [
+     "Wright Brothers Construction Company, Inc.",
+     1627626.0
+    ],
+    [
+     "APAC-Atlantic, Inc.",
+     1676199.04
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN262067",
+   "call": "021",
+   "tip": "R2BVAR-M3-074",
+   "county": "Hamilton",
+   "div": 2,
+   "desc": "THE DRAIN CLEANING ON VARIOUS INTERSTATE AND STATE ROUTES.",
+   "let": "Dec 4, 2026",
+   "low": "Sweeping Corporation of America, LLC",
+   "lowAmt": 493375.0,
+   "bidders": [
+    [
+     "Sweeping Corporation of America, LLC",
+     493375.0
+    ],
+    [
+     "LoJac, LLC",
+     538825.0
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN261087",
+   "call": "022",
+   "tip": "NH-1(528),37S001-F8-010,NH/HSIP-1(527),37S001-F3-009,37S001-F8-009",
+   "county": "Hawkins",
+   "div": 1,
+   "desc": "THE RESURFACING ON U.S. 11W (S.R. 1) FROM NEAR S.R. 70 (L.M. 18.00) TO NEAR AFG ROAD (L.M. 30.60).",
+   "let": "Dec 4, 2026",
+   "low": "W-L Construction & Paving, Inc.",
+   "lowAmt": 9875410.5,
+   "bidders": [
+    [
+     "W-L Construction & Paving, Inc.",
+     9875410.5
+    ],
+    [
+     "Summers-Taylor, Inc.",
+     11525216.12
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN264071",
+   "call": "023",
+   "tip": "NH-22(107),39S022-F8-008",
+   "county": "Henderson",
+   "div": 4,
+   "desc": "THE RESURFACING ON S.R. 22 FROM NEAR I-40 (L.M. 21.07) TO THE CARROLL COUNTY LINE (L.M. 23.34).",
+   "let": "Dec 4, 2026",
+   "low": "Delta Contracting Company, LLC",
+   "lowAmt": 1564586.15,
+   "bidders": [
+    [
+     "Delta Contracting Company, LLC",
+     1564586.15
+    ],
+    [
+     "Jones Bros. Contractors, LLC",
+     1668785.5
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN264074",
+   "call": "024",
+   "tip": "NH-I-40-2(345),39I040-F8-007,39I040-M3-009",
+   "county": "Henderson",
+   "div": 4,
+   "desc": "THE RESURFACING ON I-40 FROM THE MADISON COUNTY LINE (L.M. 0.00) TO NEAR MM 100.4 (L.M. 5.38), INCLUDING BRIDGE EXPANSION JOINT REPAIR AND THIN EPOXY OVERLAY.",
+   "let": "Dec 4, 2026",
+   "low": "Delta Contracting Company, LLC",
+   "lowAmt": 7396183.62,
+   "bidders": [
+    [
+     "Delta Contracting Company, LLC",
+     7396183.62
+    ],
+    [
+     "Jones Bros. Contractors, LLC",
+     8350838.17
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN264070",
+   "call": "025",
+   "tip": "NH/HSIP-20(94),39S020-F3-006,39S020-F8-006,39S020-M3-006",
+   "county": "Henderson",
+   "div": 4,
+   "desc": "THE RESURFACING ON U.S. 412 (S.R. 20) FROM THOMAS ROAD (L.M. 10.72) TO S.R. 22 (L.M. 12.83), INCLUDING BRIDGE EXPANSION JOINT REPAIRS.",
+   "let": "Dec 4, 2026",
+   "low": "Delta Contracting Company, LLC",
+   "lowAmt": 1897853.07,
+   "bidders": [
+    [
+     "Delta Contracting Company, LLC",
+     1897853.07
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263073",
+   "call": "026",
+   "tip": "CRP-49(59),42S049-F3-002,CRP-76(126),81S076-F3-002",
+   "county": "Houston And Stewart",
+   "div": 0,
+   "desc": "THE TRAFFIC SIGNAL MODERNIZATION IMPROVEMENTS ON S.R. 49 (MAIN STREET) FROM DEPOT STREET TO AVERITT DRIVE IN HOUSTON COUNTY, AND ON U.S. 79 (S.R. 76) AT S.R. 49 (EAST SPRING STREET) IN STEWART COUNTY.",
+   "let": "Dec 4, 2026",
+   "low": "Stansell Electric Company, Inc.",
+   "lowAmt": 803757.2,
+   "bidders": [
+    [
+     "Stansell Electric Company, Inc.",
+     803757.2
+    ],
+    [
+     "Eubank Asphalt Paving & Sealing, LLC",
+     978061.0
+    ],
+    [
+     "S & W Contracting Company, LLC",
+     1320489.65
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN262075",
+   "call": "027",
+   "tip": "STP-56(109),44S056-F8-008,44S056-M3-008",
+   "county": "Jackson",
+   "div": 2,
+   "desc": "THE RESURFACING ON S.R. 56 FROM SOUTH OF S.R. 135 (L.M. 17.15) TO EAST OF S.R. 151 (L.M. 23.52), INCLUDING BRIDGE EXPANSION JOINT REPAIR.",
+   "let": "Dec 4, 2026",
+   "low": "Rogers Group, Inc.",
+   "lowAmt": 1485000.0,
+   "bidders": [
+    [
+     "Rogers Group, Inc.",
+     1485000.0
+    ],
+    [
+     "Vulcan Construction Materials, LLC",
+     1546624.0
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN261078",
+   "call": "028",
+   "tip": "HSIP-9(76),47013-3232-94",
+   "county": "Knox",
+   "div": 1,
+   "desc": "THE GRADING, DRAINAGE, AND PAVING ON U.S. 25W (S.R. 9) AT THE INTERSECTION OF WEST BEAVER CREEK DRIVE (L.M. 2.1 - L.M. 2.48).",
+   "let": "Dec 4, 2026",
+   "low": "Adams Contracting, LLC",
+   "lowAmt": 3994193.2,
+   "bidders": [
+    [
+     "Adams Contracting, LLC",
+     3994193.2
+    ],
+    [
+     "Southern Constructors, Inc.",
+     4337869.5
+    ],
+    [
+     "Charles Blalock & Sons, Inc.",
+     4578917.92
+    ],
+    [
+     "Rogers Group, Inc.",
+     5095280.5
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN264075",
+   "call": "029",
+   "tip": "CRP-15(236),55S015-F3-006,CRP-5(125),55S005-F3-010,CRP-87(13),49S087-F3-",
+   "county": "Lauderdale And Mcnairy",
+   "div": 0,
+   "desc": "008,CRP-88(23),49S088-F3-002 THE INSTALLATION OF SIGNALS AT VARIOUS INTERSECTIONS ON VARIOUS STATE ROUTES.",
+   "let": "Dec 4, 2026",
+   "low": "Wade Electric Company, Inc.",
+   "lowAmt": 1213170.0,
+   "bidders": [
+    [
+     "Wade Electric Company, Inc.",
+     1213170.0
+    ],
+    [
+     "Stansell Electric Company, Inc.",
+     1575419.0
+    ],
+    [
+     "Shelby Electric Company, Inc.",
+     1773673.5
+    ],
+    [
+     "S & W Contracting Company, LLC",
+     2014776.36
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263088",
+   "call": "030",
+   "tip": "STP-20(92),51S020-F8-004",
+   "county": "Lewis",
+   "div": 3,
+   "desc": "THE RESURFACING ON S.R. 20 FROM U.S. 412 (S.R. 99) (L.M. 6.13) TO NEAR NAPIER ROAD (L.M. 14.04).",
+   "let": "Dec 4, 2026",
+   "low": "Rogers Group, Inc.",
+   "lowAmt": 1843182.0,
+   "bidders": [
+    [
+     "Rogers Group, Inc.",
+     1843182.0
+    ],
+    [
+     "Eubank Asphalt Paving & Sealing, LLC",
+     1918507.55
+    ],
+    [
+     "Jones Bros. Contractors, LLC",
+     2413381.1
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263072",
+   "call": "031",
+   "tip": "NH/HSIP-52(114),56S052-F3-007,56S052-F8-007",
+   "county": "Macon",
+   "div": 3,
+   "desc": "THE RESURFACING ON S.R. 52 FROM THE SUMNER COUNTY LINE (L.M. 0.00) TO NEAR OLD HIGHWAY 52 (L.M. 6.10).",
+   "let": "Dec 4, 2026",
+   "low": "Rogers Group, Inc.",
+   "lowAmt": 2674072.4,
+   "bidders": [
+    [
+     "Rogers Group, Inc.",
+     2674072.4
+    ],
+    [
+     "Vulcan Construction Materials, LLC",
+     2862842.65
+    ],
+    [
+     "Volunteer Paving, LLC",
+     3325753.54
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263071",
+   "call": "032",
+   "tip": "STP/HSIP-56(108),56S056-F3-002,56S056-F8-002",
+   "county": "Macon",
+   "div": 3,
+   "desc": "THE RESURFACING (MICROSURFACE OR THIN MIX OVERLAY) FROM S.R. 52 (L.M. 10.56) TO THE KENTUCKY STATE LINE (L.M. 20.09).",
+   "let": "Dec 4, 2026",
+   "low": "Asphalt Paving Systems, Inc.",
+   "lowAmt": 1982732.27,
+   "bidders": [
+    [
+     "Asphalt Paving Systems, Inc.",
+     1982732.27
+    ],
+    [
+     "Pavement Restorations, Inc.",
+     2075099.46
+    ],
+    [
+     "Rogers Group, Inc.",
+     2264664.91
+    ],
+    [
+     "Vulcan Construction Materials, LLC",
+     2607399.55
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN264076",
+   "call": "033",
+   "tip": "STP-M-NH-I-40-1(372),57I040-F3-003",
+   "county": "Madison",
+   "div": 4,
+   "desc": "THE GRADING, DRAINAGE, CONSTRUCTION OF A WELDED STEEL GIRDER BRIDGE, LIGHTING AND SIGNALS, ITS, AND PAVING ON I-40 AT CHRISTMASVILLE ROAD (EXIT 85) (L.M. 17.21 - L.M. 18.02).",
+   "let": "Dec 4, 2026",
+   "low": "Delta Contracting Company, LLC",
+   "lowAmt": 15620779.82,
+   "bidders": [
+    [
+     "Delta Contracting Company, LLC",
+     15620779.82
+    ],
+    [
+     "Jones Bros. Contractors, LLC",
+     18561771.35
+    ],
+    [
+     "Ford Construction Company, LLC",
+     19117749.13
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263074",
+   "call": "034",
+   "tip": "NH/HSIP-99(79),60S099-F3-004,60S099-F8-004",
+   "county": "Maury",
+   "div": 3,
+   "desc": "THE RESURFACING ON S.R. 99 FROM NEAR U.S. 31 (S.R. 6, NASHVILLE HIGHWAY) (L.M. 16.93) TO NEAR I-65 (L.M. 23.50).",
+   "let": "Dec 4, 2026",
+   "low": "Lincoln Paving, LLC",
+   "lowAmt": 2798413.15,
+   "bidders": [
+    [
+     "Lincoln Paving, LLC",
+     2798413.15
+    ],
+    [
+     "Rogers Group, Inc.",
+     2812999.0
+    ],
+    [
+     "Eubank Asphalt Paving & Sealing, LLC",
+     3117971.1
+    ],
+    [
+     "Jones Bros. Contractors, LLC",
+     3396456.23
+    ],
+    [
+     "Vulcan Construction Materials, LLC",
+     3399936.13
+    ],
+    [
+     "Volunteer Paving, LLC",
+     3476816.09
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263075",
+   "call": "035",
+   "tip": "STP/HSIP-106(52),60S106-F3-001,60S106-F8-001",
+   "county": "Maury",
+   "div": 3,
+   "desc": "THE RESURFACING ON S.R. 106 FROM THE MARSHALL COUNTY LINE (L.M. 0.00) TO THE WILLIAMSON COUNTY LINE (L.M. 7.14) (INCLUDING S.R. 99 FROM L.M. 28.81 TO L.M. 28.02).",
+   "let": "Dec 4, 2026",
+   "low": "Lincoln Paving, LLC",
+   "lowAmt": 2286318.96,
+   "bidders": [
+    [
+     "Lincoln Paving, LLC",
+     2286318.96
+    ],
+    [
+     "Rogers Group, Inc.",
+     2481999.0
+    ],
+    [
+     "Eubank Asphalt Paving & Sealing, LLC",
+     2658789.55
+    ],
+    [
+     "Volunteer Paving, LLC",
+     2939930.52
+    ],
+    [
+     "Jones Bros. Contractors, LLC",
+     2985216.15
+    ],
+    [
+     "Vulcan Construction Materials, LLC",
+     3189931.2
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN262076",
+   "call": "036",
+   "tip": "STP/HSIP-39(25),54S039-F3-009,54S039-F8-009",
+   "county": "Mcminn",
+   "div": 0,
+   "desc": "THE MICROSURFACING ON S.R. 39 FROM NEAR COUNTY ROAD 469 (L.M. 19.63) TO S.R. 310 (L.M. 22.52).",
+   "let": "Dec 4, 2026",
+   "low": "Asphalt Paving Systems, Inc.",
+   "lowAmt": 366027.06,
+   "bidders": [
+    [
+     "Asphalt Paving Systems, Inc.",
+     366027.06
+    ],
+    [
+     "Pavement Restorations, Inc.",
+     523539.15
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN262066",
+   "call": "037",
+   "tip": "STP/HSIP-68(68),54S068-F3-001,54S068-F8-001",
+   "county": "Mcminn",
+   "div": 0,
+   "desc": "THE RESURFACING ON S.R. 68 FROM THE MEIGS COUNTY LINE (L.M. 0.00) TO EAST OF COUNTY ROAD 286 (L.M. 2.00).",
+   "let": "Dec 4, 2026",
+   "low": "Rogers Group, Inc.",
+   "lowAmt": 850000.0,
+   "bidders": [
+    [
+     "Rogers Group, Inc.",
+     850000.0
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN262077",
+   "call": "038",
+   "tip": "STP-58(64),61S058-F8-005",
+   "county": "Meigs",
+   "div": 2,
+   "desc": "THE MICROSURFACING ON S.R. 58 FROM S.R. 68 (L.M. 26.92) TO NORTH OF TEN MILE ROAD (L.M. 31.26).",
+   "let": "Dec 4, 2026",
+   "low": "Asphalt Paving Systems, Inc.",
+   "lowAmt": 624019.54,
+   "bidders": [
+    [
+     "Asphalt Paving Systems, Inc.",
+     624019.54
+    ],
+    [
+     "Pavement Restorations, Inc.",
+     731491.96
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN261085",
+   "call": "039",
+   "tip": "62S033-S3-008",
+   "county": "Monroe",
+   "div": 1,
+   "desc": "THE GRADING, DRAINAGE, SIGNALS, AND PAVING ON U.S. 411 (S.R. 33) AT THE INTERSECTION OF NILES FERRY ROAD / CHURCH STREET (L.M. 14.83).",
+   "let": "Dec 4, 2026",
+   "low": "Advanced Grading Worx LLC",
+   "lowAmt": 3466314.05,
+   "bidders": [
+    [
+     "Advanced Grading Worx LLC",
+     3466314.05
+    ],
+    [
+     "Summers-Taylor, Inc.",
+     3490714.01
+    ],
+    [
+     "Southern Constructors, Inc.",
+     3771904.75
+    ],
+    [
+     "Charles Blalock & Sons, Inc.",
+     3966280.24
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN262078",
+   "call": "040",
+   "tip": "NH/HSIP-111(137),67S111-F3-005,67S111-F8-005",
+   "county": "Overton",
+   "div": 2,
+   "desc": "THE RESURFACING ON S.R. 111 FROM SOUTH OF OAK HILL ROAD (L.M. 4.70) TO NEAR S.R. 84 (L.M. 9.39).",
+   "let": "Dec 4, 2026",
+   "low": "Rogers Group, Inc.",
+   "lowAmt": 3265147.3,
+   "bidders": [
+    [
+     "Rogers Group, Inc.",
+     3265147.3
+    ],
+    [
+     "Vulcan Construction Materials, LLC",
+     3467332.0
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN262079",
+   "call": "041",
+   "tip": "NH-I-40-6(196),71I040-F8-015",
+   "county": "Putnam",
+   "div": 2,
+   "desc": "THE RESURFACING ON I-40 FROM FALLING WATER RIVER (L.M. 23.96) TO THE RAMP FROM U.S. 70N (S.R. 24) (L.M. 33.33).",
+   "let": "Dec 4, 2026",
+   "low": "Vulcan Construction Materials, LLC",
+   "lowAmt": 3114082.5,
+   "bidders": [
+    [
+     "Vulcan Construction Materials, LLC",
+     3114082.5
+    ],
+    [
+     "Rogers Group, Inc.",
+     3153431.62
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN262080",
+   "call": "042",
+   "tip": "STP/HSIP-30(101),72S030-F3-004,72S030-F8-004",
+   "county": "Rhea",
+   "div": 2,
+   "desc": "THE RESURFACING ON S.R. 30 FROM COTTONPORT ROAD (L.M. 13.09) TO THE MEIGS COUNTY LINE (L.M. 17.26).",
+   "let": "Dec 4, 2026",
+   "low": "Rogers Group, Inc.",
+   "lowAmt": 935000.0,
+   "bidders": [
+    [
+     "Rogers Group, Inc.",
+     935000.0
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN262081",
+   "call": "043",
+   "tip": "STP/HSIP-303(6),72S303-F3-002,72S303-F8-002",
+   "county": "Rhea",
+   "div": 2,
+   "desc": "THE RESURFACING ON S.R. 303 FROM U.S. 27 (S.R. 29) (L.M. 0.00) TO S.R. 30 (L.M. 5.73).",
+   "let": "Dec 4, 2026",
+   "low": "Rogers Group, Inc.",
+   "lowAmt": 1757000.0,
+   "bidders": [
+    [
+     "Rogers Group, Inc.",
+     1757000.0
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263077",
+   "call": "044",
+   "tip": "NH/HSIP-11(127),74S011-F3-004,74S011-F8-004",
+   "county": "Robertson",
+   "div": 3,
+   "desc": "THE RESURFACING ON U.S. 41 (S.R. 11) FROM NEAR GOSPEL STREET (L.M. 19.76) TO NEAR THE MONTGOMERY COUNTY LINE (L.M. 26.98).",
+   "let": "Dec 4, 2026",
+   "low": "Eubank Asphalt Paving & Sealing, LLC",
+   "lowAmt": 1442158.74,
+   "bidders": [
+    [
+     "Eubank Asphalt Paving & Sealing, LLC",
+     1442158.74
+    ],
+    [
+     "Vulcan Construction Materials, LLC",
+     1859783.85
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263080",
+   "call": "045",
+   "tip": "NH-I-24-1(144),75I024-F8-015",
+   "county": "Rutherford",
+   "div": 3,
+   "desc": "THE RESURFACING ON I-24 FROM NEAR THE CSX RAILROAD UNDERPASS (L.M. 18.90) TO NEAR EPPS MILL ROAD (L.M. 26.55).",
+   "let": "Dec 4, 2026",
+   "low": "Rogers Group, Inc.",
+   "lowAmt": 9247691.65,
+   "bidders": [
+    [
+     "Rogers Group, Inc.",
+     9247691.65
+    ],
+    [
+     "Three Rivers Construction, Inc.",
+     9770437.8
+    ],
+    [
+     "Vulcan Construction Materials, LLC",
+     10564001.56
+    ],
+    [
+     "C.W. Matthews Contracting Co., Inc.",
+     10909723.7
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263079",
+   "call": "046",
+   "tip": "NH/HSIP-96(78),75S096-F3-010,75S096-F8-008",
+   "county": "Rutherford",
+   "div": 3,
+   "desc": "THE RESURFACING ON S.R. 96 FROM NEAR SAINT ANDREWS DRIVE (L.M. 9.00) TO NEAR ORDWAY STREET (L.M. 11.24).",
+   "let": "Dec 4, 2026",
+   "low": "Three Rivers Construction, Inc.",
+   "lowAmt": 1262529.05,
+   "bidders": [
+    [
+     "Three Rivers Construction, Inc.",
+     1262529.05
+    ],
+    [
+     "Vulcan Construction Materials, LLC",
+     1368610.55
+    ],
+    [
+     "Rogers Group, Inc.",
+     1379797.0
+    ],
+    [
+     "C.W. Matthews Contracting Co., Inc.",
+     1497650.26
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263081",
+   "call": "047",
+   "tip": "NH/HSIP-96(79),75S096-F3-011,75S096-F8-009",
+   "county": "Rutherford",
+   "div": 3,
+   "desc": "THE RESURFACING ON S.R. 96 FROM THE WILLIAMSON COUNTY LINE (L.M. 0.00) TO NEAR VETERANS PARKWAY (L.M. 6.09).",
+   "let": "Dec 4, 2026",
+   "low": "Rogers Group, Inc.",
+   "lowAmt": 1345560.5,
+   "bidders": [
+    [
+     "Rogers Group, Inc.",
+     1345560.5
+    ],
+    [
+     "C.W. Matthews Contracting Co., Inc.",
+     1399250.7
+    ],
+    [
+     "Vulcan Construction Materials, LLC",
+     1487022.8
+    ],
+    [
+     "Eubank Asphalt Paving & Sealing, LLC",
+     1492550.28
+    ],
+    [
+     "Three Rivers Construction, Inc.",
+     1566733.6
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN264059",
+   "call": "048",
+   "tip": "NH-I-40-1(377),79I040-F8-020,79I040-M3-020",
+   "county": "Shelby",
+   "div": 4,
+   "desc": "THE RESURFACING ON I-40 FROM FLETCHER CREEK (L.M. 19.44) TO NEAR DAVIES PLANTATION ROAD (L.M. 22.84), INCLUDING BRIDGE EXPANSION JOINT REPAIR AND CONCRETE REPAIR.",
+   "let": "Dec 4, 2026",
+   "low": "Lehman-Roberts Company",
+   "lowAmt": 5712574.33,
+   "bidders": [
+    [
+     "Lehman-Roberts Company",
+     5712574.33
+    ],
+    [
+     "APAC-Tennessee, Inc.",
+     5924652.0
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN264073",
+   "call": "050",
+   "tip": "NH/HSIP-3(186),79S003-F3-005,79S003-F8-005,STP/HSIP-14(72),79S014-F3-",
+   "county": "Shelby",
+   "div": 4,
+   "desc": "010,79S014-F8-010,STP/HSIP-7900(71),79SVAR-F3-004,79SVAR-F8-004 THE RESURFACING ON VARIOUS STATE ROUTES IN MEMPHIS.",
+   "let": "Dec 4, 2026",
+   "low": "APAC-Tennessee, Inc.",
+   "lowAmt": 4054104.5,
+   "bidders": [
+    [
+     "APAC-Tennessee, Inc.",
+     4054104.5
+    ],
+    [
+     "Lehman-Roberts Company",
+     5529236.84
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN264065",
+   "call": "052",
+   "tip": "R4SVAR-M3-069",
+   "county": "Shelby",
+   "div": 4,
+   "desc": "THE DRAIN CLEANING ON VARIOUS STATE ROUTES.",
+   "let": "Dec 4, 2026",
+   "low": "Sweeping Corporation of America, LLC",
+   "lowAmt": 319950.0,
+   "bidders": [
+    [
+     "Sweeping Corporation of America, LLC",
+     319950.0
+    ],
+    [
+     "LoJac, LLC",
+     348192.0
+    ],
+    [
+     "Thomson & Thomson, Inc.",
+     776145.0
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263083",
+   "call": "053",
+   "tip": "CRP-25(68),80S025-F3-002",
+   "county": "Smith",
+   "div": 3,
+   "desc": "THE INSTALLATION OF SIGNALS ON S.R. 25 (DIXON SPRINGS HIGHWAY) AT THE INTERSECTION OF INDUSTRIAL DRIVE (L.M. 10.15) IN CARTHAGE.",
+   "let": "Dec 4, 2026",
+   "low": "S & W Contracting Company, LLC",
+   "lowAmt": 252874.6,
+   "bidders": [
+    [
+     "S & W Contracting Company, LLC",
+     252874.6
+    ],
+    [
+     "Stansell Electric Company, Inc.",
+     295783.0
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263082",
+   "call": "054",
+   "tip": "NH-I-40-5(159),80I040-F8-008",
+   "county": "Smith",
+   "div": 3,
+   "desc": "THE RESURFACING ON I-40 FROM NEAR S.R. 53 (L.M. 8.60) TO THE BRIDGE OVER THE CANEY FORK RIVER (L.M. 13.04).",
+   "let": "Dec 4, 2026",
+   "low": "Rogers Group, Inc.",
+   "lowAmt": 5476881.5,
+   "bidders": [
+    [
+     "Rogers Group, Inc.",
+     5476881.5
+    ],
+    [
+     "Vulcan Construction Materials, LLC",
+     5538601.75
+    ],
+    [
+     "Three Rivers Construction, Inc.",
+     5598134.6
+    ],
+    [
+     "Jones Bros. Contractors, LLC",
+     5916935.6
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263084",
+   "call": "055",
+   "tip": "NH/HSIP-52(116),83S052-F3-003,83S052-F8-003",
+   "county": "Sumner",
+   "div": 3,
+   "desc": "THE RESURFACING ON S.R. 52 FROM EAST OF RANCH ROAD (L.M. 7.50) TO WEST OF S.R. 259 (L.M. 12.01).",
+   "let": "Dec 4, 2026",
+   "low": "Rogers Group, Inc.",
+   "lowAmt": 1992896.89,
+   "bidders": [
+    [
+     "Rogers Group, Inc.",
+     1992896.89
+    ],
+    [
+     "Volunteer Paving, LLC",
+     2499999.99
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263085",
+   "call": "056",
+   "tip": "STP/HSIP-174(31),83S174-F3-004,83S174-F8-004,83S174-M3-004",
+   "county": "Sumner",
+   "div": 3,
+   "desc": "THE RESURFACING ON S.R. 174 FROM THE DAVIDSON COUNTY LINE (L.M. 0.00) TO BUCHANAN CIRCLE (L.M. 6.47), INCLUDING BRIDGE EXPANSION JOINT REPAIR AND THIN EPOXY OVERLAY.",
+   "let": "Dec 4, 2026",
+   "low": "Rogers Group, Inc.",
+   "lowAmt": 2975132.82,
+   "bidders": [
+    [
+     "Rogers Group, Inc.",
+     2975132.82
+    ],
+    [
+     "Volunteer Paving, LLC",
+     3963661.05
+    ],
+    [
+     "Jones Bros. Contractors, LLC",
+     4069721.22
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN261080",
+   "call": "057",
+   "tip": "NH/HSIP-81-1(145),90I081-F8-003",
+   "county": "Washington",
+   "div": 1,
+   "desc": "THE RESURFACING ON I-81 FROM THE GREENE COUNTY LINE (L.M. 0.00) TO THE SULLIVAN COUNTY LINE (L.M. 3.94).",
+   "let": "Dec 4, 2026",
+   "low": "Summers-Taylor, Inc.",
+   "lowAmt": 5940312.3,
+   "bidders": [
+    [
+     "Summers-Taylor, Inc.",
+     5940312.3
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263086",
+   "call": "058",
+   "tip": "STP-227(11),91S227-F8-003",
+   "county": "Wayne",
+   "div": 3,
+   "desc": "THE RESURFACING ON S.R. 227 FROM THE ALABAMA STATE LINE (L.M. 0.00) TO MAY BRANCH LOOP (L.M. 4.00).",
+   "let": "Dec 4, 2026",
+   "low": "Delta Contracting Company, LLC",
+   "lowAmt": 946307.2,
+   "bidders": [
+    [
+     "Delta Contracting Company, LLC",
+     946307.2
+    ],
+    [
+     "C.W. Matthews Contracting Co., Inc.",
+     1142967.6
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN264063",
+   "call": "059",
+   "tip": "HSIP-89(24),92S089-F3-002",
+   "county": "Weakley",
+   "div": 4,
+   "desc": "THE MISCELLANEOUS SAFETY IMPROVEMENTS INCLUDING RESURFACING ON S.R. 89 FROM NEAR MILL STREET (L.M. 8.91) TO NEAR OAK GROVE ROAD (L.M. 14.88).",
+   "let": "Dec 4, 2026",
+   "low": "Murray Paving, Inc.",
+   "lowAmt": 1723939.75,
+   "bidders": [
+    [
+     "Murray Paving, Inc.",
+     1723939.75
+    ],
+    [
+     "Ford Construction Company, LLC",
+     1768400.75
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263087",
+   "call": "060",
+   "tip": "NH/HSIP-10(98),95S010-F3-003,95S010-F8-003,95S010-M3-003",
+   "county": "Wilson",
+   "div": 3,
+   "desc": "THE RESURFACING ON U.S. 231 (S.R. 10) FROM NEAR CEDAR FOREST ROAD (L.M. 6.00) TO NEAR U.S. 70 (S.R. 24, WEST MAIN STREET) (L.M. 14.36), INCLUDING BRIDGE REPAIR WORK.",
+   "let": "Dec 4, 2026",
+   "low": "Three Rivers Construction, Inc.",
+   "lowAmt": 4925964.15,
+   "bidders": [
+    [
+     "Three Rivers Construction, Inc.",
+     4925964.15
+    ],
+    [
+     "Vulcan Construction Materials, LLC",
+     5167692.2
+    ],
+    [
+     "Jones Bros. Contractors, LLC",
+     5581912.25
+    ]
+   ],
+   "award": "awarded"
+  },
+  {
+   "id": "CN263078",
+   "call": "017",
+   "tip": "NH-I-098-3(37),R3IVAR-F8-012",
+   "county": "Dickson , Lawrence, Etc.",
+   "div": 3,
+   "desc": "",
+   "let": "Dec 4, 2026",
+   "low": "UNKNOWN",
+   "lowAmt": 0,
+   "bidders": [],
+   "award": "withdrawn",
+   "cls": "UNKNOWN",
+   "note": "in the Apparent Bid Results but not the Summary of Bids \u2014 TDOT omits rejected and pending calls from the Summary"
+  },
+  {
+   "id": "CN264072",
+   "call": "049",
+   "tip": "NH-I-40-1(380),79I040-F8-022",
+   "county": "Shelby",
+   "div": 4,
+   "desc": "",
+   "let": "Dec 4, 2026",
+   "low": "UNKNOWN",
+   "lowAmt": 0,
+   "bidders": [],
+   "award": "withdrawn",
+   "cls": "UNKNOWN",
+   "note": "in the Apparent Bid Results but not the Summary of Bids \u2014 TDOT omits rejected and pending calls from the Summary"
+  }
+ ],
+ "lighting": [
+  {
+   "id": "CN264076",
+   "tip": "STP-M-NH-I-40-1(372),57I040-F3-003",
+   "county": "Madison",
+   "div": 4,
+   "districtLabel": "Region 4",
+   "let": "Dec 4, 2026",
+   "low": "Delta Contracting Company, LLC",
+   "lowAmt": 15620779.82,
+   "bidders": 3,
+   "l2": 252594.0,
+   "product": 13944.0,
+   "split": {
+    "hardware": 13944.0,
+    "infrastructure": 217150.0,
+    "work": 21500.0,
+    "lump": 0.0
+   },
+   "nItems": 14,
+   "rng": [
+    252594.0,
+    374109.57
+   ],
+   "cls": "L2",
+   "desc": "THE GRADING, DRAINAGE, CONSTRUCTION OF A WELDED STEEL GIRDER BRIDGE, LIGHTING AND SIGNALS, ITS, AND PAVING ON I-40 AT CHRISTMASVILLE ROAD (EXIT 85) (L.M. 17.21 - L.M. 18.02).",
+   "share": 0.016,
+   "award": "awarded",
+   "reconciled": true,
+   "residual": 0.0,
+   "quantities": [],
+   "items": [
+    {
+     "line": "",
+     "code": "714-08.09",
+     "section": "714",
+     "desc": "LIGHT STANDARDS (45' M.H. WITH METAL FOUNDATION)",
+     "qty": 8.0,
+     "unit": "EACH",
+     "prices": {
+      "Delta Contracting Company, LLC": 10200.0,
+      "Jones Bros. Contractors, LLC": 11883.53,
+      "Ford Construction Company, LLC": 9685.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-08.27",
+     "section": "714",
+     "desc": "FOUNDATION FOR LIGHT STANDARDS - HIGH MAST (100' M.H.)",
+     "qty": 1.0,
+     "unit": "EACH",
+     "prices": {
+      "Delta Contracting Company, LLC": 15000.0,
+      "Jones Bros. Contractors, LLC": 19984.61,
+      "Ford Construction Company, LLC": 13100.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-08.29",
+     "section": "714",
+     "desc": "REMOVE & RELOCATE LIGHT STANDARD",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "Delta Contracting Company, LLC": 12000.0,
+      "Jones Bros. Contractors, LLC": 24575.0,
+      "Ford Construction Company, LLC": 42150.0
+     },
+     "sub": "work"
+    },
+    {
+     "line": "",
+     "code": "714-08.31",
+     "section": "714",
+     "desc": "REMOVAL OF FOUNDATION(ONLY) FOR LIGHT STANDARD",
+     "qty": 1.0,
+     "unit": "EACH",
+     "prices": {
+      "Delta Contracting Company, LLC": 2000.0,
+      "Jones Bros. Contractors, LLC": 3282.06,
+      "Ford Construction Company, LLC": 4195.0
+     },
+     "sub": "work"
+    },
+    {
+     "line": "",
+     "code": "714-09.11",
+     "section": "714",
+     "desc": "LUMINAIRES (210 WATT LED FOR OFFSET POLES)",
+     "qty": 8.0,
+     "unit": "EACH",
+     "prices": {
+      "Delta Contracting Company, LLC": 1743.0,
+      "Jones Bros. Contractors, LLC": 1615.63,
+      "Ford Construction Company, LLC": 2675.0
+     },
+     "sub": "luminaire"
+    },
+    {
+     "line": "",
+     "code": "714-03",
+     "section": "714",
+     "desc": "JACKED OR BORED CONDUIT",
+     "qty": 638.0,
+     "unit": "L.F.",
+     "prices": {
+      "Delta Contracting Company, LLC": 22.0,
+      "Jones Bros. Contractors, LLC": 47.44,
+      "Ford Construction Company, LLC": 37.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-03.01",
+     "section": "714",
+     "desc": "DIRECT BURIAL CONDUIT (2\" PVC, SCHEDULE 40)",
+     "qty": 3102.0,
+     "unit": "L.F.",
+     "prices": {
+      "Delta Contracting Company, LLC": 15.0,
+      "Jones Bros. Contractors, LLC": 16.38,
+      "Ford Construction Company, LLC": 9.6
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-05.04",
+     "section": "714",
+     "desc": "PULL BOXES (TYPE C)",
+     "qty": 12.0,
+     "unit": "EACH",
+     "prices": {
+      "Delta Contracting Company, LLC": 1800.0,
+      "Jones Bros. Contractors, LLC": 1405.81,
+      "Ford Construction Company, LLC": 889.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-06.05",
+     "section": "714",
+     "desc": "CABLE (1/C # 6 AWG)",
+     "qty": 7036.0,
+     "unit": "L.F.",
+     "prices": {
+      "Delta Contracting Company, LLC": 2.0,
+      "Jones Bros. Contractors, LLC": 3.14,
+      "Ford Construction Company, LLC": 2.8
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-06.07",
+     "section": "714",
+     "desc": "CABLE (1/C # 2 AWG)",
+     "qty": 2772.0,
+     "unit": "L.F.",
+     "prices": {
+      "Delta Contracting Company, LLC": 3.5,
+      "Jones Bros. Contractors, LLC": 5.04,
+      "Ford Construction Company, LLC": 5.4
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-06.08",
+     "section": "714",
+     "desc": "CABLE (1/C # 4/0 AWG)",
+     "qty": 611.0,
+     "unit": "L.F.",
+     "prices": {
+      "Delta Contracting Company, LLC": 10.0,
+      "Jones Bros. Contractors, LLC": 15.7,
+      "Ford Construction Company, LLC": 3.2
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-12.10",
+     "section": "714",
+     "desc": "RELOCATION OF CONTROL CENTER",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "Delta Contracting Company, LLC": 7500.0,
+      "Jones Bros. Contractors, LLC": 44912.5,
+      "Ford Construction Company, LLC": 9125.0
+     },
+     "sub": "work"
+    },
+    {
+     "line": "",
+     "code": "714-25.01",
+     "section": "714",
+     "desc": "ELECTRICAL CONNECTION (LCC F)",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "Delta Contracting Company, LLC": 4000.0,
+      "Jones Bros. Contractors, LLC": 12500.0,
+      "Ford Construction Company, LLC": 6875.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "",
+     "code": "714-25.02",
+     "section": "714",
+     "desc": "ELECTRICAL CONNECTION (PSA)",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "Delta Contracting Company, LLC": 4500.0,
+      "Jones Bros. Contractors, LLC": 17258.3,
+      "Ford Construction Company, LLC": 4595.0
+     },
+     "sub": "infrastructure"
+    }
+   ],
+   "splitHw": {
+    "luminaire": 13944.0,
+    "pole": 0.0,
+    "assembly": 0.0,
+    "control": 0.0
+   },
+   "lumN": 8.0,
+   "poleN": 0.0
+  }
+ ],
+ "shared": [
+  {
+   "id": "CN262901",
+   "tip": "STP-8(52),33021-3231-14",
+   "county": "Hamilton",
+   "div": 2,
+   "let": "Dec 4, 2026",
+   "low": "Wright Brothers Civil Construction, LLC",
+   "amount": 1340.0,
+   "what": "Section 714 conduit, cable, pull boxes, control centers or electrical connections with no lighting-specific 714 item beside it"
+  },
+  {
+   "id": "CN261085",
+   "tip": "62S033-S3-008",
+   "county": "Monroe",
+   "div": 1,
+   "let": "Dec 4, 2026",
+   "low": "Advanced Grading Worx LLC",
+   "amount": 2325.0,
+   "what": "Section 714 conduit, cable, pull boxes, control centers or electrical connections with no lighting-specific 714 item beside it"
+  }
+ ],
+ "awards": {
+  "001": {
+   "status": "awarded",
+   "contractor": "Wright Brothers Civil Construction, LLC",
+   "amt": 21976358.2,
+   "est": 20983218.5
+  },
+  "002": {
+   "status": "awarded",
+   "contractor": "Rogers Group, Inc.",
+   "amt": 1395000.0,
+   "est": 1328710.95
+  },
+  "003": {
+   "status": "awarded",
+   "contractor": "Rogers Group, Inc.",
+   "amt": 1062000.0,
+   "est": 1203615.75
+  },
+  "004": {
+   "status": "awarded",
+   "contractor": "Lojac, LLC",
+   "amt": 483900.0,
+   "est": 543150.0
+  },
+  "005": {
+   "status": "awarded",
+   "contractor": "Summers-Taylor, Inc.",
+   "amt": 2327281.8,
+   "est": 2296565.25
+  },
+  "006": {
+   "status": "awarded",
+   "contractor": "Wright Brothers Construction Company, Inc.",
+   "amt": 874047.0,
+   "est": 941954.45
+  },
+  "007": {
+   "status": "awarded",
+   "contractor": "C.W. Matthews Contracting Co., Inc.",
+   "amt": 1546575.35,
+   "est": 1840151.25
+  },
+  "008": {
+   "status": "awarded",
+   "contractor": "Delta Contracting Company, LLC",
+   "amt": 3453017.43,
+   "est": 4276995.0
+  },
+  "009": {
+   "status": "awarded",
+   "contractor": "Vulcan Construction Materials, LLC",
+   "amt": 1550173.5,
+   "est": 1463171.0
+  },
+  "010": {
+   "status": "awarded",
+   "contractor": "Newport Paving Company, Inc.",
+   "amt": 2179169.86,
+   "est": 2063062.6
+  },
+  "011": {
+   "status": "awarded",
+   "contractor": "Rogers Group, Inc.",
+   "amt": 4663024.0,
+   "est": 6189319.5
+  },
+  "012": {
+   "status": "awarded",
+   "contractor": "Rogers Group, Inc.",
+   "amt": 2283500.0,
+   "est": 2155293.5
+  },
+  "013": {
+   "status": "awarded",
+   "contractor": "Vulcan Construction Materials, LLC",
+   "amt": 5524109.85,
+   "est": 6053079.5
+  },
+  "014": {
+   "status": "awarded",
+   "contractor": "Rogers Group, Inc.",
+   "amt": 10481491.07,
+   "est": 11883026.75
+  },
+  "015": {
+   "status": "awarded",
+   "contractor": "Lojac, LLC",
+   "amt": 475300.0,
+   "est": 566750.0
+  },
+  "016": {
+   "status": "awarded",
+   "contractor": "Delta Contracting Company, LLC",
+   "amt": 5981311.91,
+   "est": 7059798.0
+  },
+  "017": {
+   "status": "withdrawn"
+  },
+  "018": {
+   "status": "awarded",
+   "contractor": "Ford Construction Company, LLC",
+   "amt": 9451655.6,
+   "est": 9266118.28
+  },
+  "019": {
+   "status": "awarded",
+   "contractor": "Apac-Atlantic, Inc.",
+   "amt": 6721710.25,
+   "est": 6209178.75
+  },
+  "020": {
+   "status": "awarded",
+   "contractor": "Wright Brothers Construction Company, Inc.",
+   "amt": 1627626.0,
+   "est": 1327664.5
+  },
+  "021": {
+   "status": "awarded",
+   "contractor": "Sweeping Corporation Of America, LLC",
+   "amt": 493375.0,
+   "est": 635750.0
+  },
+  "022": {
+   "status": "awarded",
+   "contractor": "W-L Construction & Paving, Inc.",
+   "amt": 9875410.5,
+   "est": 10562185.26
+  },
+  "023": {
+   "status": "awarded",
+   "contractor": "Delta Contracting Company, LLC",
+   "amt": 1564586.15,
+   "est": 1902691.0
+  },
+  "024": {
+   "status": "awarded",
+   "contractor": "Delta Contracting Company, LLC",
+   "amt": 7396183.62,
+   "est": 8940540.75
+  },
+  "025": {
+   "status": "awarded",
+   "contractor": "Delta Contracting Company, LLC",
+   "amt": 1897853.07,
+   "est": 1691821.25
+  },
+  "026": {
+   "status": "awarded",
+   "contractor": "Stansell Electric Company, Inc.",
+   "amt": 803757.2,
+   "est": 728721.5
+  },
+  "027": {
+   "status": "awarded",
+   "contractor": "Rogers Group, Inc.",
+   "amt": 1485000.0,
+   "est": 1388165.98
+  },
+  "028": {
+   "status": "awarded",
+   "contractor": "Adams Contracting, LLC",
+   "amt": 3994193.2,
+   "est": 3747925.1
+  },
+  "029": {
+   "status": "awarded",
+   "contractor": "Wade Electric Company, Inc.",
+   "amt": 1213170.0,
+   "est": 1200270.75
+  },
+  "030": {
+   "status": "awarded",
+   "contractor": "Rogers Group, Inc.",
+   "amt": 1843182.0,
+   "est": 2052587.0
+  },
+  "031": {
+   "status": "awarded",
+   "contractor": "Rogers Group, Inc.",
+   "amt": 2674072.4,
+   "est": 3227509.0
+  },
+  "032": {
+   "status": "awarded",
+   "contractor": "Asphalt Paving Systems, Inc.",
+   "amt": 1982732.27,
+   "est": 2070817.75
+  },
+  "033": {
+   "status": "awarded",
+   "contractor": "Delta Contracting Company, LLC",
+   "amt": 15620779.82,
+   "est": 18853611.63
+  },
+  "034": {
+   "status": "awarded",
+   "contractor": "Lincoln Paving, LLC",
+   "amt": 2798413.15,
+   "est": 3131599.05
+  },
+  "035": {
+   "status": "awarded",
+   "contractor": "Lincoln Paving, LLC",
+   "amt": 2286318.96,
+   "est": 2588208.0
+  },
+  "036": {
+   "status": "awarded",
+   "contractor": "Asphalt Paving Systems, Inc.",
+   "amt": 366027.06,
+   "est": 425659.0
+  },
+  "037": {
+   "status": "awarded",
+   "contractor": "Rogers Group, Inc.",
+   "amt": 850000.0,
+   "est": 840279.0
+  },
+  "038": {
+   "status": "awarded",
+   "contractor": "Asphalt Paving Systems, Inc.",
+   "amt": 624019.54,
+   "est": 745327.8
+  },
+  "039": {
+   "status": "awarded",
+   "contractor": "Advanced Grading Worx LLC",
+   "amt": 3466314.05,
+   "est": 3210986.5
+  },
+  "040": {
+   "status": "awarded",
+   "contractor": "Rogers Group, Inc.",
+   "amt": 3265147.3,
+   "est": 3518656.75
+  },
+  "041": {
+   "status": "awarded",
+   "contractor": "Vulcan Construction Materials, LLC",
+   "amt": 3114082.5,
+   "est": 3392788.9
+  },
+  "042": {
+   "status": "awarded",
+   "contractor": "Rogers Group, Inc.",
+   "amt": 935000.0,
+   "est": 832725.75
+  },
+  "043": {
+   "status": "awarded",
+   "contractor": "Rogers Group, Inc.",
+   "amt": 1757000.0,
+   "est": 1528991.5
+  },
+  "044": {
+   "status": "awarded",
+   "contractor": "Eubank Asphalt Paving & Sealing, LLC",
+   "amt": 1442158.74,
+   "est": 1701249.75
+  },
+  "045": {
+   "status": "awarded",
+   "contractor": "Rogers Group, Inc.",
+   "amt": 9247691.65,
+   "est": 10096142.0
+  },
+  "046": {
+   "status": "awarded",
+   "contractor": "Three Rivers Construction, Inc.",
+   "amt": 1262529.05,
+   "est": 1375138.25
+  },
+  "047": {
+   "status": "awarded",
+   "contractor": "Rogers Group, Inc.",
+   "amt": 1345560.5,
+   "est": 1522653.5
+  },
+  "048": {
+   "status": "awarded",
+   "contractor": "Lehman-Roberts Company",
+   "amt": 5712574.33,
+   "est": 5265545.5
+  },
+  "049": {
+   "status": "withdrawn"
+  },
+  "050": {
+   "status": "awarded",
+   "contractor": "Apac-Tennessee, Inc.",
+   "amt": 4054104.5,
+   "est": 3390276.5
+  },
+  "052": {
+   "status": "awarded",
+   "contractor": "Sweeping Corporation Of America, LLC",
+   "amt": 319950.0,
+   "est": 376729.0
+  },
+  "053": {
+   "status": "awarded",
+   "contractor": "S & W Contracting Company, LLC",
+   "amt": 252874.6,
+   "est": 251778.0
+  },
+  "054": {
+   "status": "awarded",
+   "contractor": "Rogers Group, Inc.",
+   "amt": 5476881.5,
+   "est": 5881476.4
+  },
+  "055": {
+   "status": "awarded",
+   "contractor": "Rogers Group, Inc.",
+   "amt": 1992896.89,
+   "est": 2125807.0
+  },
+  "056": {
+   "status": "awarded",
+   "contractor": "Rogers Group, Inc.",
+   "amt": 2975132.82,
+   "est": 3228945.5
+  },
+  "057": {
+   "status": "awarded",
+   "contractor": "Summers-Taylor, Inc.",
+   "amt": 5940312.3,
+   "est": 5336064.0
+  },
+  "058": {
+   "status": "awarded",
+   "contractor": "Delta Contracting Company, LLC",
+   "amt": 946307.2,
+   "est": 902169.75
+  },
+  "059": {
+   "status": "awarded",
+   "contractor": "Murray Paving, Inc.",
+   "amt": 1723939.75,
+   "est": 2016182.0
+  },
+  "060": {
+   "status": "awarded",
+   "contractor": "Three Rivers Construction, Inc.",
+   "amt": 4925964.15,
+   "est": 5037227.65
+  }
+ }
+}
