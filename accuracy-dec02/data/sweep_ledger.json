@@ -23,17 +23,17 @@
  ],
  "documents": {
   "AL": {
-   "swept": "13 Tabulations of Bids, Jul 25, 2025 to Aug 28, 2026, 246 contracts",
+   "swept": "14 Tabulations of Bids, Jul 25, 2025 to Sep 25, 2026, 263 contracts (the Sep 25, 2026 tabulation read with the same rule on Dec 22, 2026)",
    "families": [
     {
      "fam": "519A",
-     "lines": 2,
+     "lines": 3,
      "ruling": "out",
      "reason": "Section 519 bridge item: navigation lights for river traffic, bid as a lump sum; not roadway lighting."
     },
     {
      "fam": "730N",
-     "lines": 19,
+     "lines": 23,
      "ruling": "out",
      "reason": "Section 730 traffic-signal item: the luminaire extension on a signal pole. It holds a light the contract does not buy."
     },
@@ -45,37 +45,37 @@
     },
     {
      "fam": "750A",
-     "lines": 9,
+     "lines": 10,
      "ruling": "in"
     },
     {
      "fam": "750B",
-     "lines": 21,
+     "lines": 25,
      "ruling": "in"
     },
     {
      "fam": "750C",
-     "lines": 15,
+     "lines": 18,
      "ruling": "in"
     },
     {
      "fam": "750D",
-     "lines": 13,
-     "ruling": "in"
-    },
-    {
-     "fam": "750E",
-     "lines": 17,
-     "ruling": "in"
-    },
-    {
-     "fam": "750F",
      "lines": 19,
      "ruling": "in"
     },
     {
+     "fam": "750E",
+     "lines": 26,
+     "ruling": "in"
+    },
+    {
+     "fam": "750F",
+     "lines": 26,
+     "ruling": "in"
+    },
+    {
      "fam": "750G",
-     "lines": 20,
+     "lines": 23,
      "ruling": "in"
     },
     {
@@ -85,7 +85,7 @@
     },
     {
      "fam": "750I",
-     "lines": 10,
+     "lines": 11,
      "ruling": "in"
     },
     {
@@ -95,37 +95,37 @@
     },
     {
      "fam": "750Z",
-     "lines": 2,
+     "lines": 3,
      "ruling": "in"
     },
     {
      "fam": "751D",
-     "lines": 2,
+     "lines": 3,
      "ruling": "in"
     },
     {
      "fam": "751G",
-     "lines": 1,
-     "ruling": "in"
-    },
-    {
-     "fam": "751I",
-     "lines": 1,
-     "ruling": "in"
-    },
-    {
-     "fam": "751J",
-     "lines": 8,
-     "ruling": "in"
-    },
-    {
-     "fam": "751K",
      "lines": 2,
      "ruling": "in"
     },
     {
+     "fam": "751I",
+     "lines": 2,
+     "ruling": "in"
+    },
+    {
+     "fam": "751J",
+     "lines": 11,
+     "ruling": "in"
+    },
+    {
+     "fam": "751K",
+     "lines": 3,
+     "ruling": "in"
+    },
+    {
      "fam": "751L",
-     "lines": 14,
+     "lines": 19,
      "ruling": "in"
     },
     {
@@ -140,8 +140,8 @@
     },
     {
      "fam": "756A",
-     "lines": 35,
-     "counted": 18,
+     "lines": 42,
+     "counted": 22,
      "ruling": "in beside a 750 or 751 item, otherwise listed as shared"
     }
    ]

@@ -34,3 +34,5 @@ Y['callout'] = Y['callout'].replace(" TDOT builds interstate lighting where", " 
 assert 'Lamar Avenue' in Y['callout']
 tpl = replace_blob(tpl, 'TN_YEAR', Y); tpl = replace_blob(tpl, 'TN_LETS', LS); save_tpl(tpl)
 print('TN', len(Y['lettings']), Y['contracts'], Y['contractsRead'], Y['lowBids'], len(Y['lighting']), round(sum(c['l2'] for c in Y['lighting']), 2), 'sources from', n0)
+# After the merge: every Dec 4 and Dec 11 row carries the parser's reconciliation flag (true for the 58 calls in the
+# Summary of Bids, null for the two withdrawn calls), as the earlier lettings' rows do.

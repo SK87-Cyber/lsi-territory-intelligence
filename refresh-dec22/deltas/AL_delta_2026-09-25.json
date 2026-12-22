@@ -527,22 +527,22 @@
    "low": "SCOTT BRIDGE COMPANY, INC.",
    "lowAmt": 166914743.19,
    "bidders": 3,
-   "l2": 2463142.39,
+   "l2": 2901168.29,
    "product": 1212613.79,
    "split": {
     "hardware": 1212613.79,
-    "infrastructure": 867998.18,
+    "infrastructure": 1306024.08,
     "work": 180403.95,
     "lump": 202126.47
    },
    "nItems": 363,
    "rng": [
-    2463142.39,
-    2728657.0
+    2901168.29,
+    3314577.0
    ],
    "cls": "L2",
    "desc": "BRIDGE REPLACEMENT AND APPROACHES (GRADING, DRAINAGE, PAVEMENT, INTELLIGENT TRAFFIC SYSTEMS (ITS), SIGNALS, AND STRIPE) ON SR-6 (US-82) (WOOLSEY FINNELL BRIDGE) OVER THE BLACK WARRIOR RIVER IN TUSCALOOSA",
-   "share": 0.015,
+   "share": 0.017,
    "award": "awarded",
    "reconciled": true,
    "residual": 0.0,
@@ -927,6 +927,48 @@
       "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 4450.0
      },
      "sub": "work"
+    },
+    {
+     "line": "3580",
+     "code": "756A026",
+     "section": "756",
+     "desc": "3\" Electrical Conduit, 2 Lines, Type 5 Installation",
+     "qty": 1530.0,
+     "unit": "LF",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 64.42,
+      "JONES BROS. CONTRACTORS, LLC": 56.25,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 87.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "3590",
+     "code": "756A028",
+     "section": "756",
+     "desc": "6\" Electrical Conduit, 1 Line, Type 5 Installation",
+     "qty": 2730.0,
+     "unit": "LF",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 89.21,
+      "JONES BROS. CONTRACTORS, LLC": 54.69,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 92.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "3600",
+     "code": "756A042",
+     "section": "756",
+     "desc": "6 Inch Electrical Conduit, 2 Lines, Type 5 Installation",
+     "qty": 1090.0,
+     "unit": "LF",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 88.0,
+      "JONES BROS. CONTRACTORS, LLC": 79.39,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 185.0
+     },
+     "sub": "infrastructure"
     }
    ],
    "splitHw": {
@@ -948,22 +990,22 @@
    "low": "GILLESPIE CONSTRUCTION, LLC",
    "lowAmt": 1805856.65,
    "bidders": 2,
-   "l2": 360908.46,
+   "l2": 363218.46,
    "product": 0.0,
    "split": {
     "hardware": 0.0,
-    "infrastructure": 360908.46,
+    "infrastructure": 363218.46,
     "work": 0.0,
     "lump": 0.0
    },
    "nItems": 63,
    "rng": [
-    360908.46,
-    403934.08
+    363218.46,
+    406519.36
    ],
    "cls": "L2",
    "desc": "ADA UPGRADES AND IMPROVEMENTS ON THE BUCK CREEK MUTIL-USE TRAIL FROM A POINT NEAR THE YMCA TO A POINT NEAR BUCK CREEK PARK IN ALABASTER",
-   "share": 0.2,
+   "share": 0.201,
    "award": "awarded",
    "reconciled": true,
    "residual": 0.0,
@@ -1111,6 +1153,19 @@
      "prices": {
       "GILLESPIE CONSTRUCTION, LLC": 3.74,
       "MCELHENNEY CONSTRUCTION CO., LLC": 4.19
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0630",
+     "code": "756A001",
+     "section": "756",
+     "desc": "3\" Electrical Conduit, 1 Line, Type 1 Installation ( ) indicates item is bid as Lump Sum",
+     "qty": 24.0,
+     "unit": "LF",
+     "prices": {
+      "GILLESPIE CONSTRUCTION, LLC": 96.25,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 107.72
      },
      "sub": "infrastructure"
     }
