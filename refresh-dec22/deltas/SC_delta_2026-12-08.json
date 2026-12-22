@@ -1,0 +1,233 @@
+{
+ "letting": {
+  "id": "L261208",
+  "date": "Dec 8, 2026",
+  "iso": "2026-12-08",
+  "n": 6,
+  "low": 83331025.82,
+  "bids": 29,
+  "awarded": 0,
+  "awardArtifact": false,
+  "tc": null,
+  "ac": null,
+  "read": 0,
+  "lr": true,
+  "ubt": false
+ },
+ "all": [
+  {
+   "id": "5177470",
+   "call": "010",
+   "tip": "5177470",
+   "county": "Lexington, Richland",
+   "div": 1,
+   "desc": "Carolina Crossroads Phase 3A - Frontage Roads and Utilities",
+   "let": "Dec 8, 2026",
+   "low": "EAGLE CONSTRUCTION COMPANY",
+   "lowAmt": 55068648.66,
+   "bidders": [
+    [
+     "EAGLE CONSTRUCTION COMPANY",
+     55068648.66
+    ],
+    [
+     "C.R. JACKSON, INC.",
+     57945058.12
+    ],
+    [
+     "UNITED-BLYTHE JOINT VENTURE",
+     59976880.76
+    ],
+    [
+     "REEVES CONSTRUCTION COMPANY",
+     66459867.98
+    ]
+   ],
+   "cls": "UNKNOWN",
+   "award": "apparent",
+   "reconciled": null
+  },
+  {
+   "id": "1276610",
+   "call": "020",
+   "tip": "1276610",
+   "county": "Chester",
+   "div": 4,
+   "desc": "S-73 (Great Falls Hwy.) Roadway Departure Mitigation",
+   "let": "Dec 8, 2026",
+   "low": "LCI-LINEBERGER CONSTRUCTION, INC.",
+   "lowAmt": 9699094.69,
+   "bidders": [
+    [
+     "LCI-LINEBERGER CONSTRUCTION, INC.",
+     9699094.69
+    ],
+    [
+     "BLYTHE BROTHERS ASPHALT CO., LLC",
+     10951989.56
+    ],
+    [
+     "PALMETTO CORP. OF CONWAY",
+     10986183.56
+    ],
+    [
+     "KING ASPHALT, INC.",
+     15581354.72
+    ]
+   ],
+   "cls": "UNKNOWN",
+   "award": "apparent",
+   "reconciled": null
+  },
+  {
+   "id": "1378610",
+   "call": "030",
+   "tip": "1378610",
+   "county": "Chesterfield",
+   "div": 4,
+   "desc": "Sidewalk along SC HWY 102 Turnage and Cranford St, FPA 13-25",
+   "let": "Dec 8, 2026",
+   "low": "PALMETTO CORP. OF CONWAY",
+   "lowAmt": 377112.09,
+   "bidders": [
+    [
+     "PALMETTO CORP. OF CONWAY",
+     377112.09
+    ],
+    [
+     "BENTON CONCRETE & UTILITIES, LLC",
+     378168.3
+    ],
+    [
+     "FIRST CONSTRUCTION MANAGEME N",
+     394078.3
+    ]
+   ],
+   "cls": "UNKNOWN",
+   "award": "apparent",
+   "reconciled": null
+  },
+  {
+   "id": "2866370",
+   "call": "040",
+   "tip": "2866370",
+   "county": "Kershaw",
+   "div": 1,
+   "desc": "Improvements to Black River Road (S-12)",
+   "let": "Dec 8, 2026",
+   "low": "TRUEROCK CONSTRUCTION, LLC",
+   "lowAmt": 11075744.99,
+   "bidders": [
+    [
+     "TRUEROCK CONSTRUCTION, LLC",
+     11075744.99
+    ],
+    [
+     "C.R. JACKSON, INC.",
+     11767291.63
+    ],
+    [
+     "UNIVERSAL CIVIL CONSTRUCTION, N",
+     12393453.51
+    ],
+    [
+     "EAGLE CONSTRUCTION COMPANY",
+     12475320.18
+    ],
+    [
+     "LCI-LINEBERGER CONSTRUCTION, INC.",
+     12844894.02
+    ],
+    [
+     "PALMETTO CORP. OF CONWAY",
+     13609855.67
+    ],
+    [
+     "R.E. GOODSON CONSTRUCTION CO., INC.",
+     15194644.9
+    ]
+   ],
+   "cls": "UNKNOWN",
+   "award": "apparent",
+   "reconciled": null
+  },
+  {
+   "id": "4676390",
+   "call": "050",
+   "tip": "4676390",
+   "county": "York",
+   "div": 4,
+   "desc": "S-46-1474 Smith Road BRO Morris Branch (Closed)",
+   "let": "Dec 8, 2026",
+   "low": "MOUNTAIN CREEK CONTRACTORS, N",
+   "lowAmt": 1792705.89,
+   "bidders": [
+    [
+     "MOUNTAIN CREEK CONTRACTORS, N",
+     1792705.89
+    ],
+    [
+     "CRESCENT INDUSTRIES, LLC",
+     1826780.25
+    ],
+    [
+     "UNITED INFRASTRUCTURE GROUP, N PREQ",
+     1978046.59
+    ],
+    [
+     "DANE CONSTRUCTION, LLC",
+     2068847.74
+    ],
+    [
+     "KEMP SIGMON CONSTRUCTION CO., INC.",
+     2069203.83
+    ],
+    [
+     "REEVES CONSTRUCTION COMPANY",
+     2114749.39
+    ],
+    [
+     "LOUIS-COMPANY, LLC",
+     2187769.13
+    ],
+    [
+     "EAGLE CONSTRUCTION COMPANY",
+     2215806.5
+    ],
+    [
+     "COOGLER CONSTRUCTION, INC.",
+     2251996.94
+    ]
+   ],
+   "cls": "UNKNOWN",
+   "award": "apparent",
+   "reconciled": null
+  },
+  {
+   "id": "5277510",
+   "call": "060",
+   "tip": "5277510",
+   "county": "Greenwood, Laurens",
+   "div": 2,
+   "desc": "US 221 Rural Road Safety Improvements",
+   "let": "Dec 8, 2026",
+   "low": "PALMETTO CORP. OF CONWAY",
+   "lowAmt": 5317719.5,
+   "bidders": [
+    [
+     "PALMETTO CORP. OF CONWAY",
+     5317719.5
+    ],
+    [
+     "SATTERFIELD CONSTRUCTION COM N",
+     5385740.36
+    ]
+   ],
+   "cls": "UNKNOWN",
+   "award": "apparent",
+   "reconciled": null
+  }
+ ],
+ "lighting": [],
+ "shared": []
+}

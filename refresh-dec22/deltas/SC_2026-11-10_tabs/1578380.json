@@ -1,0 +1,1509 @@
+[
+ {
+  "call": "050",
+  "cid": "1578380",
+  "county_raw": "Colleton",
+  "desc": "",
+  "tip": "",
+  "let": "November 10, 2026",
+  "ranking": [
+   {
+    "name": "BANKS CONSTRUCTION COMPANY",
+    "total": 1095941572
+   },
+   {
+    "name": "BLYTHE CONSTRUCTION, INC.",
+    "total": 1289976920
+   },
+   {
+    "name": "C.R. JACKSON, INC.",
+    "total": 1324099071
+   }
+  ],
+  "items": [
+   {
+    "line": "0010",
+    "code": "1031000",
+    "desc": "MOBILIZATION",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 30500000,
+      "ext": 30500000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 64000000,
+      "ext": 64000000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 66100000,
+      "ext": 66100000
+     }
+    }
+   },
+   {
+    "line": "0020",
+    "code": "1032010",
+    "desc": "BONDS AND INSURANCE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 4170000,
+      "ext": 4170000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 8000000,
+      "ext": 8000000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 39700000,
+      "ext": 39700000
+     }
+    }
+   },
+   {
+    "line": "0030",
+    "code": "1050800",
+    "desc": "CONSTRUCTION STAKES, LINES & GRADES",
+    "qty": 10.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 550000,
+      "ext": 5500000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 520000,
+      "ext": 5200000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1000000,
+      "ext": 10000000
+     }
+    }
+   },
+   {
+    "line": "0040",
+    "code": "2023000",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING PAVEMENT",
+    "qty": 453.334,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 5500,
+      "ext": 2493337
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 3710,
+      "ext": 1681869
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 4800,
+      "ext": 2176003
+     }
+    }
+   },
+   {
+    "line": "0050",
+    "code": "2024100",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING CURB",
+    "qty": 550.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 4500,
+      "ext": 2475000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 2125,
+      "ext": 1168750
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1600,
+      "ext": 880000
+     }
+    }
+   },
+   {
+    "line": "0060",
+    "code": "2031000",
+    "desc": "UNCLASSIFIED EXCAVATION",
+    "qty": 930.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 3500,
+      "ext": 3255000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 2150,
+      "ext": 1999500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 2200,
+      "ext": 2046000
+     }
+    }
+   },
+   {
+    "line": "0070",
+    "code": "2033000",
+    "desc": "BORROW EXCAVATION",
+    "qty": 6143.6,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 5800,
+      "ext": 35632880
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 5165,
+      "ext": 31731694
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 5500,
+      "ext": 33789800
+     }
+    }
+   },
+   {
+    "line": "0080",
+    "code": "3059001",
+    "desc": "ADDITIONAL ROCK FOR FULL DEPTH RECLAMATION",
+    "qty": 2325.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 8500,
+      "ext": 19762500
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 11315,
+      "ext": 26307375
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 9400,
+      "ext": 21855000
+     }
+    }
+   },
+   {
+    "line": "0090",
+    "code": "3059900",
+    "desc": "MAINTENANCE STONE",
+    "qty": 87.164,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 15000,
+      "ext": 1307460
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 8700,
+      "ext": 758327
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 21000,
+      "ext": 1830444
+     }
+    }
+   },
+   {
+    "line": "0100",
+    "code": "3063232",
+    "desc": "CEMENT MODIFIED RECYCLED BASE (10\" UNIF)-CURING METHOD B",
+    "qty": 59558.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 850,
+      "ext": 50624300
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1010,
+      "ext": 60153580
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 740,
+      "ext": 44072920
+     }
+    }
+   },
+   {
+    "line": "0110",
+    "code": "3063242",
+    "desc": "CEMENT MODIFIED RECYCLED BASE (12\" UNIF)-CURING METHOD B",
+    "qty": 80983.46,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 860,
+      "ext": 69645776
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1025,
+      "ext": 83008047
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 755,
+      "ext": 61142512
+     }
+    }
+   },
+   {
+    "line": "0120",
+    "code": "3064000",
+    "desc": "PORTLAND CEMENT FOR CEMENT MODIFIED RECYCLED BASE COURSE",
+    "qty": 5183.33,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 21200,
+      "ext": 109886596
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 22500,
+      "ext": 116624925
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 22000,
+      "ext": 114033260
+     }
+    }
+   },
+   {
+    "line": "0130",
+    "code": "4011004",
+    "desc": "LIQUID ASPHALT BINDER PG64-22",
+    "qty": 2229.05,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 70000,
+      "ext": 156033500
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 89500,
+      "ext": 199499975
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 80000,
+      "ext": 178324000
+     }
+    }
+   },
+   {
+    "line": "0140",
+    "code": "4012060",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 6\" UNIF.",
+    "qty": 235.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 7000,
+      "ext": 1645000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 10650,
+      "ext": 2502750
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 9000,
+      "ext": 2115000
+     }
+    }
+   },
+   {
+    "line": "0150",
+    "code": "4012080",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 8\" UNIF",
+    "qty": 8481.4,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 7000,
+      "ext": 59369800
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 8600,
+      "ext": 72940040
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 9500,
+      "ext": 80573300
+     }
+    }
+   },
+   {
+    "line": "0160",
+    "code": "4013115",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT 1.5\"",
+    "qty": 4461.98,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 250,
+      "ext": 1115495
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 460,
+      "ext": 2052511
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 225,
+      "ext": 1003946
+     }
+    }
+   },
+   {
+    "line": "0170",
+    "code": "4013117",
+    "desc": "MILLING EXISTING ASPHALT",
+    "qty": 238216.137,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 150,
+      "ext": 35732421
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 300,
+      "ext": 71464841
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 265,
+      "ext": 63127276
+     }
+    }
+   },
+   {
+    "line": "0180",
+    "code": "4013990",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT (VARIABLE)",
+    "qty": 2075.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 600,
+      "ext": 1245000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 875,
+      "ext": 1815625
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1250,
+      "ext": 2593750
+     }
+    }
+   },
+   {
+    "line": "0190",
+    "code": "4040320",
+    "desc": "ASPHALT SURFACE COURSE TYPE B",
+    "qty": 37813.805,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 9000,
+      "ext": 340324245
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 9200,
+      "ext": 347887006
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 10500,
+      "ext": 397044953
+     }
+    }
+   },
+   {
+    "line": "0200",
+    "code": "4040340",
+    "desc": "ASPHALT SURFACE COURSE TYPE C",
+    "qty": 1042.668,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 10500,
+      "ext": 10948014
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 11700,
+      "ext": 12199216
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 11500,
+      "ext": 11990682
+     }
+    }
+   },
+   {
+    "line": "0210",
+    "code": "4040360",
+    "desc": "ASPHALT SURFACE COURSE TYPE E",
+    "qty": 8.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 30000,
+      "ext": 240000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 125000,
+      "ext": 1000000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 50000,
+      "ext": 400000
+     }
+    }
+   },
+   {
+    "line": "0220",
+    "code": "4047220",
+    "desc": "DRIVEWAY PAVING-SURFACE TYPE C",
+    "qty": 1333.75,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 20000,
+      "ext": 26675000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 15135,
+      "ext": 20186306
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 18000,
+      "ext": 24007500
+     }
+    }
+   },
+   {
+    "line": "0230",
+    "code": "4060010",
+    "desc": "ASPHALT SURFACE TREAT (SINGLE TREATMENT)",
+    "qty": 132914.8,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 270,
+      "ext": 35886996
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 330,
+      "ext": 43861884
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 360,
+      "ext": 47849328
+     }
+    }
+   },
+   {
+    "line": "0240",
+    "code": "6011000",
+    "desc": "TRAFFIC CONTROL",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 42500000,
+      "ext": 42500000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 46987587,
+      "ext": 46987587
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 66200000,
+      "ext": 66200000
+     }
+    }
+   },
+   {
+    "line": "0250",
+    "code": "6051120",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (GROUND MOUNTED)",
+    "qty": 3099.437,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 600,
+      "ext": 1859662
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 670,
+      "ext": 2076623
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 600,
+      "ext": 1859662
+     }
+    }
+   },
+   {
+    "line": "0260",
+    "code": "6240005",
+    "desc": "4\" WHITE BROKEN LINES -(GAPS EXCLUDED)-FAST DRY PAINT",
+    "qty": 41124.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 12,
+      "ext": 493488
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 15,
+      "ext": 616860
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 12,
+      "ext": 493488
+     }
+    }
+   },
+   {
+    "line": "0270",
+    "code": "6240010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES)-FAST DRY PAINT",
+    "qty": 393288.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 11,
+      "ext": 4326168
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 15,
+      "ext": 5899320
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 11,
+      "ext": 4326168
+     }
+    }
+   },
+   {
+    "line": "0280",
+    "code": "6240012",
+    "desc": "6\" WHITE SOLID LINES (PVT. EDGE LINES)-FAST DRY PAINT",
+    "qty": 67482.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 16,
+      "ext": 1079712
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 20,
+      "ext": 1349640
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 16,
+      "ext": 1079712
+     }
+    }
+   },
+   {
+    "line": "0290",
+    "code": "6240015",
+    "desc": "8\"WHITE SOLID LINES (CROSSWALK& CHANNELIZATION)FAST DRY PAINT",
+    "qty": 1185.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 25,
+      "ext": 29625
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 25,
+      "ext": 29625
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1,
+      "ext": 1185
+     }
+    }
+   },
+   {
+    "line": "0300",
+    "code": "6240025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAGONAL LINES)-FAST DRY PAINT",
+    "qty": 1038.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 200,
+      "ext": 207600
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 50,
+      "ext": 51900
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 200,
+      "ext": 207600
+     }
+    }
+   },
+   {
+    "line": "0310",
+    "code": "6240030",
+    "desc": "WHITE SINGLE ARROW (LEFT, STRAIGHT, RIGHT)-FAST DRY PAINT",
+    "qty": 24.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 3000,
+      "ext": 72000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1060,
+      "ext": 25440
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 3000,
+      "ext": 72000
+     }
+    }
+   },
+   {
+    "line": "0320",
+    "code": "6240035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\"- FAST DRY PAINT",
+    "qty": 24.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 3000,
+      "ext": 72000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1060,
+      "ext": 25440
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 3000,
+      "ext": 72000
+     }
+    }
+   },
+   {
+    "line": "0330",
+    "code": "6240043",
+    "desc": "WHITE LANE DROP ARROW (LEFT OR RIGHT)-FAST DRY PAINT",
+    "qty": 6.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 3000,
+      "ext": 18000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 2650,
+      "ext": 15900
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1,
+      "ext": 6
+     }
+    }
+   },
+   {
+    "line": "0340",
+    "code": "6240105",
+    "desc": "4\" YELLOW BROKEN LINES(GAPS EXC) - FAST DRY PAINT",
+    "qty": 9852.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 12,
+      "ext": 118224
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 15,
+      "ext": 147780
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 12,
+      "ext": 118224
+     }
+    }
+   },
+   {
+    "line": "0350",
+    "code": "6240107",
+    "desc": "6\" YELLOW BROKEN LINES(GAPS EXC) - FAST DRY PAINT",
+    "qty": 5970.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 17,
+      "ext": 101490
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 20,
+      "ext": 119400
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 17,
+      "ext": 101490
+     }
+    }
+   },
+   {
+    "line": "0360",
+    "code": "6240110",
+    "desc": "4\"YELLOW SOLID LINE(PVT.EDGE&NO PASSING ZONE)-FAST DRY PAINT",
+    "qty": 348048.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 12,
+      "ext": 4176576
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 15,
+      "ext": 5220720
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 12,
+      "ext": 4176576
+     }
+    }
+   },
+   {
+    "line": "0370",
+    "code": "6240111",
+    "desc": "6\"YELLOW SOLID LINE(PVT.EDGE&NO PASSING ZONE)-FAST DRY PAINT",
+    "qty": 31683.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 16,
+      "ext": 506928
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 20,
+      "ext": 633660
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 16,
+      "ext": 506928
+     }
+    }
+   },
+   {
+    "line": "0380",
+    "code": "6240112",
+    "desc": "6\" YELLOW SOLID LINE ON CURB/MEDIAN - FAST DRY PAINT",
+    "qty": 128.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 300,
+      "ext": 38400
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 105,
+      "ext": 13440
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 300,
+      "ext": 38400
+     }
+    }
+   },
+   {
+    "line": "0390",
+    "code": "6251005",
+    "desc": "4\" WHITE BROKEN LINES(GAPS EXCL.)PERM.PVMT.MARKING",
+    "qty": 13958.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 50,
+      "ext": 697900
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 50,
+      "ext": 697900
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 50,
+      "ext": 697900
+     }
+    }
+   },
+   {
+    "line": "0400",
+    "code": "6251010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES) PERM.PVMT.MARKING",
+    "qty": 131948.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 48,
+      "ext": 6333504
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 50,
+      "ext": 6597400
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 48,
+      "ext": 6333504
+     }
+    }
+   },
+   {
+    "line": "0410",
+    "code": "6251012",
+    "desc": "6\" WHITE SOLID LINES (PVT. EDGE LINES) PERM.PVMT.MARKING",
+    "qty": 22494.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 75,
+      "ext": 1687050
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 75,
+      "ext": 1687050
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 75,
+      "ext": 1687050
+     }
+    }
+   },
+   {
+    "line": "0420",
+    "code": "6251015",
+    "desc": "8\" WHITE SOLID LINES PERM.PVMT.MARKINGS",
+    "qty": 395.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 500,
+      "ext": 197500
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 320,
+      "ext": 126400
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 500,
+      "ext": 197500
+     }
+    }
+   },
+   {
+    "line": "0430",
+    "code": "6251025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAG LINES)- PERM.PVMT.MARKING",
+    "qty": 375.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 1200,
+      "ext": 450000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1060,
+      "ext": 397500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1200,
+      "ext": 450000
+     }
+    }
+   },
+   {
+    "line": "0440",
+    "code": "6251030",
+    "desc": "WHITE SINGLE ARROWS (LT, STRGHT, RT) PERM.PVMT.MARKING",
+    "qty": 8.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 12500,
+      "ext": 100000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 6900,
+      "ext": 55200
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 12500,
+      "ext": 100000
+     }
+    }
+   },
+   {
+    "line": "0450",
+    "code": "6251035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\" - PERM.PVMT.MARKING",
+    "qty": 8.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 13500,
+      "ext": 108000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 6900,
+      "ext": 55200
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 13500,
+      "ext": 108000
+     }
+    }
+   },
+   {
+    "line": "0460",
+    "code": "6251043",
+    "desc": "WHITE LANE DROP ARROW(LT.OR RT.)PERM.PVMT.MARKING",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 70000,
+      "ext": 140000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 13200,
+      "ext": 26400
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 70000,
+      "ext": 140000
+     }
+    }
+   },
+   {
+    "line": "0470",
+    "code": "6251064",
+    "desc": "4\" YELLOW BROKEN LINES(GAPS EXC)PERM.PVMT.MARKING",
+    "qty": 3296.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 50,
+      "ext": 164800
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 50,
+      "ext": 164800
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 50,
+      "ext": 164800
+     }
+    }
+   },
+   {
+    "line": "0480",
+    "code": "6251066",
+    "desc": "6\" YELLOW BROKEN LINES(GAPS EXC)PERM.PVMT.MARKING",
+    "qty": 1990.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 75,
+      "ext": 149250
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 75,
+      "ext": 149250
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 75,
+      "ext": 149250
+     }
+    }
+   },
+   {
+    "line": "0490",
+    "code": "6251074",
+    "desc": "4\" YELLOW SOLID LINES(PVT.EDGE LINES) PERM.PVMT.MARKING",
+    "qty": 117118.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 48,
+      "ext": 5621664
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 50,
+      "ext": 5855900
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 48,
+      "ext": 5621664
+     }
+    }
+   },
+   {
+    "line": "0500",
+    "code": "6251076",
+    "desc": "6\" YELLOW SOLID LINES(PVT.EDGE LINES) PERM.PVMT.MARKING",
+    "qty": 10561.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 77,
+      "ext": 813197
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 75,
+      "ext": 792075
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 77,
+      "ext": 813197
+     }
+    }
+   },
+   {
+    "line": "0510",
+    "code": "6300005",
+    "desc": "PERMANENT CLEAR PAVEMENT MARKERS- MONO-DIR.- 4\"X4\"",
+    "qty": 129.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 450,
+      "ext": 58050
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 530,
+      "ext": 68370
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 450,
+      "ext": 58050
+     }
+    }
+   },
+   {
+    "line": "0520",
+    "code": "6301100",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS BI-DIR.- 4\"X4\"",
+    "qty": 1409.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 450,
+      "ext": 634050
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 530,
+      "ext": 746770
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 450,
+      "ext": 634050
+     }
+    }
+   },
+   {
+    "line": "0530",
+    "code": "6321000",
+    "desc": "MILLED-IN RUMBLE STRIP",
+    "qty": 36.42,
+    "unit": "MI",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 52500,
+      "ext": 1912050
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 341500,
+      "ext": 12437430
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 52500,
+      "ext": 1912050
+     }
+    }
+   },
+   {
+    "line": "0540",
+    "code": "6750275",
+    "desc": "FURNISH & INSTALL 1.0\" SCHEDULE 80 PVC CONDUIT",
+    "qty": 200.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 1800,
+      "ext": 360000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1935,
+      "ext": 387000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1600,
+      "ext": 320000
+     }
+    }
+   },
+   {
+    "line": "0550",
+    "code": "6770413",
+    "desc": "FURNISH & INSTL NO. 14 COPPER WIRE,1-CONDUCTOR FOR LOOP WIRE",
+    "qty": 3000.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 225,
+      "ext": 675000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 225,
+      "ext": 675000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 98,
+      "ext": 294000
+     }
+    }
+   },
+   {
+    "line": "0560",
+    "code": "6780495",
+    "desc": "SAWCUT FOR LOOP DETECTOR",
+    "qty": 1500.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 900,
+      "ext": 1350000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1095,
+      "ext": 1642500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 970,
+      "ext": 1455000
+     }
+    }
+   },
+   {
+    "line": "0570",
+    "code": "6800518",
+    "desc": "F&I-13\"X24\"X18\"D.ELEC.FLUSH UNDGRD.ENCLOS- (STR.POLY.CONC.)HD",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 88000,
+      "ext": 176000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 95500,
+      "ext": 191000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 70000,
+      "ext": 140000
+     }
+    }
+   },
+   {
+    "line": "0580",
+    "code": "7203210",
+    "desc": "CONCRETE CURB AND GUTTER(2'-0\") VERTICAL FACE",
+    "qty": 550.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 3500,
+      "ext": 1925000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 6355,
+      "ext": 3495250
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 6000,
+      "ext": 3300000
+     }
+    }
+   },
+   {
+    "line": "0590",
+    "code": "7204100",
+    "desc": "CONCRETE SIDEWALK(4\" UNIFORM)",
+    "qty": 294.444,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 8500,
+      "ext": 2502774
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 8475,
+      "ext": 2495413
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 8500,
+      "ext": 2502774
+     }
+    }
+   },
+   {
+    "line": "0600",
+    "code": "7204150",
+    "desc": "CONCRETE SIDEWALK(4\" UNIFORM) WITH INTEGRAL CURB",
+    "qty": 25.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 10500,
+      "ext": 262500
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 9530,
+      "ext": 238250
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 14000,
+      "ext": 350000
+     }
+    }
+   },
+   {
+    "line": "0610",
+    "code": "7204600",
+    "desc": "CONCRETE SIDEWALK(6\" UNIFORM)",
+    "qty": 10.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 10000,
+      "ext": 100000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 11650,
+      "ext": 116500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 10500,
+      "ext": 105000
+     }
+    }
+   },
+   {
+    "line": "0620",
+    "code": "7204900",
+    "desc": "DETECTABLE WARNING MATERIAL",
+    "qty": 50.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 9000,
+      "ext": 450000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 7415,
+      "ext": 370750
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 6000,
+      "ext": 300000
+     }
+    }
+   },
+   {
+    "line": "0630",
+    "code": "7205000",
+    "desc": "CONCRETE DRIVEWAY(6\" UNIFORM)",
+    "qty": 63.89,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 9000,
+      "ext": 575010
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 11650,
+      "ext": 744319
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 14500,
+      "ext": 926405
+     }
+    }
+   },
+   {
+    "line": "0640",
+    "code": "7209000",
+    "desc": "PEDESTRIAN RAMP CONSTRUCTION",
+    "qty": 60.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 8000,
+      "ext": 480000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 21185,
+      "ext": 1271100
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 18500,
+      "ext": 1110000
+     }
+    }
+   },
+   {
+    "line": "0650",
+    "code": "7209100",
+    "desc": "SURFACE APPLIED DETECTABLE WARNING",
+    "qty": 80.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 7500,
+      "ext": 600000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 7415,
+      "ext": 593200
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 8500,
+      "ext": 680000
+     }
+    }
+   },
+   {
+    "line": "0660",
+    "code": "8100102",
+    "desc": "PERMANENT GRASSING FOR NON-PERMITTED RESURFACING PROJECTS",
+    "qty": 18.514,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 320000,
+      "ext": 5924480
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 370500,
+      "ext": 6859437
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 330000,
+      "ext": 6109620
+     }
+    }
+   },
+   {
+    "line": "0670",
+    "code": "8153000",
+    "desc": "SILT FENCE",
+    "qty": 4752.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BANKS CONSTRUCTION COMPANY": {
+      "unit": 300,
+      "ext": 1425600
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 375,
+      "ext": 1782000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 322,
+      "ext": 1530144
+     }
+    }
+   }
+  ],
+  "nItems": 67,
+  "reconciled": true,
+  "hardware": 0,
+  "residuals": {
+   "BANKS CONSTRUCTION COMPANY": 0.0,
+   "BLYTHE CONSTRUCTION, INC.": 0.0,
+   "C.R. JACKSON, INC.": 0.0
+  },
+  "badLines": []
+ }
+]

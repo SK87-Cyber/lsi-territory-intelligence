@@ -1,0 +1,1376 @@
+[
+ {
+  "call": "140",
+  "cid": "2975330",
+  "county_raw": "Lancaster",
+  "desc": "",
+  "tip": "",
+  "let": "November 10, 2026",
+  "ranking": [
+   {
+    "name": "CEKRA, INC.",
+    "total": 85141650
+   },
+   {
+    "name": "FREYSSINET, INC.",
+    "total": 115411200
+   },
+   {
+    "name": "LORR CONSTRUCTION, INC.",
+    "total": 128493600
+   },
+   {
+    "name": "RAKES BUILDING AND MAINTENANCE",
+    "total": 154167400
+   },
+   {
+    "name": "AOS SPECIALTY CONTRACTORS, INC.",
+    "total": 178639800
+   },
+   {
+    "name": "UNITED INFRASTRUCTURE GROUP, INC.",
+    "total": 183427227
+   }
+  ],
+  "items": [
+   {
+    "line": "0010",
+    "code": "1031000",
+    "desc": "MOBILIZATION",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 3700000,
+      "ext": 3700000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 7837000,
+      "ext": 7837000
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 6420000,
+      "ext": 6420000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 10000000,
+      "ext": 10000000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 14584300,
+      "ext": 14584300
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 9171361,
+      "ext": 9171361
+     }
+    }
+   },
+   {
+    "line": "0020",
+    "code": "1031200",
+    "desc": "BRIDGE CONSTRUCTION ACCESS",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 3500000,
+      "ext": 3500000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 3422600,
+      "ext": 3422600
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 6420000,
+      "ext": 6420000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 3000000,
+      "ext": 3000000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 10634100,
+      "ext": 10634100
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 9171361,
+      "ext": 9171361
+     }
+    }
+   },
+   {
+    "line": "0030",
+    "code": "1032010",
+    "desc": "BONDS AND INSURANCE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 1500000,
+      "ext": 1500000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 1318500,
+      "ext": 1318500
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 3850000,
+      "ext": 3850000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 2500000,
+      "ext": 2500000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 2458600,
+      "ext": 2458600
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 5502817,
+      "ext": 5502817
+     }
+    }
+   },
+   {
+    "line": "0040",
+    "code": "1050800",
+    "desc": "CONSTRUCTION STAKES, LINES & GRADES",
+    "qty": 1.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 1500000,
+      "ext": 1500000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 787200,
+      "ext": 787200
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 1080000,
+      "ext": 1080000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 882000,
+      "ext": 882000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 5996400,
+      "ext": 5996400
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 9830916,
+      "ext": 9830916
+     }
+    }
+   },
+   {
+    "line": "0050",
+    "code": "2011000",
+    "desc": "CLEARING & GRUBBING WITHIN RIGHT OF WAY",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 4500000,
+      "ext": 4500000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 405200,
+      "ext": 405200
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 980000,
+      "ext": 980000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 3000000,
+      "ext": 3000000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 9594200,
+      "ext": 9594200
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 3200000,
+      "ext": 3200000
+     }
+    }
+   },
+   {
+    "line": "0060",
+    "code": "2028200",
+    "desc": "REMOVAL & DISPOSAL OF DESIGNATED PORTIONS OF EXISTING BRIDGE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 4500000,
+      "ext": 4500000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 6476800,
+      "ext": 6476800
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 25590000,
+      "ext": 25590000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 12000000,
+      "ext": 12000000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 23291500,
+      "ext": 23291500
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 80000000,
+      "ext": 80000000
+     }
+    }
+   },
+   {
+    "line": "0070",
+    "code": "2031000",
+    "desc": "UNCLASSIFIED EXCAVATION",
+    "qty": 150.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 5000,
+      "ext": 750000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 1200,
+      "ext": 180000
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 5100,
+      "ext": 765000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 4500,
+      "ext": 675000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 18000,
+      "ext": 2700000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 3000,
+      "ext": 450000
+     }
+    }
+   },
+   {
+    "line": "0080",
+    "code": "2103000",
+    "desc": "FLOWABLE FILL",
+    "qty": 20.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 40000,
+      "ext": 800000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 35700,
+      "ext": 714000
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 40500,
+      "ext": 810000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 52500,
+      "ext": 1050000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 46700,
+      "ext": 934000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 33500,
+      "ext": 670000
+     }
+    }
+   },
+   {
+    "line": "0090",
+    "code": "4011004",
+    "desc": "LIQUID ASPHALT BINDER PG64-22",
+    "qty": 4.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 85000,
+      "ext": 340000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 141900,
+      "ext": 567600
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 100000,
+      "ext": 400000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 70400,
+      "ext": 281600
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 107900,
+      "ext": 431600
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 75000,
+      "ext": 300000
+     }
+    }
+   },
+   {
+    "line": "0100",
+    "code": "4013120",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT 2.0\"",
+    "qty": 312.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 2500,
+      "ext": 780000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 9700,
+      "ext": 3026400
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 6000,
+      "ext": 1872000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 2500,
+      "ext": 780000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 3000,
+      "ext": 936000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 3300,
+      "ext": 1029600
+     }
+    }
+   },
+   {
+    "line": "0110",
+    "code": "4040320",
+    "desc": "ASPHALT SURFACE COURSE TYPE B",
+    "qty": 40.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 30000,
+      "ext": 1200000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 103300,
+      "ext": 4132000
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 75000,
+      "ext": 3000000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 31500,
+      "ext": 1260000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 42000,
+      "ext": 1680000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 18000,
+      "ext": 720000
+     }
+    }
+   },
+   {
+    "line": "0120",
+    "code": "6011000",
+    "desc": "TRAFFIC CONTROL",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 4200000,
+      "ext": 4200000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 1095200,
+      "ext": 1095200
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 3575000,
+      "ext": 3575000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 2000000,
+      "ext": 2000000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 2818300,
+      "ext": 2818300
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 18000000,
+      "ext": 18000000
+     }
+    }
+   },
+   {
+    "line": "0130",
+    "code": "6041200",
+    "desc": "BARRICADE - TYPE III",
+    "qty": 132.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 3200,
+      "ext": 422400
+     },
+     "FREYSSINET, INC.": {
+      "unit": 2200,
+      "ext": 290400
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 3000,
+      "ext": 396000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 3000,
+      "ext": 396000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 2500,
+      "ext": 330000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 1300,
+      "ext": 171600
+     }
+    }
+   },
+   {
+    "line": "0140",
+    "code": "6051120",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (GROUND MOUNTED)",
+    "qty": 1267.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 800,
+      "ext": 1013600
+     },
+     "FREYSSINET, INC.": {
+      "unit": 1200,
+      "ext": 1520400
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 1000,
+      "ext": 1267000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 800,
+      "ext": 1013600
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1000,
+      "ext": 1267000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 725,
+      "ext": 918575
+     }
+    }
+   },
+   {
+    "line": "0150",
+    "code": "6051125",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (BARRICADE MOUNTED)",
+    "qty": 144.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 1200,
+      "ext": 172800
+     },
+     "FREYSSINET, INC.": {
+      "unit": 900,
+      "ext": 129600
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 1000,
+      "ext": 144000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 850,
+      "ext": 122400
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1000,
+      "ext": 144000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 550,
+      "ext": 79200
+     }
+    }
+   },
+   {
+    "line": "0160",
+    "code": "6062000",
+    "desc": "CONSTRUCTION ZONE ELECTRIC CHANGEABLE MESSAGE SIGN (TRAILER",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 900000,
+      "ext": 1800000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 770100,
+      "ext": 1540200
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 600000,
+      "ext": 1200000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 140000,
+      "ext": 280000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1762900,
+      "ext": 3525800
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 450000,
+      "ext": 900000
+     }
+    }
+   },
+   {
+    "line": "0170",
+    "code": "608100B",
+    "desc": "TYPE B - FLASHING LIGHT",
+    "qty": 32.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 10500,
+      "ext": 336000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 18800,
+      "ext": 601600
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 6000,
+      "ext": 192000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 6000,
+      "ext": 192000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 13200,
+      "ext": 422400
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 11000,
+      "ext": 352000
+     }
+    }
+   },
+   {
+    "line": "0180",
+    "code": "6261010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES) EPOXY PAINT SLOW CURE",
+    "qty": 220.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 1500,
+      "ext": 330000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 2600,
+      "ext": 572000
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 1600,
+      "ext": 352000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 1400,
+      "ext": 308000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 2100,
+      "ext": 462000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 1500,
+      "ext": 330000
+     }
+    }
+   },
+   {
+    "line": "0190",
+    "code": "6261110",
+    "desc": "4\"YELLOW SOLID LINES- PVT.EDGE&NO PASSING ZONE - EPOXY PAINT SLOW CURE",
+    "qty": 220.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 1500,
+      "ext": 330000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 2600,
+      "ext": 572000
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 1600,
+      "ext": 352000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 1400,
+      "ext": 308000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 2100,
+      "ext": 462000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 1500,
+      "ext": 330000
+     }
+    }
+   },
+   {
+    "line": "0200",
+    "code": "6271010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES) THERMO.- 90 MIL.",
+    "qty": 280.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 500,
+      "ext": 140000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 900,
+      "ext": 252000
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 600,
+      "ext": 168000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 1000,
+      "ext": 280000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1000,
+      "ext": 280000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 500,
+      "ext": 140000
+     }
+    }
+   },
+   {
+    "line": "0210",
+    "code": "6271074",
+    "desc": "4\" YELLOW SOLID LINES(PVT.EDGE LINES) THERMO- 90 MIL.",
+    "qty": 280.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 500,
+      "ext": 140000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 900,
+      "ext": 252000
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 600,
+      "ext": 168000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 1000,
+      "ext": 280000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1000,
+      "ext": 280000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 500,
+      "ext": 140000
+     }
+    }
+   },
+   {
+    "line": "0220",
+    "code": "6301100",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS BI-DIR.- 4\"X4\"",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 2000,
+      "ext": 8000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 3400,
+      "ext": 13600
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 2500,
+      "ext": 10000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 18000,
+      "ext": 72000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 17200,
+      "ext": 68800
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 2000,
+      "ext": 8000
+     }
+    }
+   },
+   {
+    "line": "0230",
+    "code": "6510106",
+    "desc": "FLAT SHEET, TYPE III, SIZE DETERMINED BY MSG",
+    "qty": 12.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 3500,
+      "ext": 42000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 9400,
+      "ext": 112800
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 1800,
+      "ext": 21600
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 3200,
+      "ext": 38400
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 6600,
+      "ext": 79200
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 5500,
+      "ext": 66000
+     }
+    }
+   },
+   {
+    "line": "0240",
+    "code": "6562105",
+    "desc": "DELINEATORS, SINGLE, MONO., INCL. SUPPORTS",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 80000,
+      "ext": 320000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 59000,
+      "ext": 236000
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 20000,
+      "ext": 80000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 80000,
+      "ext": 320000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 41400,
+      "ext": 165600
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 34500,
+      "ext": 138000
+     }
+    }
+   },
+   {
+    "line": "0250",
+    "code": "6750278",
+    "desc": "FURNISH & INSTALL 2.0\" SCHEDULE 80 PVC CONDUIT",
+    "qty": 563.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 2200,
+      "ext": 1238600
+     },
+     "FREYSSINET, INC.": {
+      "unit": 4600,
+      "ext": 2589800
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 3000,
+      "ext": 1689000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 1800,
+      "ext": 1013400
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 3200,
+      "ext": 1801600
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 1269,
+      "ext": 714447
+     }
+    }
+   },
+   {
+    "line": "0260",
+    "code": "7011400",
+    "desc": "CONC. FOR STRUCTURES - CLASS 4000",
+    "qty": 241.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 100000,
+      "ext": 24100000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 196800,
+      "ext": 47428800
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 102500,
+      "ext": 24702500
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 300000,
+      "ext": 72300000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 214400,
+      "ext": 51670400
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 100,
+      "ext": 24100
+     }
+    }
+   },
+   {
+    "line": "0270",
+    "code": "7013400",
+    "desc": "SPALL REPAIR",
+    "qty": 60.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 30000,
+      "ext": 1800000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 15000,
+      "ext": 900000
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 42000,
+      "ext": 2520000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 15000,
+      "ext": 900000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 58100,
+      "ext": 3486000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 60000,
+      "ext": 3600000
+     }
+    }
+   },
+   {
+    "line": "0280",
+    "code": "7013446",
+    "desc": "EPOXY CRACK INJECTION",
+    "qty": 110.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 9500,
+      "ext": 1045000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 7900,
+      "ext": 869000
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 14000,
+      "ext": 1540000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 6000,
+      "ext": 660000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 30000,
+      "ext": 3300000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 7500,
+      "ext": 825000
+     }
+    }
+   },
+   {
+    "line": "0290",
+    "code": "7023200",
+    "desc": "GROOVED SURFACE FINISH",
+    "qty": 342.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 2000,
+      "ext": 684000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 2100,
+      "ext": 718200
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 3500,
+      "ext": 1197000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 7500,
+      "ext": 2565000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 2400,
+      "ext": 820800
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 1500,
+      "ext": 513000
+     }
+    }
+   },
+   {
+    "line": "0300",
+    "code": "7031200",
+    "desc": "REINF. STEEL FOR STRUCTURES (BRIDGE)",
+    "qty": 68650.0,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 185,
+      "ext": 12700250
+     },
+     "FREYSSINET, INC.": {
+      "unit": 200,
+      "ext": 13730000
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 300,
+      "ext": 20595000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 300,
+      "ext": 20595000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 300,
+      "ext": 20595000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 225,
+      "ext": 15446250
+     }
+    }
+   },
+   {
+    "line": "0310",
+    "code": "7051050",
+    "desc": "42\" MASH CONCRETE BARRIER PARAPET/RAILING WALL",
+    "qty": 280.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 14000,
+      "ext": 3920000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 22600,
+      "ext": 6328000
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 34000,
+      "ext": 9520000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 26000,
+      "ext": 7280000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 14100,
+      "ext": 3948000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 22500,
+      "ext": 6300000
+     }
+    }
+   },
+   {
+    "line": "0320",
+    "code": "7205000",
+    "desc": "CONCRETE DRIVEWAY(6\" UNIFORM)",
+    "qty": 35.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 11000,
+      "ext": 385000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 12500,
+      "ext": 437500
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 12500,
+      "ext": 437500
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 14200,
+      "ext": 497000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 23400,
+      "ext": 819000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 15000,
+      "ext": 525000
+     }
+    }
+   },
+   {
+    "line": "0330",
+    "code": "7243150",
+    "desc": "ELASTOMERIC BEARING ASSEMBLY (FLAT SLAB)",
+    "qty": 6.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 300000,
+      "ext": 1800000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 274500,
+      "ext": 1647000
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 145000,
+      "ext": 870000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 441000,
+      "ext": 2646000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 315800,
+      "ext": 1894800
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 1500000,
+      "ext": 9000000
+     }
+    }
+   },
+   {
+    "line": "0340",
+    "code": "8021106",
+    "desc": "6\" PIPE UNDERDRAIN",
+    "qty": 30.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 5000,
+      "ext": 150000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 3300,
+      "ext": 99000
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 15000,
+      "ext": 450000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 6000,
+      "ext": 180000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 5500,
+      "ext": 165000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 10000,
+      "ext": 300000
+     }
+    }
+   },
+   {
+    "line": "0350",
+    "code": "8021206",
+    "desc": "6\" PERFORATED PIPE UNDERDRAIN W/ GEOTEXTILE",
+    "qty": 70.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 11000,
+      "ext": 770000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 4000,
+      "ext": 280000
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 20000,
+      "ext": 1400000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 7000,
+      "ext": 490000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 8700,
+      "ext": 609000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 10000,
+      "ext": 700000
+     }
+    }
+   },
+   {
+    "line": "0360",
+    "code": "8041020",
+    "desc": "RIP-RAP (CLASS B)",
+    "qty": 36.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 25000,
+      "ext": 900000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 11500,
+      "ext": 414000
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 25000,
+      "ext": 900000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 16000,
+      "ext": 576000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 13600,
+      "ext": 489600
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 25000,
+      "ext": 900000
+     }
+    }
+   },
+   {
+    "line": "0370",
+    "code": "8048100",
+    "desc": "GEOTEXTILE FOR EROSION CONTROL UNDER RIPRAP(CLASS 1)TYPE A",
+    "qty": 40.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 600,
+      "ext": 24000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 3600,
+      "ext": 144000
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 2000,
+      "ext": 80000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 900,
+      "ext": 36000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 900,
+      "ext": 36000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 1500,
+      "ext": 60000
+     }
+    }
+   },
+   {
+    "line": "0380",
+    "code": "8053250",
+    "desc": "PREMASH THRIEBEAM BRIDGE CONN TBBC3",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 400000,
+      "ext": 1600000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 556200,
+      "ext": 2224800
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 265000,
+      "ext": 1060000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 360000,
+      "ext": 1440000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 389700,
+      "ext": 1558800
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 325000,
+      "ext": 1300000
+     }
+    }
+   },
+   {
+    "line": "0390",
+    "code": "8990017",
+    "desc": "BRIDGE PILE WRAP ( ) indicates item is bid as Lump Sum",
+    "qty": 20.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 85000,
+      "ext": 1700000
+     },
+     "FREYSSINET, INC.": {
+      "unit": 77300,
+      "ext": 1546000
+     },
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 121000,
+      "ext": 2420000
+     },
+     "RAKES BUILDING AND MAINTENANCE": {
+      "unit": 97500,
+      "ext": 1950000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 195000,
+      "ext": 3900000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 80000,
+      "ext": 1600000
+     }
+    }
+   }
+  ],
+  "nItems": 39,
+  "reconciled": true,
+  "hardware": 0,
+  "residuals": {
+   "CEKRA, INC.": 0.0,
+   "FREYSSINET, INC.": 0.0,
+   "LORR CONSTRUCTION, INC.": 0.0,
+   "RAKES BUILDING AND MAINTENANCE": 0.0,
+   "AOS SPECIALTY CONTRACTORS, INC.": 0.0,
+   "UNITED INFRASTRUCTURE GROUP, INC.": 0.0
+  },
+  "badLines": []
+ }
+]

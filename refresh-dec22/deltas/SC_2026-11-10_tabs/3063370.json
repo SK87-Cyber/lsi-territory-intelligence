@@ -1,0 +1,4481 @@
+[
+ {
+  "call": "150",
+  "cid": "3063370",
+  "county_raw": "Laurens",
+  "desc": "",
+  "tip": "",
+  "let": "November 10, 2026",
+  "ranking": [
+   {
+    "name": "PALMETTO INFRASTRUCTURE, INC.",
+    "total": 549916016
+   },
+   {
+    "name": "COOGLER CONSTRUCTION, INC.",
+    "total": 568526561
+   },
+   {
+    "name": "MOUNTAIN CREEK CONTRACTORS, INC.",
+    "total": 569199600
+   },
+   {
+    "name": "UNITED INFRASTRUCTURE GROUP, INC.",
+    "total": 576568636
+   },
+   {
+    "name": "DANE CONSTRUCTION, LLC",
+    "total": 611170352
+   },
+   {
+    "name": "EAGLE CONSTRUCTION COMPANY",
+    "total": 616813820
+   },
+   {
+    "name": "REEVES CONSTRUCTION COMPANY",
+    "total": 630914736
+   },
+   {
+    "name": "IPC PAVING LLC",
+    "total": 631690860
+   },
+   {
+    "name": "AOS SPECIALTY CONTRACTORS, INC.",
+    "total": 678796425
+   }
+  ],
+  "items": [
+   {
+    "line": "0010",
+    "code": "1031000",
+    "desc": "MOBILIZATION",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 27500000,
+      "ext": 27500000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 32892000,
+      "ext": 32892000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 26500000,
+      "ext": 26500000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 28828432,
+      "ext": 28828432
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 30558500,
+      "ext": 30558500
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 33000000,
+      "ext": 33000000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 31500000,
+      "ext": 31500000
+     },
+     "IPC PAVING LLC": {
+      "unit": 31584500,
+      "ext": 31584500
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 40013100,
+      "ext": 40013100
+     }
+    }
+   },
+   {
+    "line": "0020",
+    "code": "1032010",
+    "desc": "BONDS AND INSURANCE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 11000000,
+      "ext": 11000000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 5171800,
+      "ext": 5171800
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 15000000,
+      "ext": 15000000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 17297059,
+      "ext": 17297059
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 12223000,
+      "ext": 12223000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 10500000,
+      "ext": 10500000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 18900000,
+      "ext": 18900000
+     },
+     "IPC PAVING LLC": {
+      "unit": 12633800,
+      "ext": 12633800
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 9790900,
+      "ext": 9790900
+     }
+    }
+   },
+   {
+    "line": "0030",
+    "code": "1050800",
+    "desc": "CONSTRUCTION STAKES, LINES & GRADES",
+    "qty": 1.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 6500000,
+      "ext": 6500000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1000000,
+      "ext": 1000000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 2500000,
+      "ext": 2500000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 7500000,
+      "ext": 7500000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 4000000,
+      "ext": 4000000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 3700000,
+      "ext": 3700000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 6000000,
+      "ext": 6000000
+     },
+     "IPC PAVING LLC": {
+      "unit": 10000000,
+      "ext": 10000000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 6486500,
+      "ext": 6486500
+     }
+    }
+   },
+   {
+    "line": "0040",
+    "code": "2011000",
+    "desc": "CLEARING & GRUBBING WITHIN RIGHT OF WAY",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 26348800,
+      "ext": 26348800
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 8500000,
+      "ext": 8500000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 20000000,
+      "ext": 20000000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 33229825,
+      "ext": 33229825
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 14500000,
+      "ext": 14500000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 9000000,
+      "ext": 9000000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 27500000,
+      "ext": 27500000
+     },
+     "IPC PAVING LLC": {
+      "unit": 20000000,
+      "ext": 20000000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 7423200,
+      "ext": 7423200
+     }
+    }
+   },
+   {
+    "line": "0050",
+    "code": "2022000",
+    "desc": "REMOVAL & DISPOSAL ITEM NO. 001",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 2200000,
+      "ext": 2200000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1570000,
+      "ext": 1570000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 600000,
+      "ext": 600000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 100,
+      "ext": 100
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 2200000,
+      "ext": 2200000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1500000,
+      "ext": 1500000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1500000,
+      "ext": 1500000
+     },
+     "IPC PAVING LLC": {
+      "unit": 1000000,
+      "ext": 1000000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 2668000,
+      "ext": 2668000
+     }
+    }
+   },
+   {
+    "line": "0060",
+    "code": "2025000",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING ASPHALT PAVEMENT",
+    "qty": 132.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 1200,
+      "ext": 158400
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2200,
+      "ext": 290400
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 2000,
+      "ext": 264000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 3195,
+      "ext": 421740
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 1200,
+      "ext": 158400
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 800,
+      "ext": 105600
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 3500,
+      "ext": 462000
+     },
+     "IPC PAVING LLC": {
+      "unit": 2500,
+      "ext": 330000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 8600,
+      "ext": 1135200
+     }
+    }
+   },
+   {
+    "line": "0070",
+    "code": "2027801",
+    "desc": "REMOVAL OF EXIST. GUARDRAIL",
+    "qty": 2632.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 150,
+      "ext": 394800
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 500,
+      "ext": 1316000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 100,
+      "ext": 263200
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 100,
+      "ext": 263200
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 100,
+      "ext": 263200
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 250,
+      "ext": 658000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 100,
+      "ext": 263200
+     },
+     "IPC PAVING LLC": {
+      "unit": 300,
+      "ext": 789600
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 400,
+      "ext": 1052800
+     }
+    }
+   },
+   {
+    "line": "0080",
+    "code": "2028100",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING BRIDGE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 29000000,
+      "ext": 29000000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 14766800,
+      "ext": 14766800
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 15000000,
+      "ext": 15000000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 50000000,
+      "ext": 50000000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 31500000,
+      "ext": 31500000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 36500000,
+      "ext": 36500000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 34500000,
+      "ext": 34500000
+     },
+     "IPC PAVING LLC": {
+      "unit": 24000000,
+      "ext": 24000000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 30133800,
+      "ext": 30133800
+     }
+    }
+   },
+   {
+    "line": "0085",
+    "code": "2031000",
+    "desc": "UNCLASSIFIED EXCAVATION",
+    "qty": 1106.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 2750,
+      "ext": 3041500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 4000,
+      "ext": 4424000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 2500,
+      "ext": 2765000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 3000,
+      "ext": 3318000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 2750,
+      "ext": 3041500
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1500,
+      "ext": 1659000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 6000,
+      "ext": 6636000
+     },
+     "IPC PAVING LLC": {
+      "unit": 4800,
+      "ext": 5308800
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 5900,
+      "ext": 6525400
+     }
+    }
+   },
+   {
+    "line": "0090",
+    "code": "2033000",
+    "desc": "BORROW EXCAVATION",
+    "qty": 20344.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 2900,
+      "ext": 58997600
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 3000,
+      "ext": 61032000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 3200,
+      "ext": 65100800
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 1900,
+      "ext": 38653600
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 2900,
+      "ext": 58997600
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 3350,
+      "ext": 68152400
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 4200,
+      "ext": 85444800
+     },
+     "IPC PAVING LLC": {
+      "unit": 3200,
+      "ext": 65100800
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 3950,
+      "ext": 80358800
+     }
+    }
+   },
+   {
+    "line": "0110",
+    "code": "2037000",
+    "desc": "GEOGRID REINFORCEMENT (UNIAXIAL)",
+    "qty": 1400.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 700,
+      "ext": 980000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 900,
+      "ext": 1260000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 800,
+      "ext": 1120000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 550,
+      "ext": 770000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 700,
+      "ext": 980000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 850,
+      "ext": 1190000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 2100,
+      "ext": 2940000
+     },
+     "IPC PAVING LLC": {
+      "unit": 275,
+      "ext": 385000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 400,
+      "ext": 560000
+     }
+    }
+   },
+   {
+    "line": "0120",
+    "code": "2081001",
+    "desc": "FINE GRADING",
+    "qty": 2522.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 550,
+      "ext": 1387100
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1200,
+      "ext": 3026400
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 1500,
+      "ext": 3783000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 2345,
+      "ext": 5914090
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 550,
+      "ext": 1387100
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 100,
+      "ext": 252200
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 2000,
+      "ext": 5044000
+     },
+     "IPC PAVING LLC": {
+      "unit": 700,
+      "ext": 1765400
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 900,
+      "ext": 2269800
+     }
+    }
+   },
+   {
+    "line": "0130",
+    "code": "4011004",
+    "desc": "LIQUID ASPHALT BINDER PG64-22",
+    "qty": 257.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 87600,
+      "ext": 22513200
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 96360,
+      "ext": 24764520
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 87600,
+      "ext": 22513200
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 87600,
+      "ext": 22513200
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 87600,
+      "ext": 22513200
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 74000,
+      "ext": 19018000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 87600,
+      "ext": 22513200
+     },
+     "IPC PAVING LLC": {
+      "unit": 70000,
+      "ext": 17990000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 101000,
+      "ext": 25957000
+     }
+    }
+   },
+   {
+    "line": "0140",
+    "code": "4012060",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 6\" UNIF.",
+    "qty": 100.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 7700,
+      "ext": 770000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 7500,
+      "ext": 750000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 7700,
+      "ext": 770000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 7700,
+      "ext": 770000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 7700,
+      "ext": 770000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 18500,
+      "ext": 1850000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 7700,
+      "ext": 770000
+     },
+     "IPC PAVING LLC": {
+      "unit": 17215,
+      "ext": 1721500
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 45900,
+      "ext": 4590000
+     }
+    }
+   },
+   {
+    "line": "0150",
+    "code": "4013990",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT (VARIABLE)",
+    "qty": 336.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 1165,
+      "ext": 391440
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2500,
+      "ext": 840000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 1165,
+      "ext": 391440
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 1165,
+      "ext": 391440
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 1165,
+      "ext": 391440
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 2700,
+      "ext": 907200
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1165,
+      "ext": 391440
+     },
+     "IPC PAVING LLC": {
+      "unit": 2450,
+      "ext": 823200
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 3100,
+      "ext": 1041600
+     }
+    }
+   },
+   {
+    "line": "0160",
+    "code": "4020320",
+    "desc": "ASPHALT BASE COURSE - TYPE B",
+    "qty": 647.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 9600,
+      "ext": 6211200
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 10560,
+      "ext": 6832320
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 9600,
+      "ext": 6211200
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 9600,
+      "ext": 6211200
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 9600,
+      "ext": 6211200
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 14800,
+      "ext": 9575600
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 9600,
+      "ext": 6211200
+     },
+     "IPC PAVING LLC": {
+      "unit": 14200,
+      "ext": 9187400
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 14800,
+      "ext": 9575600
+     }
+    }
+   },
+   {
+    "line": "0170",
+    "code": "4030330",
+    "desc": "ASPHALT INTERMEDIATE COURSE TYPE C",
+    "qty": 3745.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 8000,
+      "ext": 29960000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 8800,
+      "ext": 32956000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 8000,
+      "ext": 29960000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 8000,
+      "ext": 29960000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 8000,
+      "ext": 29960000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 12100,
+      "ext": 45314500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 8000,
+      "ext": 29960000
+     },
+     "IPC PAVING LLC": {
+      "unit": 11700,
+      "ext": 43816500
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 13200,
+      "ext": 49434000
+     }
+    }
+   },
+   {
+    "line": "0180",
+    "code": "4040340",
+    "desc": "ASPHALT SURFACE COURSE TYPE C",
+    "qty": 626.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 7900,
+      "ext": 4945400
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 8690,
+      "ext": 5439940
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 7900,
+      "ext": 4945400
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 7900,
+      "ext": 4945400
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 7900,
+      "ext": 4945400
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 13600,
+      "ext": 8513600
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 7900,
+      "ext": 4945400
+     },
+     "IPC PAVING LLC": {
+      "unit": 13100,
+      "ext": 8200600
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 13000,
+      "ext": 8138000
+     }
+    }
+   },
+   {
+    "line": "0190",
+    "code": "6011000",
+    "desc": "TRAFFIC CONTROL",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 680000,
+      "ext": 680000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2000000,
+      "ext": 2000000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 7500000,
+      "ext": 7500000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 10000000,
+      "ext": 10000000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 1688500,
+      "ext": 1688500
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 3300000,
+      "ext": 3300000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 2500000,
+      "ext": 2500000
+     },
+     "IPC PAVING LLC": {
+      "unit": 7544000,
+      "ext": 7544000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 3126800,
+      "ext": 3126800
+     }
+    }
+   },
+   {
+    "line": "0200",
+    "code": "6041200",
+    "desc": "BARRICADE - TYPE III",
+    "qty": 168.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 1500,
+      "ext": 252000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2310,
+      "ext": 388080
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 1350,
+      "ext": 226800
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 2250,
+      "ext": 378000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 2600,
+      "ext": 436800
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 2800,
+      "ext": 470400
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 2100,
+      "ext": 352800
+     },
+     "IPC PAVING LLC": {
+      "unit": 2700,
+      "ext": 453600
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1600,
+      "ext": 268800
+     }
+    }
+   },
+   {
+    "line": "0210",
+    "code": "6051120",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (GROUND MOUNTED)",
+    "qty": 277.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 1050,
+      "ext": 290850
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 814,
+      "ext": 225478
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 740,
+      "ext": 204980
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 600,
+      "ext": 166200
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 2160,
+      "ext": 598320
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 900,
+      "ext": 249300
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 740,
+      "ext": 204980
+     },
+     "IPC PAVING LLC": {
+      "unit": 800,
+      "ext": 221600
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1000,
+      "ext": 277000
+     }
+    }
+   },
+   {
+    "line": "0220",
+    "code": "6051125",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (BARRICADE MOUNTED)",
+    "qty": 3.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 1050,
+      "ext": 3150
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 814,
+      "ext": 2442
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 740,
+      "ext": 2220
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 625,
+      "ext": 1875
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 3000,
+      "ext": 9000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 900,
+      "ext": 2700
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 740,
+      "ext": 2220
+     },
+     "IPC PAVING LLC": {
+      "unit": 800,
+      "ext": 2400
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1000,
+      "ext": 3000
+     }
+    }
+   },
+   {
+    "line": "0230",
+    "code": "6062000",
+    "desc": "CONSTRUCTION ZONE ELECTRIC CHANGEABLE MESSAGE SIGN (TRAILER",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 300000,
+      "ext": 600000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 900000,
+      "ext": 1800000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 740,
+      "ext": 1480
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 1000000,
+      "ext": 2000000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 450000,
+      "ext": 900000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1850000,
+      "ext": 3700000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 750000,
+      "ext": 1500000
+     },
+     "IPC PAVING LLC": {
+      "unit": 1000000,
+      "ext": 2000000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1799100,
+      "ext": 3598200
+     }
+    }
+   },
+   {
+    "line": "0240",
+    "code": "608100B",
+    "desc": "TYPE B - FLASHING LIGHT",
+    "qty": 16.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 25000,
+      "ext": 400000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 13750,
+      "ext": 220000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 12500,
+      "ext": 200000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 4000,
+      "ext": 64000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 17500,
+      "ext": 280000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 17500,
+      "ext": 280000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 12500,
+      "ext": 200000
+     },
+     "IPC PAVING LLC": {
+      "unit": 12500,
+      "ext": 200000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 15200,
+      "ext": 243200
+     }
+    }
+   },
+   {
+    "line": "0250",
+    "code": "609105B",
+    "desc": "PAVEMENT MARKINGS(TEMP- PAINT) 4\" YELLOW BROKEN LINES",
+    "qty": 1100.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 10,
+      "ext": 11000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 16,
+      "ext": 18150
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 10,
+      "ext": 11000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 10,
+      "ext": 11000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 10,
+      "ext": 11000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 12,
+      "ext": 13200
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 10,
+      "ext": 11000
+     },
+     "IPC PAVING LLC": {
+      "unit": 10,
+      "ext": 11000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 12,
+      "ext": 13200
+     }
+    }
+   },
+   {
+    "line": "0260",
+    "code": "609115A",
+    "desc": "PAVEMENT MARKINGS(TEMPORARY-PAINT)-4\" WHITE SOLID LINES",
+    "qty": 8750.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 10,
+      "ext": 87500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 16,
+      "ext": 144375
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 10,
+      "ext": 87500
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 10,
+      "ext": 87500
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 10,
+      "ext": 87500
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 12,
+      "ext": 105000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 10,
+      "ext": 87500
+     },
+     "IPC PAVING LLC": {
+      "unit": 10,
+      "ext": 87500
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 12,
+      "ext": 105000
+     }
+    }
+   },
+   {
+    "line": "0270",
+    "code": "609115B",
+    "desc": "PAVEMENT MARKINGS(TEMPORARY-PAINT)-4\" YELLOW SOLID LINES",
+    "qty": 100.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 10,
+      "ext": 1000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 16,
+      "ext": 1650
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 10,
+      "ext": 1000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 10,
+      "ext": 1000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 10,
+      "ext": 1000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 12,
+      "ext": 1200
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 10,
+      "ext": 1000
+     },
+     "IPC PAVING LLC": {
+      "unit": 10,
+      "ext": 1000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 12,
+      "ext": 1200
+     }
+    }
+   },
+   {
+    "line": "0280",
+    "code": "6240112",
+    "desc": "6\" YELLOW SOLID LINE ON CURB/MEDIAN - FAST DRY PAINT",
+    "qty": 700.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 100,
+      "ext": 70000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 110,
+      "ext": 77000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 100,
+      "ext": 70000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 100,
+      "ext": 70000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 100,
+      "ext": 70000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 120,
+      "ext": 84000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 100,
+      "ext": 70000
+     },
+     "IPC PAVING LLC": {
+      "unit": 100,
+      "ext": 70000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 122,
+      "ext": 85400
+     }
+    }
+   },
+   {
+    "line": "0290",
+    "code": "6271005",
+    "desc": "4\" WHITE BROKEN LINES(GAPS EXCL.)THERMOPLASTIC- 90 MIL.",
+    "qty": 700.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 60,
+      "ext": 42000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 83,
+      "ext": 58100
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 60,
+      "ext": 42000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 60,
+      "ext": 42000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 60,
+      "ext": 42000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 70,
+      "ext": 49000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 60,
+      "ext": 42000
+     },
+     "IPC PAVING LLC": {
+      "unit": 60,
+      "ext": 42000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 75,
+      "ext": 52500
+     }
+    }
+   },
+   {
+    "line": "0300",
+    "code": "6271010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES) THERMO.- 90 MIL.",
+    "qty": 6200.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 50,
+      "ext": 310000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 82,
+      "ext": 511500
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 50,
+      "ext": 310000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 50,
+      "ext": 310000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 50,
+      "ext": 310000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 60,
+      "ext": 372000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 50,
+      "ext": 310000
+     },
+     "IPC PAVING LLC": {
+      "unit": 50,
+      "ext": 310000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 60,
+      "ext": 372000
+     }
+    }
+   },
+   {
+    "line": "0310",
+    "code": "6271025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAG LINES)-THERMO.-125 MIL",
+    "qty": 750.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 850,
+      "ext": 637500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1100,
+      "ext": 825000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 850,
+      "ext": 637500
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 850,
+      "ext": 637500
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 850,
+      "ext": 637500
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 975,
+      "ext": 731250
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 850,
+      "ext": 637500
+     },
+     "IPC PAVING LLC": {
+      "unit": 850,
+      "ext": 637500
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1000,
+      "ext": 750000
+     }
+    }
+   },
+   {
+    "line": "0320",
+    "code": "6271030",
+    "desc": "WHITE SINGLE ARROWS (LT, STRGHT, RT) THERMO.-125 MIL.",
+    "qty": 8.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 7500,
+      "ext": 60000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 9900,
+      "ext": 79200
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 7500,
+      "ext": 60000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 7500,
+      "ext": 60000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 7500,
+      "ext": 60000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 9000,
+      "ext": 72000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 7500,
+      "ext": 60000
+     },
+     "IPC PAVING LLC": {
+      "unit": 7500,
+      "ext": 60000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 9200,
+      "ext": 73600
+     }
+    }
+   },
+   {
+    "line": "0330",
+    "code": "6271035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\" - THERMOPLASTIC - 125 MIL.",
+    "qty": 5.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 7500,
+      "ext": 37500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 9900,
+      "ext": 49500
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 7500,
+      "ext": 37500
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 7500,
+      "ext": 37500
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 7500,
+      "ext": 37500
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 9000,
+      "ext": 45000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 7500,
+      "ext": 37500
+     },
+     "IPC PAVING LLC": {
+      "unit": 7500,
+      "ext": 37500
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 9200,
+      "ext": 46000
+     }
+    }
+   },
+   {
+    "line": "0340",
+    "code": "6271074",
+    "desc": "4\" YELLOW SOLID LINES(PVT.EDGE LINES) THERMO- 90 MIL.",
+    "qty": 11000.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 50,
+      "ext": 550000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 82,
+      "ext": 907500
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 50,
+      "ext": 550000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 50,
+      "ext": 550000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 50,
+      "ext": 550000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 60,
+      "ext": 660000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 50,
+      "ext": 550000
+     },
+     "IPC PAVING LLC": {
+      "unit": 50,
+      "ext": 550000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 60,
+      "ext": 660000
+     }
+    }
+   },
+   {
+    "line": "0350",
+    "code": "6300005",
+    "desc": "PERMANENT CLEAR PAVEMENT MARKERS- MONO-DIR.- 4\"X4\"",
+    "qty": 20.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 850,
+      "ext": 17000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 660,
+      "ext": 13200
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 850,
+      "ext": 17000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 850,
+      "ext": 17000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 850,
+      "ext": 17000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1000,
+      "ext": 20000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 850,
+      "ext": 17000
+     },
+     "IPC PAVING LLC": {
+      "unit": 850,
+      "ext": 17000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1000,
+      "ext": 20000
+     }
+    }
+   },
+   {
+    "line": "0360",
+    "code": "6301100",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS BI-DIR.- 4\"X4\"",
+    "qty": 170.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 850,
+      "ext": 144500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 660,
+      "ext": 112200
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 850,
+      "ext": 144500
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 850,
+      "ext": 144500
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 850,
+      "ext": 144500
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1000,
+      "ext": 170000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 850,
+      "ext": 144500
+     },
+     "IPC PAVING LLC": {
+      "unit": 850,
+      "ext": 144500
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1000,
+      "ext": 170000
+     }
+    }
+   },
+   {
+    "line": "0370",
+    "code": "6351150",
+    "desc": "PREF.FLEX.RETRO.PVMT.MARK(T- 1)PERM.(60MIL)4\"WH.SOLID",
+    "qty": 600.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 600,
+      "ext": 360000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 770,
+      "ext": 462000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 600,
+      "ext": 360000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 600,
+      "ext": 360000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 600,
+      "ext": 360000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 700,
+      "ext": 420000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 600,
+      "ext": 360000
+     },
+     "IPC PAVING LLC": {
+      "unit": 600,
+      "ext": 360000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 700,
+      "ext": 420000
+     }
+    }
+   },
+   {
+    "line": "0380",
+    "code": "6351400",
+    "desc": "PREF.FLEX.RETRO.PVMT.MARK(T- 1)PERM.(60MIL)4\"YEL.BROKEN",
+    "qty": 100.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 600,
+      "ext": 60000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 770,
+      "ext": 77000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 600,
+      "ext": 60000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 600,
+      "ext": 60000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 600,
+      "ext": 60000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 700,
+      "ext": 70000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 600,
+      "ext": 60000
+     },
+     "IPC PAVING LLC": {
+      "unit": 600,
+      "ext": 60000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 700,
+      "ext": 70000
+     }
+    }
+   },
+   {
+    "line": "0390",
+    "code": "6750278",
+    "desc": "FURNISH & INSTALL 2.0\" SCHEDULE 80 PVC CONDUIT",
+    "qty": 1084.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 2000,
+      "ext": 2168000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1200,
+      "ext": 1300800
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 1386,
+      "ext": 1502424
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 1000,
+      "ext": 1084000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 2000,
+      "ext": 2168000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 3500,
+      "ext": 3794000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 3000,
+      "ext": 3252000
+     },
+     "IPC PAVING LLC": {
+      "unit": 3000,
+      "ext": 3252000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 3200,
+      "ext": 3468800
+     }
+    }
+   },
+   {
+    "line": "0400",
+    "code": "7011400",
+    "desc": "CONC. FOR STRUCTURES - CLASS 4000",
+    "qty": 558.2,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 148000,
+      "ext": 82613600
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 158700,
+      "ext": 88586340
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 185000,
+      "ext": 103267000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 154520,
+      "ext": 86253064
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 197500,
+      "ext": 110244500
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 165000,
+      "ext": 92103000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 160000,
+      "ext": 89312000
+     },
+     "IPC PAVING LLC": {
+      "unit": 192500,
+      "ext": 107453500
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 166200,
+      "ext": 92772840
+     }
+    }
+   },
+   {
+    "line": "0410",
+    "code": "7023200",
+    "desc": "GROOVED SURFACE FINISH",
+    "qty": 1023.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 2200,
+      "ext": 2250600
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1049,
+      "ext": 1073127
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 2390,
+      "ext": 2444970
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 1500,
+      "ext": 1534500
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 720,
+      "ext": 736560
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 3000,
+      "ext": 3069000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 2500,
+      "ext": 2557500
+     },
+     "IPC PAVING LLC": {
+      "unit": 3400,
+      "ext": 3478200
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 700,
+      "ext": 716100
+     }
+    }
+   },
+   {
+    "line": "0420",
+    "code": "7031200",
+    "desc": "REINF. STEEL FOR STRUCTURES (BRIDGE)",
+    "qty": 175441.0,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 145,
+      "ext": 25438945
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 133,
+      "ext": 23333653
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 160,
+      "ext": 28070560
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 175,
+      "ext": 30702175
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 200,
+      "ext": 35088200
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 225,
+      "ext": 39474225
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 200,
+      "ext": 35088200
+     },
+     "IPC PAVING LLC": {
+      "unit": 150,
+      "ext": 26316150
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 230,
+      "ext": 40351430
+     }
+    }
+   },
+   {
+    "line": "0430",
+    "code": "7031220",
+    "desc": "HOOP REINFORCING STEEL FOR STRUCTURES (BRIDGE)",
+    "qty": 12387.0,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 285,
+      "ext": 3530295
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 209,
+      "ext": 2588883
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 513,
+      "ext": 6354531
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 400,
+      "ext": 4954800
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 450,
+      "ext": 5574150
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 400,
+      "ext": 4954800
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 350,
+      "ext": 4335450
+     },
+     "IPC PAVING LLC": {
+      "unit": 325,
+      "ext": 4025775
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 800,
+      "ext": 9909600
+     }
+    }
+   },
+   {
+    "line": "0440",
+    "code": "7045445",
+    "desc": "PRESTRESSED CONCRETE FLORIDA I-BEAM(45\")",
+    "qty": 1135.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 45000,
+      "ext": 51075000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 50400,
+      "ext": 57204000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 50000,
+      "ext": 56750000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 42500,
+      "ext": 48237500
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 68500,
+      "ext": 77747500
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 60000,
+      "ext": 68100000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 55000,
+      "ext": 62425000
+     },
+     "IPC PAVING LLC": {
+      "unit": 67500,
+      "ext": 76612500
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 55400,
+      "ext": 62879000
+     }
+    }
+   },
+   {
+    "line": "0450",
+    "code": "7051050",
+    "desc": "42\" MASH CONCRETE BARRIER PARAPET/RAILING WALL",
+    "qty": 540.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 12500,
+      "ext": 6750000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 12500,
+      "ext": 6750000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 10200,
+      "ext": 5508000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 11297,
+      "ext": 6100380
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 11500,
+      "ext": 6210000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 13000,
+      "ext": 7020000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 12000,
+      "ext": 6480000
+     },
+     "IPC PAVING LLC": {
+      "unit": 14000,
+      "ext": 7560000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 12400,
+      "ext": 6696000
+     }
+    }
+   },
+   {
+    "line": "0460",
+    "code": "7110010",
+    "desc": "PILE DRIVING SET-UP",
+    "qty": 14.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 400000,
+      "ext": 5600000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1136200,
+      "ext": 15906800
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 250000,
+      "ext": 3500000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 500000,
+      "ext": 7000000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 250000,
+      "ext": 3500000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 275000,
+      "ext": 3850000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 250000,
+      "ext": 3500000
+     },
+     "IPC PAVING LLC": {
+      "unit": 400000,
+      "ext": 5600000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 803200,
+      "ext": 11244800
+     }
+    }
+   },
+   {
+    "line": "0470",
+    "code": "7111560",
+    "desc": "REINF. PILE TIPS (HP14 X 73)",
+    "qty": 14.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 25000,
+      "ext": 350000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 43000,
+      "ext": 602000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 27720,
+      "ext": 388080
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 19764,
+      "ext": 276696
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 52500,
+      "ext": 735000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 32500,
+      "ext": 455000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 27500,
+      "ext": 385000
+     },
+     "IPC PAVING LLC": {
+      "unit": 31500,
+      "ext": 441000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 36500,
+      "ext": 511000
+     }
+    }
+   },
+   {
+    "line": "0480",
+    "code": "7112220",
+    "desc": "STEEL H BEARING PILING (HP14 X 73)",
+    "qty": 509.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 8500,
+      "ext": 4326500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 10800,
+      "ext": 5497200
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 18944,
+      "ext": 9642496
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 7900,
+      "ext": 4021100
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 8375,
+      "ext": 4262875
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 11000,
+      "ext": 5599000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 10000,
+      "ext": 5090000
+     },
+     "IPC PAVING LLC": {
+      "unit": 11000,
+      "ext": 5599000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 10900,
+      "ext": 5548100
+     }
+    }
+   },
+   {
+    "line": "0490",
+    "code": "7120006",
+    "desc": "DRILLED SHAFT SET-UP",
+    "qty": 6.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 3000000,
+      "ext": 18000000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 3750300,
+      "ext": 22501800
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 804873,
+      "ext": 4829238
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 4000000,
+      "ext": 24000000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 1750000,
+      "ext": 10500000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 4000000,
+      "ext": 24000000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 4000000,
+      "ext": 24000000
+     },
+     "IPC PAVING LLC": {
+      "unit": 4300000,
+      "ext": 25800000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 2141700,
+      "ext": 12850200
+     }
+    }
+   },
+   {
+    "line": "0500",
+    "code": "7120010",
+    "desc": "CROSSHOLE SONIC LOGGING SETUP",
+    "qty": 6.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 250000,
+      "ext": 1500000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 191200,
+      "ext": 1147200
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 150000,
+      "ext": 900000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 500000,
+      "ext": 3000000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 200000,
+      "ext": 1200000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 600000,
+      "ext": 3600000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 500000,
+      "ext": 3000000
+     },
+     "IPC PAVING LLC": {
+      "unit": 50000,
+      "ext": 300000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 342600,
+      "ext": 2055600
+     }
+    }
+   },
+   {
+    "line": "0510",
+    "code": "7120162",
+    "desc": "DRILLED SHAFT WITH ROCK EXCAVATION - 48\" DIAMETER",
+    "qty": 141.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 140000,
+      "ext": 19740000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 115600,
+      "ext": 16299600
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 120000,
+      "ext": 16920000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 82180,
+      "ext": 11587380
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 180000,
+      "ext": 25380000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 85000,
+      "ext": 11985000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 80000,
+      "ext": 11280000
+     },
+     "IPC PAVING LLC": {
+      "unit": 88000,
+      "ext": 12408000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 111400,
+      "ext": 15707400
+     }
+    }
+   },
+   {
+    "line": "0520",
+    "code": "7120171",
+    "desc": "DRILLED SHAFT WITH WET & DRY EXCAVATION - 54\" DIAMETER",
+    "qty": 183.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 140000,
+      "ext": 25620000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 110700,
+      "ext": 20258100
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 120000,
+      "ext": 21960000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 82437,
+      "ext": 15085971
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 180000,
+      "ext": 32940000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 85000,
+      "ext": 15555000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 80000,
+      "ext": 14640000
+     },
+     "IPC PAVING LLC": {
+      "unit": 86225,
+      "ext": 15779175
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 110800,
+      "ext": 20276400
+     }
+    }
+   },
+   {
+    "line": "0530",
+    "code": "7120175",
+    "desc": "CONSTRUCTION CASING - 54\" DIAMETER",
+    "qty": 183.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 52500,
+      "ext": 9607500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 78200,
+      "ext": 14310600
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 52500,
+      "ext": 9607500
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 51000,
+      "ext": 9333000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 57500,
+      "ext": 10522500
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 56000,
+      "ext": 10248000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 52500,
+      "ext": 9607500
+     },
+     "IPC PAVING LLC": {
+      "unit": 52500,
+      "ext": 9607500
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 64200,
+      "ext": 11748600
+     }
+    }
+   },
+   {
+    "line": "0540",
+    "code": "7143618",
+    "desc": "18\" SMOOTH WALL PIPE",
+    "qty": 96.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 12400,
+      "ext": 1190400
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 13000,
+      "ext": 1248000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 17500,
+      "ext": 1680000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 9351,
+      "ext": 897696
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 12400,
+      "ext": 1190400
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 6350,
+      "ext": 609600
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 22500,
+      "ext": 2160000
+     },
+     "IPC PAVING LLC": {
+      "unit": 12500,
+      "ext": 1200000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 15900,
+      "ext": 1526400
+     }
+    }
+   },
+   {
+    "line": "0550",
+    "code": "7199100",
+    "desc": "BEVELING OF PIPE END",
+    "qty": 8.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 85000,
+      "ext": 680000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 30000,
+      "ext": 240000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 35000,
+      "ext": 280000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 88456,
+      "ext": 707648
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 85000,
+      "ext": 680000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 60000,
+      "ext": 480000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 65000,
+      "ext": 520000
+     },
+     "IPC PAVING LLC": {
+      "unit": 25000,
+      "ext": 200000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 61100,
+      "ext": 488800
+     }
+    }
+   },
+   {
+    "line": "0560",
+    "code": "7199200",
+    "desc": "4' SLOPE FLUME (6\" CURB STYLE WITH CUTOFFS)",
+    "qty": 127.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 27000,
+      "ext": 3429000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 45000,
+      "ext": 5715000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 27000,
+      "ext": 3429000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 27810,
+      "ext": 3531870
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 28000,
+      "ext": 3556000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 30000,
+      "ext": 3810000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 30000,
+      "ext": 3810000
+     },
+     "IPC PAVING LLC": {
+      "unit": 27000,
+      "ext": 3429000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 33400,
+      "ext": 4241800
+     }
+    }
+   },
+   {
+    "line": "0570",
+    "code": "7203210",
+    "desc": "CONCRETE CURB AND GUTTER(2'-0\") VERTICAL FACE",
+    "qty": 107.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 7000,
+      "ext": 749000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 6500,
+      "ext": 695500
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 7000,
+      "ext": 749000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 7210,
+      "ext": 771470
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 7215,
+      "ext": 772005
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 8000,
+      "ext": 856000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 7500,
+      "ext": 802500
+     },
+     "IPC PAVING LLC": {
+      "unit": 7000,
+      "ext": 749000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 10100,
+      "ext": 1080700
+     }
+    }
+   },
+   {
+    "line": "0580",
+    "code": "7243100",
+    "desc": "ELASTOMERIC BEARING",
+    "qty": 30.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 40000,
+      "ext": 1200000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 56400,
+      "ext": 1692000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 89252,
+      "ext": 2677560
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 150000,
+      "ext": 4500000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 47500,
+      "ext": 1425000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 60000,
+      "ext": 1800000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 52500,
+      "ext": 1575000
+     },
+     "IPC PAVING LLC": {
+      "unit": 100000,
+      "ext": 3000000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 190300,
+      "ext": 5709000
+     }
+    }
+   },
+   {
+    "line": "0590",
+    "code": "7282000",
+    "desc": "WATERPROOFING",
+    "qty": 28.3,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 12000,
+      "ext": 339600
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 25300,
+      "ext": 715990
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 2761,
+      "ext": 78136
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 10000,
+      "ext": 283000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 4500,
+      "ext": 127350
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 35000,
+      "ext": 990500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 25000,
+      "ext": 707500
+     },
+     "IPC PAVING LLC": {
+      "unit": 25000,
+      "ext": 707500
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 27000,
+      "ext": 764100
+     }
+    }
+   },
+   {
+    "line": "0600",
+    "code": "8011210",
+    "desc": "AGGREGATE UNDERDRAIN(AGG#789)WITH 4\"PERF.PIPE FOR STRUC",
+    "qty": 121.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 15500,
+      "ext": 1875500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 14200,
+      "ext": 1718200
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 15547,
+      "ext": 1881187
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 12500,
+      "ext": 1512500
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 9500,
+      "ext": 1149500
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 12500,
+      "ext": 1512500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 11000,
+      "ext": 1331000
+     },
+     "IPC PAVING LLC": {
+      "unit": 15000,
+      "ext": 1815000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 9200,
+      "ext": 1113200
+     }
+    }
+   },
+   {
+    "line": "0610",
+    "code": "8034120",
+    "desc": "12\" TEMPORARY PIPE SLOPE DRAIN",
+    "qty": 570.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 1500,
+      "ext": 855000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 4500,
+      "ext": 2565000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 2000,
+      "ext": 1140000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 100,
+      "ext": 57000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 1500,
+      "ext": 855000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 4000,
+      "ext": 2280000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1000,
+      "ext": 570000
+     },
+     "IPC PAVING LLC": {
+      "unit": 2500,
+      "ext": 1425000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 4900,
+      "ext": 2793000
+     }
+    }
+   },
+   {
+    "line": "0620",
+    "code": "8041010",
+    "desc": "RIP-RAP (CLASS A)",
+    "qty": 91.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 7600,
+      "ext": 691600
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 9500,
+      "ext": 864500
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 13500,
+      "ext": 1228500
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 8500,
+      "ext": 773500
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 7600,
+      "ext": 691600
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 8200,
+      "ext": 746200
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 12500,
+      "ext": 1137500
+     },
+     "IPC PAVING LLC": {
+      "unit": 12000,
+      "ext": 1092000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 14600,
+      "ext": 1328600
+     }
+    }
+   },
+   {
+    "line": "0630",
+    "code": "8041020",
+    "desc": "RIP-RAP (CLASS B)",
+    "qty": 1671.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 7600,
+      "ext": 12699600
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 9500,
+      "ext": 15874500
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 14500,
+      "ext": 24229500
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 8500,
+      "ext": 14203500
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 7600,
+      "ext": 12699600
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 8150,
+      "ext": 13618650
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 10000,
+      "ext": 16710000
+     },
+     "IPC PAVING LLC": {
+      "unit": 9350,
+      "ext": 15623850
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 11600,
+      "ext": 19383600
+     }
+    }
+   },
+   {
+    "line": "0640",
+    "code": "8048110",
+    "desc": "GEOTEXTILE FOR EROSION CONTROL UNDER RIPRAP(CLASS 1)TYPE C",
+    "qty": 68.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 1000,
+      "ext": 68000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 900,
+      "ext": 61200
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 700,
+      "ext": 47600
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 400,
+      "ext": 27200
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 1000,
+      "ext": 68000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 400,
+      "ext": 27200
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 700,
+      "ext": 47600
+     },
+     "IPC PAVING LLC": {
+      "unit": 300,
+      "ext": 20400
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1200,
+      "ext": 81600
+     }
+    }
+   },
+   {
+    "line": "0650",
+    "code": "8048210",
+    "desc": "GEOTEXTILE FOR EROSION CONTROL UNDER RIPRAP(CLASS 2)TYPE C",
+    "qty": 2020.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 500,
+      "ext": 1010000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 900,
+      "ext": 1818000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 800,
+      "ext": 1616000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 400,
+      "ext": 808000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 500,
+      "ext": 1010000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 400,
+      "ext": 808000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 700,
+      "ext": 1414000
+     },
+     "IPC PAVING LLC": {
+      "unit": 300,
+      "ext": 606000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1200,
+      "ext": 2424000
+     }
+    }
+   },
+   {
+    "line": "0660",
+    "code": "8051151",
+    "desc": "MT3 LEADING END TREATMENT TL3",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 320000,
+      "ext": 1280000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 325894,
+      "ext": 1303576
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 296267,
+      "ext": 1185068
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 320000,
+      "ext": 1280000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 320000,
+      "ext": 1280000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 340000,
+      "ext": 1360000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 320000,
+      "ext": 1280000
+     },
+     "IPC PAVING LLC": {
+      "unit": 320000,
+      "ext": 1280000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 385500,
+      "ext": 1542000
+     }
+    }
+   },
+   {
+    "line": "0670",
+    "code": "8052100",
+    "desc": "MGS3 GR STANDARD SHOULDER",
+    "qty": 1575.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 2700,
+      "ext": 4252500
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2890,
+      "ext": 4551278
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 2627,
+      "ext": 4137525
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 2700,
+      "ext": 4252500
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 2700,
+      "ext": 4252500
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 3000,
+      "ext": 4725000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 2700,
+      "ext": 4252500
+     },
+     "IPC PAVING LLC": {
+      "unit": 2700,
+      "ext": 4252500
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 3200,
+      "ext": 5040000
+     }
+    }
+   },
+   {
+    "line": "0680",
+    "code": "8053253",
+    "desc": "MTBBC3 MASH THRIE-BEAM BARRIER CONNECTOR TL3",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 285000,
+      "ext": 1140000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 371099,
+      "ext": 1484397
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 337363,
+      "ext": 1349452
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 285000,
+      "ext": 1140000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 285000,
+      "ext": 1140000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 410000,
+      "ext": 1640000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 285000,
+      "ext": 1140000
+     },
+     "IPC PAVING LLC": {
+      "unit": 285000,
+      "ext": 1140000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 406900,
+      "ext": 1627600
+     }
+    }
+   },
+   {
+    "line": "0690",
+    "code": "8053257",
+    "desc": "FLUME INLET AT GUARDRAIL (HANDWORK)",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 300000,
+      "ext": 1200000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 230000,
+      "ext": 920000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 300000,
+      "ext": 1200000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 309000,
+      "ext": 1236000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 529843,
+      "ext": 2119372
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 350000,
+      "ext": 1400000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 420000,
+      "ext": 1680000
+     },
+     "IPC PAVING LLC": {
+      "unit": 300000,
+      "ext": 1200000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 865200,
+      "ext": 3460800
+     }
+    }
+   },
+   {
+    "line": "0700",
+    "code": "8055250",
+    "desc": "NON-MOW STRIP UNDER GUARDRAIL",
+    "qty": 158.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 10600,
+      "ext": 1674800
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 8000,
+      "ext": 1264000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 6912,
+      "ext": 1092096
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 10918,
+      "ext": 1725044
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 13500,
+      "ext": 2133000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 13000,
+      "ext": 2054000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 20000,
+      "ext": 3160000
+     },
+     "IPC PAVING LLC": {
+      "unit": 11950,
+      "ext": 1888100
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 13900,
+      "ext": 2196200
+     }
+    }
+   },
+   {
+    "line": "0710",
+    "code": "8061110",
+    "desc": "WOVEN WIRE FENCE - TYPE 1 WITH 1 STRAND BARBED",
+    "qty": 4453.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 995,
+      "ext": 4430735
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 1969,
+      "ext": 8767957
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 1200,
+      "ext": 5343600
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 1500,
+      "ext": 6679500
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 995,
+      "ext": 4430735
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1450,
+      "ext": 6456850
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 995,
+      "ext": 4430735
+     },
+     "IPC PAVING LLC": {
+      "unit": 995,
+      "ext": 4430735
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 2100,
+      "ext": 9351300
+     }
+    }
+   },
+   {
+    "line": "0720",
+    "code": "8065156",
+    "desc": "2\" GALVANIZED STEEL TUBE GATE WITH 6 BARS -16'WIDE",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 180000,
+      "ext": 720000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 100000,
+      "ext": 400000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 250000,
+      "ext": 1000000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 250000,
+      "ext": 1000000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 200000,
+      "ext": 800000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 250000,
+      "ext": 1000000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 180000,
+      "ext": 720000
+     },
+     "IPC PAVING LLC": {
+      "unit": 180000,
+      "ext": 720000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 305900,
+      "ext": 1223600
+     }
+    }
+   },
+   {
+    "line": "0730",
+    "code": "8068301",
+    "desc": "TEMPORARY BARRIER FENCE (ORANGE)",
+    "qty": 679.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 240,
+      "ext": 162960
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 525,
+      "ext": 356475
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 400,
+      "ext": 271600
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 400,
+      "ext": 271600
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 400,
+      "ext": 271600
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 500,
+      "ext": 339500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 400,
+      "ext": 271600
+     },
+     "IPC PAVING LLC": {
+      "unit": 1000,
+      "ext": 679000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 245,
+      "ext": 166355
+     }
+    }
+   },
+   {
+    "line": "0740",
+    "code": "8091010",
+    "desc": "RIGHT OF WAY MARKER(REBAR AND CAP)",
+    "qty": 11.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 20000,
+      "ext": 220000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 15000,
+      "ext": 165000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 23690,
+      "ext": 260590
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 15000,
+      "ext": 165000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 15000,
+      "ext": 165000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 25000,
+      "ext": 275000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 11500,
+      "ext": 126500
+     },
+     "IPC PAVING LLC": {
+      "unit": 12500,
+      "ext": 137500
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 24500,
+      "ext": 269500
+     }
+    }
+   },
+   {
+    "line": "0750",
+    "code": "8091050",
+    "desc": "RIGHT OF WAY PLAT",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 700000,
+      "ext": 700000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 550000,
+      "ext": 550000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 250000,
+      "ext": 250000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 500000,
+      "ext": 500000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 377500,
+      "ext": 377500
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 350000,
+      "ext": 350000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 469775,
+      "ext": 469775
+     },
+     "IPC PAVING LLC": {
+      "unit": 450000,
+      "ext": 450000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 917900,
+      "ext": 917900
+     }
+    }
+   },
+   {
+    "line": "0760",
+    "code": "8100100",
+    "desc": "PERMANENT COVER",
+    "qty": 4.241,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 140464,
+      "ext": 595708
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 450000,
+      "ext": 1908450
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 134968,
+      "ext": 572399
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 135000,
+      "ext": 572535
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 160000,
+      "ext": 678560
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 155000,
+      "ext": 657355
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 160340,
+      "ext": 680002
+     },
+     "IPC PAVING LLC": {
+      "unit": 133377,
+      "ext": 565652
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 226300,
+      "ext": 959738
+     }
+    }
+   },
+   {
+    "line": "0770",
+    "code": "8100200",
+    "desc": "TEMPORARY COVER",
+    "qty": 2.12,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 92642,
+      "ext": 196401
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 400000,
+      "ext": 848000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 125000,
+      "ext": 265000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 125000,
+      "ext": 265000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 130000,
+      "ext": 275600
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 145000,
+      "ext": 307400
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 130000,
+      "ext": 275600
+     },
+     "IPC PAVING LLC": {
+      "unit": 121462,
+      "ext": 257499
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 183500,
+      "ext": 389020
+     }
+    }
+   },
+   {
+    "line": "0780",
+    "code": "8104005",
+    "desc": "FERTILIZER (NITROGEN)",
+    "qty": 424.0,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 123,
+      "ext": 52152
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2400,
+      "ext": 1017600
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 325,
+      "ext": 137800
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 325,
+      "ext": 137800
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 500,
+      "ext": 212000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 375,
+      "ext": 159000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 500,
+      "ext": 212000
+     },
+     "IPC PAVING LLC": {
+      "unit": 325,
+      "ext": 137800
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 300,
+      "ext": 127200
+     }
+    }
+   },
+   {
+    "line": "0790",
+    "code": "8104010",
+    "desc": "FERTILIZER (PHOSPHORIC ACID)",
+    "qty": 424.0,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 123,
+      "ext": 52152
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2400,
+      "ext": 1017600
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 325,
+      "ext": 137800
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 325,
+      "ext": 137800
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 500,
+      "ext": 212000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 375,
+      "ext": 159000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 500,
+      "ext": 212000
+     },
+     "IPC PAVING LLC": {
+      "unit": 325,
+      "ext": 137800
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 300,
+      "ext": 127200
+     }
+    }
+   },
+   {
+    "line": "0800",
+    "code": "8104015",
+    "desc": "FERTILIZER (POTASH)",
+    "qty": 424.0,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 124,
+      "ext": 52576
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2400,
+      "ext": 1017600
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 325,
+      "ext": 137800
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 325,
+      "ext": 137800
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 500,
+      "ext": 212000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 375,
+      "ext": 159000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 500,
+      "ext": 212000
+     },
+     "IPC PAVING LLC": {
+      "unit": 325,
+      "ext": 137800
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 300,
+      "ext": 127200
+     }
+    }
+   },
+   {
+    "line": "0810",
+    "code": "8105005",
+    "desc": "AGRICULTURAL GRANULAR LIME",
+    "qty": 8481.0,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 100,
+      "ext": 848100
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 200,
+      "ext": 1696200
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 40,
+      "ext": 339240
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 40,
+      "ext": 339240
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 35,
+      "ext": 296835
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 60,
+      "ext": 508860
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 35,
+      "ext": 296835
+     },
+     "IPC PAVING LLC": {
+      "unit": 40,
+      "ext": 339240
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 40,
+      "ext": 339240
+     }
+    }
+   },
+   {
+    "line": "0820",
+    "code": "8109050",
+    "desc": "SELECTIVE WATERING",
+    "qty": 54300.0,
+    "unit": "GAL",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 30,
+      "ext": 1629000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 25,
+      "ext": 1357500
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 9,
+      "ext": 488700
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 9,
+      "ext": 488700
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 10,
+      "ext": 543000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 10,
+      "ext": 543000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 10,
+      "ext": 543000
+     },
+     "IPC PAVING LLC": {
+      "unit": 9,
+      "ext": 488700
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 12,
+      "ext": 651600
+     }
+    }
+   },
+   {
+    "line": "0830",
+    "code": "8109901",
+    "desc": "MOWING",
+    "qty": 12.724,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 45151,
+      "ext": 574501
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 150000,
+      "ext": 1908600
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 44986,
+      "ext": 572402
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 45000,
+      "ext": 572580
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 40000,
+      "ext": 508960
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 52500,
+      "ext": 668010
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 40019,
+      "ext": 509202
+     },
+     "IPC PAVING LLC": {
+      "unit": 44774,
+      "ext": 569704
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 91700,
+      "ext": 1166791
+     }
+    }
+   },
+   {
+    "line": "0840",
+    "code": "8151101",
+    "desc": "TURF REINFORCEMENT MATTING (TRM) TYPE 1",
+    "qty": 0.398,
+    "unit": "MSY",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 426350,
+      "ext": 169687
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 386500,
+      "ext": 153827
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 452261,
+      "ext": 180000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 450000,
+      "ext": 179100
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 400000,
+      "ext": 159200
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 520000,
+      "ext": 206960
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 402010,
+      "ext": 160000
+     },
+     "IPC PAVING LLC": {
+      "unit": 440955,
+      "ext": 175500
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 547400,
+      "ext": 217865
+     }
+    }
+   },
+   {
+    "line": "0850",
+    "code": "8151102",
+    "desc": "TURF REINFORCEMENT MATTING (TRM) TYPE 2",
+    "qty": 1.172,
+    "unit": "MSY",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 426350,
+      "ext": 499682
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 386500,
+      "ext": 452978
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 479181,
+      "ext": 561600
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 480000,
+      "ext": 562560
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 400000,
+      "ext": 468800
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 555000,
+      "ext": 650460
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 402730,
+      "ext": 472000
+     },
+     "IPC PAVING LLC": {
+      "unit": 479181,
+      "ext": 561600
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 641400,
+      "ext": 751721
+     }
+    }
+   },
+   {
+    "line": "0860",
+    "code": "8151110",
+    "desc": "TEMPORARY EROSION CONTROL BLANKET (ECB)",
+    "qty": 9.839,
+    "unit": "MSY",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 181574,
+      "ext": 1786507
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 200000,
+      "ext": 1967800
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 174662,
+      "ext": 1718499
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 175000,
+      "ext": 1721825
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 170000,
+      "ext": 1672630
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 210000,
+      "ext": 2066190
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 170017,
+      "ext": 1672797
+     },
+     "IPC PAVING LLC": {
+      "unit": 179109,
+      "ext": 1762253
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 238600,
+      "ext": 2347585
+     }
+    }
+   },
+   {
+    "line": "0870",
+    "code": "8151203",
+    "desc": "HYDRAULIC EROSION CONTROL PRODUCT (HECP) - TYPE 3",
+    "qty": 4.241,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 299229,
+      "ext": 1269030
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 350000,
+      "ext": 1484350
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 289932,
+      "ext": 1229602
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 290000,
+      "ext": 1229890
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 360000,
+      "ext": 1526760
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 335000,
+      "ext": 1420735
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 360764,
+      "ext": 1530000
+     },
+     "IPC PAVING LLC": {
+      "unit": 289932,
+      "ext": 1229602
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 513900,
+      "ext": 2179450
+     }
+    }
+   },
+   {
+    "line": "0880",
+    "code": "8152007",
+    "desc": "SEDIMENT TUBES FOR DITCH CHECKS",
+    "qty": 250.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 1500,
+      "ext": 375000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2000,
+      "ext": 500000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 1400,
+      "ext": 350000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 1400,
+      "ext": 350000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 1500,
+      "ext": 375000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 1600,
+      "ext": 400000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 950,
+      "ext": 237500
+     },
+     "IPC PAVING LLC": {
+      "unit": 1400,
+      "ext": 350000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 1600,
+      "ext": 400000
+     }
+    }
+   },
+   {
+    "line": "0890",
+    "code": "8153000",
+    "desc": "SILT FENCE",
+    "qty": 3331.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 484,
+      "ext": 1612204
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 475,
+      "ext": 1582225
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 300,
+      "ext": 999300
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 300,
+      "ext": 999300
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 300,
+      "ext": 999300
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 375,
+      "ext": 1249125
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 400,
+      "ext": 1332400
+     },
+     "IPC PAVING LLC": {
+      "unit": 300,
+      "ext": 999300
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 360,
+      "ext": 1199160
+     }
+    }
+   },
+   {
+    "line": "0900",
+    "code": "8153090",
+    "desc": "REPLACE/REPAIR SILT FENCE",
+    "qty": 333.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 377,
+      "ext": 125541
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 475,
+      "ext": 158175
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 425,
+      "ext": 141525
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 425,
+      "ext": 141525
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 300,
+      "ext": 99900
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 700,
+      "ext": 233100
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 300,
+      "ext": 99900
+     },
+     "IPC PAVING LLC": {
+      "unit": 425,
+      "ext": 141525
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 360,
+      "ext": 119880
+     }
+    }
+   },
+   {
+    "line": "0910",
+    "code": "8154010",
+    "desc": "CLEANING SILT BASINS",
+    "qty": 94.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 10000,
+      "ext": 940000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 10000,
+      "ext": 940000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 5000,
+      "ext": 470000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 2977,
+      "ext": 279838
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 10000,
+      "ext": 940000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 2000,
+      "ext": 188000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 8000,
+      "ext": 752000
+     },
+     "IPC PAVING LLC": {
+      "unit": 9000,
+      "ext": 846000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 10400,
+      "ext": 977600
+     }
+    }
+   },
+   {
+    "line": "0920",
+    "code": "8154050",
+    "desc": "REMOVAL OF SILT RETAINED BY SILT FENCE",
+    "qty": 1163.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 400,
+      "ext": 465200
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 475,
+      "ext": 552425
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 1000,
+      "ext": 1163000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 394,
+      "ext": 458222
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 400,
+      "ext": 465200
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 500,
+      "ext": 581500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 800,
+      "ext": 930400
+     },
+     "IPC PAVING LLC": {
+      "unit": 1100,
+      "ext": 1279300
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 950,
+      "ext": 1104850
+     }
+    }
+   },
+   {
+    "line": "0930",
+    "code": "8154155",
+    "desc": "INLET FILTER CLEANING",
+    "qty": 50.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 10000,
+      "ext": 500000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 22500,
+      "ext": 1125000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 20000,
+      "ext": 1000000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 6106,
+      "ext": 305300
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 10000,
+      "ext": 500000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 17500,
+      "ext": 875000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 28500,
+      "ext": 1425000
+     },
+     "IPC PAVING LLC": {
+      "unit": 17900,
+      "ext": 895000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 18400,
+      "ext": 920000
+     }
+    }
+   },
+   {
+    "line": "0940",
+    "code": "8156210",
+    "desc": "INLET STRUCTURE FILTER - TYPE B",
+    "qty": 38.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 24000,
+      "ext": 912000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 45000,
+      "ext": 1710000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 5000,
+      "ext": 190000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 30000,
+      "ext": 1140000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 24000,
+      "ext": 912000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 10000,
+      "ext": 380000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 35000,
+      "ext": 1330000
+     },
+     "IPC PAVING LLC": {
+      "unit": 12500,
+      "ext": 475000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 36700,
+      "ext": 1394600
+     }
+    }
+   },
+   {
+    "line": "0950",
+    "code": "8156410",
+    "desc": "AGGREGATE NO.5 OR 57 FOR EROSION CONTROL",
+    "qty": 94.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 7000,
+      "ext": 658000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 9500,
+      "ext": 893000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 14500,
+      "ext": 1363000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 5539,
+      "ext": 520666
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 7000,
+      "ext": 658000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 7050,
+      "ext": 662700
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 11000,
+      "ext": 1034000
+     },
+     "IPC PAVING LLC": {
+      "unit": 13500,
+      "ext": 1269000
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 8300,
+      "ext": 780200
+     }
+    }
+   },
+   {
+    "line": "0960",
+    "code": "8156490",
+    "desc": "STABILIZED CONSTRUCTION ENTRANCE ( ) indicates item is bid as Lump Sum",
+    "qty": 550.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO INFRASTRUCTURE, INC.": {
+      "unit": 1000,
+      "ext": 550000
+     },
+     "COOGLER CONSTRUCTION, INC.": {
+      "unit": 2000,
+      "ext": 1100000
+     },
+     "MOUNTAIN CREEK CONTRACTORS, INC.": {
+      "unit": 4000,
+      "ext": 2200000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 1000,
+      "ext": 550000
+     },
+     "DANE CONSTRUCTION, LLC": {
+      "unit": 1000,
+      "ext": 550000
+     },
+     "EAGLE CONSTRUCTION COMPANY": {
+      "unit": 2875,
+      "ext": 1581250
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 2000,
+      "ext": 1100000
+     },
+     "IPC PAVING LLC": {
+      "unit": 2450,
+      "ext": 1347500
+     },
+     "AOS SPECIALTY CONTRACTORS, INC.": {
+      "unit": 2800,
+      "ext": 1540000
+     }
+    }
+   }
+  ],
+  "nItems": 96,
+  "reconciled": true,
+  "hardware": 0,
+  "residuals": {
+   "PALMETTO INFRASTRUCTURE, INC.": 0.0,
+   "COOGLER CONSTRUCTION, INC.": 0.0,
+   "MOUNTAIN CREEK CONTRACTORS, INC.": 0.0,
+   "UNITED INFRASTRUCTURE GROUP, INC.": 0.0,
+   "DANE CONSTRUCTION, LLC": 0.0,
+   "EAGLE CONSTRUCTION COMPANY": 0.0,
+   "REEVES CONSTRUCTION COMPANY": 0.0,
+   "IPC PAVING LLC": 0.0,
+   "AOS SPECIALTY CONTRACTORS, INC.": 0.0
+  },
+  "badLines": []
+ }
+]

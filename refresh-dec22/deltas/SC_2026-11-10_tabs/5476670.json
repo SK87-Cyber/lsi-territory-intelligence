@@ -1,0 +1,853 @@
+[
+ {
+  "call": "230",
+  "cid": "5476670",
+  "county_raw": "District 4",
+  "desc": "",
+  "tip": "",
+  "let": "November 10, 2026",
+  "ranking": [
+   {
+    "name": "CEKRA, INC.",
+    "total": 185842000
+   },
+   {
+    "name": "OLYMPUS PAINTING CONTRACTORS, INC.",
+    "total": 206403400
+   },
+   {
+    "name": "SAFFO CONTRACTORS, INC.",
+    "total": 234977700
+   },
+   {
+    "name": "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,",
+    "total": 236163411
+   },
+   {
+    "name": "ELITE INDUSTRIAL PAINTING, INC.",
+    "total": 263235700
+   },
+   {
+    "name": "SOUTHERN ROAD & BRIDGE, LLC",
+    "total": 275598500
+   },
+   {
+    "name": "UNITED INFRASTRUCTURE GROUP, INC.",
+    "total": 309705263
+   }
+  ],
+  "items": [
+   {
+    "line": "0010",
+    "code": "1031000",
+    "desc": "MOBILIZATION",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 9600000,
+      "ext": 9600000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 7000000,
+      "ext": 7000000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 11748886,
+      "ext": 11748886
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 20000000,
+      "ext": 20000000
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 17200000,
+      "ext": 17200000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 27000000,
+      "ext": 27000000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 15494414,
+      "ext": 15494414
+     }
+    }
+   },
+   {
+    "line": "0020",
+    "code": "1032010",
+    "desc": "BONDS AND INSURANCE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 3800000,
+      "ext": 3800000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 2000000,
+      "ext": 2000000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 4699554,
+      "ext": 4699554
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 2232311,
+      "ext": 2232311
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 2937700,
+      "ext": 2937700
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 2500000,
+      "ext": 2500000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 9296649,
+      "ext": 9296649
+     }
+    }
+   },
+   {
+    "line": "0030",
+    "code": "1080300",
+    "desc": "CPM PROGRESS SCHEDULE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 2500000,
+      "ext": 2500000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 750000,
+      "ext": 750000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 500000,
+      "ext": 500000
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 500000,
+      "ext": 500000
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 1200000,
+      "ext": 1200000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 1500000,
+      "ext": 1500000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 1000,
+      "ext": 1000
+     }
+    }
+   },
+   {
+    "line": "0040",
+    "code": "2028200",
+    "desc": "REMOVAL & DISPOSAL OF DESIGNATED PORTIONS OF EXISTING BRIDGE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 6300000,
+      "ext": 6300000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 7700000,
+      "ext": 7700000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 5000000,
+      "ext": 5000000
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 3000000,
+      "ext": 3000000
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 7000000,
+      "ext": 7000000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 2500000,
+      "ext": 2500000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 15000000,
+      "ext": 15000000
+     }
+    }
+   },
+   {
+    "line": "0050",
+    "code": "6011000",
+    "desc": "TRAFFIC CONTROL",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 8500000,
+      "ext": 8500000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 13500000,
+      "ext": 13500000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 6000000,
+      "ext": 6000000
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 10500000,
+      "ext": 10500000
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 9000000,
+      "ext": 9000000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 26420000,
+      "ext": 26420000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 66315700,
+      "ext": 66315700
+     }
+    }
+   },
+   {
+    "line": "0060",
+    "code": "7013400",
+    "desc": "SPALL REPAIR",
+    "qty": 300.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 32500,
+      "ext": 9750000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 35000,
+      "ext": 10500000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 45000,
+      "ext": 13500000
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 50000,
+      "ext": 15000000
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 27000,
+      "ext": 8100000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 65000,
+      "ext": 19500000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 27500,
+      "ext": 8250000
+     }
+    }
+   },
+   {
+    "line": "0070",
+    "code": "7013446",
+    "desc": "EPOXY CRACK INJECTION",
+    "qty": 300.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 10000,
+      "ext": 3000000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 11000,
+      "ext": 3300000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 10000,
+      "ext": 3000000
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 15000,
+      "ext": 4500000
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 15000,
+      "ext": 4500000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 12500,
+      "ext": 3750000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 8500,
+      "ext": 2550000
+     }
+    }
+   },
+   {
+    "line": "0080",
+    "code": "7031200",
+    "desc": "REINF. STEEL FOR STRUCTURES (BRIDGE)",
+    "qty": 1000.0,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 800,
+      "ext": 800000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 1200,
+      "ext": 1200000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 500,
+      "ext": 500000
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 500,
+      "ext": 500000
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 1400,
+      "ext": 1400000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 500,
+      "ext": 500000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 245,
+      "ext": 245000
+     }
+    }
+   },
+   {
+    "line": "0090",
+    "code": "7093900",
+    "desc": "CLEANING AND PAINTING EXISTING STEEL BEARINGS",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 16800000,
+      "ext": 16800000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 3360000,
+      "ext": 3360000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 5000000,
+      "ext": 5000000
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 3000000,
+      "ext": 3000000
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 16500000,
+      "ext": 16500000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 17500000,
+      "ext": 17500000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 8100000,
+      "ext": 8100000
+     }
+    }
+   },
+   {
+    "line": "0100",
+    "code": "7101001",
+    "desc": "CLEANING AND PAINTING EXISTING STRUCTURAL STEEL - BRIDGE #1",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 13500000,
+      "ext": 13500000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 24250000,
+      "ext": 24250000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 26963758,
+      "ext": 26963758
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 23468800,
+      "ext": 23468800
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 25600000,
+      "ext": 25600000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 30000000,
+      "ext": 30000000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 30000000,
+      "ext": 30000000
+     }
+    }
+   },
+   {
+    "line": "0110",
+    "code": "7101002",
+    "desc": "CLEANING AND PAINTING EXISTING STRUCTURAL STEEL - BRIDGE #2",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 13500000,
+      "ext": 13500000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 24250000,
+      "ext": 24250000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 26963758,
+      "ext": 26963758
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 23468800,
+      "ext": 23468800
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 25600000,
+      "ext": 25600000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 30000000,
+      "ext": 30000000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 30000000,
+      "ext": 30000000
+     }
+    }
+   },
+   {
+    "line": "0120",
+    "code": "7101003",
+    "desc": "CLEANING AND PAINTING EXISTING STRUCTURAL STEEL - BRIDGE #3",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 26000000,
+      "ext": 26000000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 34160000,
+      "ext": 34160000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 42130872,
+      "ext": 42130872
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 37002000,
+      "ext": 37002000
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 45700000,
+      "ext": 45700000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 33300000,
+      "ext": 33300000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 38000000,
+      "ext": 38000000
+     }
+    }
+   },
+   {
+    "line": "0130",
+    "code": "7101004",
+    "desc": "CLEANING AND PAINTING EXISTING STRUCTURAL STEEL - BRIDGE #4",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 26000000,
+      "ext": 26000000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 34160000,
+      "ext": 34160000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 42130872,
+      "ext": 42130872
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 37002000,
+      "ext": 37002000
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 45700000,
+      "ext": 45700000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 33300000,
+      "ext": 33300000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 38000000,
+      "ext": 38000000
+     }
+    }
+   },
+   {
+    "line": "0140",
+    "code": "7232320",
+    "desc": "COMPRESSION SEAL JOINT",
+    "qty": 882.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 16500,
+      "ext": 14553000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 8700,
+      "ext": 7673400
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 10000,
+      "ext": 8820000
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 12000,
+      "ext": 10584000
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 15500,
+      "ext": 13671000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 12500,
+      "ext": 11025000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 13500,
+      "ext": 11907000
+     }
+    }
+   },
+   {
+    "line": "0150",
+    "code": "7260800",
+    "desc": "CONCRETE CLASS 4000 FOR FULL DEPTH DECK PATCHING",
+    "qty": 5.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 480000,
+      "ext": 2400000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 370000,
+      "ext": 1850000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 500000,
+      "ext": 2500000
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 2500000,
+      "ext": 12500000
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 650000,
+      "ext": 3250000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 450000,
+      "ext": 2250000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 650000,
+      "ext": 3250000
+     }
+    }
+   },
+   {
+    "line": "0160",
+    "code": "7260850",
+    "desc": "CONCRETE CLASS 4000 FOR PARTIAL DEPTH DECK PATCHING",
+    "qty": 10.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 150000,
+      "ext": 1500000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 130000,
+      "ext": 1300000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 150000,
+      "ext": 1500000
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 155000,
+      "ext": 1550000
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 220000,
+      "ext": 2200000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 115000,
+      "ext": 1150000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 60000,
+      "ext": 600000
+     }
+    }
+   },
+   {
+    "line": "0170",
+    "code": "7261127",
+    "desc": "RESEAL DECK EXPANSION JOINT",
+    "qty": 624.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 8500,
+      "ext": 5304000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 7500,
+      "ext": 4680000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 5000,
+      "ext": 3120000
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 9500,
+      "ext": 5928000
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 8000,
+      "ext": 4992000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 6500,
+      "ext": 4056000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 7000,
+      "ext": 4368000
+     }
+    }
+   },
+   {
+    "line": "0180",
+    "code": "8058051",
+    "desc": "PAINT CONCRETE MEDIAN BARRIER",
+    "qty": 825.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 3600,
+      "ext": 2970000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 4000,
+      "ext": 3300000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 2000,
+      "ext": 1650000
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 2700,
+      "ext": 2227500
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 2200,
+      "ext": 1815000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 4500,
+      "ext": 3712500
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 3500,
+      "ext": 2887500
+     }
+    }
+   },
+   {
+    "line": "0190",
+    "code": "8990022",
+    "desc": "BR018 - BEAM END WEB AND FLANGE REPAIR",
+    "qty": 93.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 155000,
+      "ext": 14415000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 190000,
+      "ext": 17670000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 250000,
+      "ext": 23250000
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 200000,
+      "ext": 18600000
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 240000,
+      "ext": 22320000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 245000,
+      "ext": 22785000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 180000,
+      "ext": 16740000
+     }
+    }
+   },
+   {
+    "line": "0200",
+    "code": "8990023",
+    "desc": "BR040 \u2013 CORROSION INHIBITING BONDING AGENT",
+    "qty": 100.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 3500,
+      "ext": 350000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 3000,
+      "ext": 300000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 10000,
+      "ext": 1000000
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 4000,
+      "ext": 400000
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 2500,
+      "ext": 250000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 3500,
+      "ext": 350000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 2000,
+      "ext": 200000
+     }
+    }
+   },
+   {
+    "line": "0210",
+    "code": "8990082",
+    "desc": "STEEL GIRDER WELD REPAIR ( ) indicates item is bid as Lump Sum",
+    "qty": 10.0,
+    "unit": "EACH",
+    "lump": false,
+    "prices": {
+     "CEKRA, INC.": {
+      "unit": 430000,
+      "ext": 4300000
+     },
+     "OLYMPUS PAINTING CONTRACTORS, INC.": {
+      "unit": 350000,
+      "ext": 3500000
+     },
+     "SAFFO CONTRACTORS, INC.": {
+      "unit": 500000,
+      "ext": 5000000
+     },
+     "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": {
+      "unit": 420000,
+      "ext": 4200000
+     },
+     "ELITE INDUSTRIAL PAINTING, INC.": {
+      "unit": 430000,
+      "ext": 4300000
+     },
+     "SOUTHERN ROAD & BRIDGE, LLC": {
+      "unit": 250000,
+      "ext": 2500000
+     },
+     "UNITED INFRASTRUCTURE GROUP, INC.": {
+      "unit": 850000,
+      "ext": 8500000
+     }
+    }
+   }
+  ],
+  "nItems": 21,
+  "reconciled": true,
+  "hardware": 0,
+  "residuals": {
+   "CEKRA, INC.": 0.0,
+   "OLYMPUS PAINTING CONTRACTORS, INC.": 0.0,
+   "SAFFO CONTRACTORS, INC.": 0.0,
+   "M & J CONSTRUCTION CO. OF PINELLAS COUNTY,": 0.0,
+   "ELITE INDUSTRIAL PAINTING, INC.": 0.0,
+   "SOUTHERN ROAD & BRIDGE, LLC": 0.0,
+   "UNITED INFRASTRUCTURE GROUP, INC.": 0.0
+  },
+  "badLines": []
+ }
+]

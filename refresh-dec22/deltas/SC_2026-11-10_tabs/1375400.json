@@ -1,0 +1,732 @@
+[
+ {
+  "call": "030",
+  "cid": "1375400",
+  "county_raw": "Chesterfield",
+  "desc": "",
+  "tip": "",
+  "let": "November 10, 2026",
+  "ranking": [
+   {
+    "name": "LORR CONSTRUCTION, INC.",
+    "total": 245379800
+   },
+   {
+    "name": "CEKRA, INC.",
+    "total": 318763900
+   }
+  ],
+  "items": [
+   {
+    "line": "0010",
+    "code": "1031000",
+    "desc": "MOBILIZATION",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 12260000,
+      "ext": 12260000
+     },
+     "CEKRA, INC.": {
+      "unit": 15500000,
+      "ext": 15500000
+     }
+    }
+   },
+   {
+    "line": "0020",
+    "code": "1032010",
+    "desc": "BONDS AND INSURANCE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 7360000,
+      "ext": 7360000
+     },
+     "CEKRA, INC.": {
+      "unit": 6200000,
+      "ext": 6200000
+     }
+    }
+   },
+   {
+    "line": "0030",
+    "code": "1033000",
+    "desc": "RAILROAD INSURANCE 01",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 1610000,
+      "ext": 1610000
+     },
+     "CEKRA, INC.": {
+      "unit": 9600000,
+      "ext": 9600000
+     }
+    }
+   },
+   {
+    "line": "0040",
+    "code": "2021000",
+    "desc": "REMOVAL OF STRUCTURES & OBSTRUCTIONS",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 1675000,
+      "ext": 1675000
+     },
+     "CEKRA, INC.": {
+      "unit": 8000000,
+      "ext": 8000000
+     }
+    }
+   },
+   {
+    "line": "0050",
+    "code": "2028200",
+    "desc": "REMOVAL & DISPOSAL OF DESIGNATED PORTIONS OF EXISTING BRIDGE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 6690000,
+      "ext": 6690000
+     },
+     "CEKRA, INC.": {
+      "unit": 8000000,
+      "ext": 8000000
+     }
+    }
+   },
+   {
+    "line": "0060",
+    "code": "4011004",
+    "desc": "LIQUID ASPHALT BINDER PG64-22",
+    "qty": 4.8,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 100000,
+      "ext": 480000
+     },
+     "CEKRA, INC.": {
+      "unit": 85000,
+      "ext": 408000
+     }
+    }
+   },
+   {
+    "line": "0070",
+    "code": "4013120",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT 2.0\"",
+    "qty": 712.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 3000,
+      "ext": 2136000
+     },
+     "CEKRA, INC.": {
+      "unit": 1800,
+      "ext": 1281600
+     }
+    }
+   },
+   {
+    "line": "0080",
+    "code": "4040320",
+    "desc": "ASPHALT SURFACE COURSE TYPE B",
+    "qty": 78.4,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 60000,
+      "ext": 4704000
+     },
+     "CEKRA, INC.": {
+      "unit": 28000,
+      "ext": 2195200
+     }
+    }
+   },
+   {
+    "line": "0090",
+    "code": "6011000",
+    "desc": "TRAFFIC CONTROL",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 14590000,
+      "ext": 14590000
+     },
+     "CEKRA, INC.": {
+      "unit": 8500000,
+      "ext": 8500000
+     }
+    }
+   },
+   {
+    "line": "0100",
+    "code": "6041200",
+    "desc": "BARRICADE - TYPE III",
+    "qty": 84.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 3000,
+      "ext": 252000
+     },
+     "CEKRA, INC.": {
+      "unit": 3200,
+      "ext": 268800
+     }
+    }
+   },
+   {
+    "line": "0110",
+    "code": "6051120",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (GROUND MOUNTED)",
+    "qty": 861.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 1000,
+      "ext": 861000
+     },
+     "CEKRA, INC.": {
+      "unit": 800,
+      "ext": 688800
+     }
+    }
+   },
+   {
+    "line": "0120",
+    "code": "6051125",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (BARRICADE MOUNTED)",
+    "qty": 94.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 1000,
+      "ext": 94000
+     },
+     "CEKRA, INC.": {
+      "unit": 1400,
+      "ext": 131600
+     }
+    }
+   },
+   {
+    "line": "0130",
+    "code": "6062000",
+    "desc": "CONSTRUCTION ZONE ELECTRIC CHANGEABLE MESSAGE SIGN (TRAILER",
+    "qty": 3.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 500000,
+      "ext": 1500000
+     },
+     "CEKRA, INC.": {
+      "unit": 950000,
+      "ext": 2850000
+     }
+    }
+   },
+   {
+    "line": "0140",
+    "code": "608100B",
+    "desc": "TYPE B - FLASHING LIGHT",
+    "qty": 16.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 14000,
+      "ext": 224000
+     },
+     "CEKRA, INC.": {
+      "unit": 10500,
+      "ext": 168000
+     }
+    }
+   },
+   {
+    "line": "0150",
+    "code": "609115A",
+    "desc": "PAVEMENT MARKINGS(TEMPORARY-PAINT)-4\" WHITE SOLID LINES",
+    "qty": 400.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 50,
+      "ext": 20000
+     },
+     "CEKRA, INC.": {
+      "unit": 350,
+      "ext": 140000
+     }
+    }
+   },
+   {
+    "line": "0160",
+    "code": "609115B",
+    "desc": "PAVEMENT MARKINGS(TEMPORARY-PAINT)-4\" YELLOW SOLID LINES",
+    "qty": 400.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 50,
+      "ext": 20000
+     },
+     "CEKRA, INC.": {
+      "unit": 300,
+      "ext": 120000
+     }
+    }
+   },
+   {
+    "line": "0170",
+    "code": "6262010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES) EPOXY PAINT FAST CURE",
+    "qty": 394.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 1200,
+      "ext": 472800
+     },
+     "CEKRA, INC.": {
+      "unit": 1000,
+      "ext": 394000
+     }
+    }
+   },
+   {
+    "line": "0180",
+    "code": "6262110",
+    "desc": "4\"YELLOW SOLID LINES- PVT.EDGE&NO PASSING ZONE - EPOXY PAINT FAST CURE",
+    "qty": 394.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 1200,
+      "ext": 472800
+     },
+     "CEKRA, INC.": {
+      "unit": 1000,
+      "ext": 394000
+     }
+    }
+   },
+   {
+    "line": "0190",
+    "code": "6271010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES) THERMO.- 90 MIL.",
+    "qty": 400.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 600,
+      "ext": 240000
+     },
+     "CEKRA, INC.": {
+      "unit": 1000,
+      "ext": 400000
+     }
+    }
+   },
+   {
+    "line": "0200",
+    "code": "6271074",
+    "desc": "4\" YELLOW SOLID LINES(PVT.EDGE LINES) THERMO- 90 MIL.",
+    "qty": 400.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 600,
+      "ext": 240000
+     },
+     "CEKRA, INC.": {
+      "unit": 1000,
+      "ext": 400000
+     }
+    }
+   },
+   {
+    "line": "0210",
+    "code": "6301100",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS BI-DIR.- 4\"X4\"",
+    "qty": 11.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 1800,
+      "ext": 19800
+     },
+     "CEKRA, INC.": {
+      "unit": 2900,
+      "ext": 31900
+     }
+    }
+   },
+   {
+    "line": "0220",
+    "code": "6321000",
+    "desc": "MILLED-IN RUMBLE STRIP",
+    "qty": 0.12,
+    "unit": "MI",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 3000000,
+      "ext": 360000
+     },
+     "CEKRA, INC.": {
+      "unit": 8000000,
+      "ext": 960000
+     }
+    }
+   },
+   {
+    "line": "0230",
+    "code": "7013400",
+    "desc": "SPALL REPAIR",
+    "qty": 26.4,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 52000,
+      "ext": 1372800
+     },
+     "CEKRA, INC.": {
+      "unit": 60000,
+      "ext": 1584000
+     }
+    }
+   },
+   {
+    "line": "0240",
+    "code": "7013446",
+    "desc": "EPOXY CRACK INJECTION",
+    "qty": 61.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 19000,
+      "ext": 1159000
+     },
+     "CEKRA, INC.": {
+      "unit": 25000,
+      "ext": 1525000
+     }
+    }
+   },
+   {
+    "line": "0250",
+    "code": "7091120",
+    "desc": "STRUCTURAL STEEL",
+    "qty": 17177.0,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 2200,
+      "ext": 37789400
+     },
+     "CEKRA, INC.": {
+      "unit": 3500,
+      "ext": 60119500
+     }
+    }
+   },
+   {
+    "line": "0260",
+    "code": "7101000",
+    "desc": "CLEANING AND PAINTING EXISTING STRUCTURAL STEEL",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 55590000,
+      "ext": 55590000
+     },
+     "CEKRA, INC.": {
+      "unit": 45000000,
+      "ext": 45000000
+     }
+    }
+   },
+   {
+    "line": "0270",
+    "code": "7260200",
+    "desc": "MACHINE PREPARATION OF EXISTING SURFACE",
+    "qty": 657.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 3000,
+      "ext": 1971000
+     },
+     "CEKRA, INC.": {
+      "unit": 3000,
+      "ext": 1971000
+     }
+    }
+   },
+   {
+    "line": "0280",
+    "code": "7260300",
+    "desc": "BLAST CLEANING",
+    "qty": 657.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 1400,
+      "ext": 919800
+     },
+     "CEKRA, INC.": {
+      "unit": 1300,
+      "ext": 854100
+     }
+    }
+   },
+   {
+    "line": "0290",
+    "code": "7260800",
+    "desc": "CONCRETE CLASS 4000 FOR FULL DEPTH DECK PATCHING",
+    "qty": 1.5,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 92000,
+      "ext": 138000
+     },
+     "CEKRA, INC.": {
+      "unit": 1000000,
+      "ext": 1500000
+     }
+    }
+   },
+   {
+    "line": "0300",
+    "code": "7260850",
+    "desc": "CONCRETE CLASS 4000 FOR PARTIAL DEPTH DECK PATCHING",
+    "qty": 44.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 15500,
+      "ext": 682000
+     },
+     "CEKRA, INC.": {
+      "unit": 130000,
+      "ext": 5720000
+     }
+    }
+   },
+   {
+    "line": "0310",
+    "code": "7261127",
+    "desc": "RESEAL DECK EXPANSION JOINT",
+    "qty": 140.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 6500,
+      "ext": 910000
+     },
+     "CEKRA, INC.": {
+      "unit": 18000,
+      "ext": 2520000
+     }
+    }
+   },
+   {
+    "line": "0320",
+    "code": "7262000",
+    "desc": "JACKING BRIDGE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 7460000,
+      "ext": 7460000
+     },
+     "CEKRA, INC.": {
+      "unit": 75000000,
+      "ext": 75000000
+     }
+    }
+   },
+   {
+    "line": "0330",
+    "code": "8990023",
+    "desc": "BR040 \u2013 CORROSION INHIBITING BONDING AGENT",
+    "qty": 10.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 1500,
+      "ext": 15000
+     },
+     "CEKRA, INC.": {
+      "unit": 30000,
+      "ext": 300000
+     }
+    }
+   },
+   {
+    "line": "0340",
+    "code": "8990044",
+    "desc": "POLYESTER POLYMER CONCRETE (PCC) OVERLAY",
+    "qty": 27.4,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 304000,
+      "ext": 8329600
+     },
+     "CEKRA, INC.": {
+      "unit": 600000,
+      "ext": 16440000
+     }
+    }
+   },
+   {
+    "line": "0350",
+    "code": "8990045",
+    "desc": "PLACE & FINISH POLYESTER POLYMER CONCRETE (PCC) MATERIAL",
+    "qty": 657.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 18500,
+      "ext": 12154500
+     },
+     "CEKRA, INC.": {
+      "unit": 16200,
+      "ext": 10643400
+     }
+    }
+   },
+   {
+    "line": "0360",
+    "code": "8990055",
+    "desc": "ANCHOR BOLT REPLACEMENT (ADHESIVE BONDED ANCHOR)",
+    "qty": 120.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 42200,
+      "ext": 5064000
+     },
+     "CEKRA, INC.": {
+      "unit": 110000,
+      "ext": 13200000
+     }
+    }
+   },
+   {
+    "line": "0370",
+    "code": "8990062",
+    "desc": "PREP FOR PARTIAL DEPTH DECK PATCHING",
+    "qty": 44.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 39500,
+      "ext": 1738000
+     },
+     "CEKRA, INC.": {
+      "unit": 40000,
+      "ext": 1760000
+     }
+    }
+   },
+   {
+    "line": "0380",
+    "code": "8990063",
+    "desc": "PREP FOR FULL DEPTH DECK PATCHING",
+    "qty": 2.7,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 79000,
+      "ext": 213300
+     },
+     "CEKRA, INC.": {
+      "unit": 50000,
+      "ext": 135000
+     }
+    }
+   },
+   {
+    "line": "0390",
+    "code": "8990071",
+    "desc": "STEEL BEAM END CUT AND SPLICE ( ) indicates item is bid as Lump Sum",
+    "qty": 231.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "LORR CONSTRUCTION, INC.": {
+      "unit": 232000,
+      "ext": 53592000
+     },
+     "CEKRA, INC.": {
+      "unit": 60000,
+      "ext": 13860000
+     }
+    }
+   }
+  ],
+  "nItems": 39,
+  "reconciled": true,
+  "hardware": 0,
+  "residuals": {
+   "LORR CONSTRUCTION, INC.": 0.0,
+   "CEKRA, INC.": 0.0
+  },
+  "badLines": []
+ }
+]

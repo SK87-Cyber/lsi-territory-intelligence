@@ -1,0 +1,2235 @@
+[
+ {
+  "call": "170",
+  "cid": "4078430",
+  "county_raw": "Richland",
+  "desc": "",
+  "tip": "",
+  "let": "November 10, 2026",
+  "ranking": [
+   {
+    "name": "BLYTHE CONSTRUCTION, INC.",
+    "total": 1030415224
+   },
+   {
+    "name": "PALMETTO CORP. OF CONWAY",
+    "total": 1032589193
+   },
+   {
+    "name": "REEVES CONSTRUCTION COMPANY",
+    "total": 1109279334
+   },
+   {
+    "name": "TRUEROCK CONSTRUCTION, LLC",
+    "total": 1136022484
+   },
+   {
+    "name": "C.R. JACKSON, INC.",
+    "total": 1323875204
+   }
+  ],
+  "items": [
+   {
+    "line": "0010",
+    "code": "1031000",
+    "desc": "MOBILIZATION",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 41760000,
+      "ext": 41760000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 28500000,
+      "ext": 28500000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 24100000,
+      "ext": 24100000
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 56500000,
+      "ext": 56500000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 62500000,
+      "ext": 62500000
+     }
+    }
+   },
+   {
+    "line": "0020",
+    "code": "1032010",
+    "desc": "BONDS AND INSURANCE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 9990000,
+      "ext": 9990000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 19000000,
+      "ext": 19000000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 10525000,
+      "ext": 10525000
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 22600000,
+      "ext": 22600000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 39800000,
+      "ext": 39800000
+     }
+    }
+   },
+   {
+    "line": "0030",
+    "code": "1071403",
+    "desc": "RAILROAD INSURANCE AND FLAGGING NS",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 2675000,
+      "ext": 2675000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2200000,
+      "ext": 2200000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 3100000,
+      "ext": 3100000
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 4000000,
+      "ext": 4000000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 3500000,
+      "ext": 3500000
+     }
+    }
+   },
+   {
+    "line": "0040",
+    "code": "2023000",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING PAVEMENT",
+    "qty": 3066.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 6025,
+      "ext": 18472650
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2200,
+      "ext": 6745200
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 5789,
+      "ext": 17749074
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 4000,
+      "ext": 12264000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 5200,
+      "ext": 15943200
+     }
+    }
+   },
+   {
+    "line": "0050",
+    "code": "2024100",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING CURB",
+    "qty": 500.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1975,
+      "ext": 987500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1565,
+      "ext": 782500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1895,
+      "ext": 947500
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 3000,
+      "ext": 1500000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1600,
+      "ext": 800000
+     }
+    }
+   },
+   {
+    "line": "0060",
+    "code": "2031000",
+    "desc": "UNCLASSIFIED EXCAVATION",
+    "qty": 21.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 47024,
+      "ext": 987504
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 26000,
+      "ext": 546000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 34406,
+      "ext": 722526
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 27500,
+      "ext": 577500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 32500,
+      "ext": 682500
+     }
+    }
+   },
+   {
+    "line": "0070",
+    "code": "2033000",
+    "desc": "BORROW EXCAVATION",
+    "qty": 814.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 6275,
+      "ext": 5107850
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 6000,
+      "ext": 4884000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 7313,
+      "ext": 5952782
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 4500,
+      "ext": 3663000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 8000,
+      "ext": 6512000
+     }
+    }
+   },
+   {
+    "line": "0080",
+    "code": "2036000",
+    "desc": "EXCAVATION FOR SHOULDER PAVING",
+    "qty": 188.0,
+    "unit": "STA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 5145,
+      "ext": 967260
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 6145,
+      "ext": 1155260
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 8449,
+      "ext": 1588412
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 11000,
+      "ext": 2068000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 7500,
+      "ext": 1410000
+     }
+    }
+   },
+   {
+    "line": "0090",
+    "code": "2072000",
+    "desc": "HAULING OF EXCAVATED SHOULDER MATERIAL",
+    "qty": 188.0,
+    "unit": "STA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 5950,
+      "ext": 1118600
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 9065,
+      "ext": 1704220
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 7312,
+      "ext": 1374656
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 6000,
+      "ext": 1128000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 6500,
+      "ext": 1222000
+     }
+    }
+   },
+   {
+    "line": "0100",
+    "code": "3059900",
+    "desc": "MAINTENANCE STONE",
+    "qty": 119.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 4200,
+      "ext": 499800
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10500,
+      "ext": 1249500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 10141,
+      "ext": 1206779
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 2500,
+      "ext": 297500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 9500,
+      "ext": 1130500
+     }
+    }
+   },
+   {
+    "line": "0110",
+    "code": "3063232",
+    "desc": "CEMENT MODIFIED RECYCLED BASE (10\" UNIF)-CURING METHOD B",
+    "qty": 34930.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 774,
+      "ext": 27035820
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 614,
+      "ext": 21447020
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 880,
+      "ext": 30738400
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 925,
+      "ext": 32310250
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 900,
+      "ext": 31437000
+     }
+    }
+   },
+   {
+    "line": "0120",
+    "code": "3064000",
+    "desc": "PORTLAND CEMENT FOR CEMENT MODIFIED RECYCLED BASE COURSE",
+    "qty": 1065.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 25800,
+      "ext": 27477000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 22700,
+      "ext": 24175500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 24211,
+      "ext": 25784715
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 24500,
+      "ext": 26092500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 20700,
+      "ext": 22045500
+     }
+    }
+   },
+   {
+    "line": "0130",
+    "code": "3104000",
+    "desc": "HMA SHOULDER WIDENING COURSE",
+    "qty": 1174.8,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 7010,
+      "ext": 8235348
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7995,
+      "ext": 9392526
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 6938,
+      "ext": 8150762
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 10000,
+      "ext": 11748000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 7000,
+      "ext": 8223600
+     }
+    }
+   },
+   {
+    "line": "0140",
+    "code": "4011004",
+    "desc": "LIQUID ASPHALT BINDER PG64-22",
+    "qty": 2041.306,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 73975,
+      "ext": 151005611
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 69000,
+      "ext": 140850114
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 82747,
+      "ext": 168911948
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 75000,
+      "ext": 153097950
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 83000,
+      "ext": 169428398
+     }
+    }
+   },
+   {
+    "line": "0150",
+    "code": "4012080",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 8\" UNIF",
+    "qty": 11900.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 6589,
+      "ext": 78409100
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7610,
+      "ext": 90559000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 8578,
+      "ext": 102078200
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 9000,
+      "ext": 107100000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 8500,
+      "ext": 101150000
+     }
+    }
+   },
+   {
+    "line": "0160",
+    "code": "4013120",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT 2.0\"",
+    "qty": 312105.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 270,
+      "ext": 84268350
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 275,
+      "ext": 85828875
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 295,
+      "ext": 92070975
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 350,
+      "ext": 109236750
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 310,
+      "ext": 96752550
+     }
+    }
+   },
+   {
+    "line": "0170",
+    "code": "4013990",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT (VARIABLE)",
+    "qty": 500.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 2970,
+      "ext": 1485000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 3705,
+      "ext": 1852500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 600,
+      "ext": 300000
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 3000,
+      "ext": 1500000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 2900,
+      "ext": 1450000
+     }
+    }
+   },
+   {
+    "line": "0180",
+    "code": "4040320",
+    "desc": "ASPHALT SURFACE COURSE TYPE B",
+    "qty": 31471.706,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 7200,
+      "ext": 226596283
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 8800,
+      "ext": 276951013
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 9027,
+      "ext": 284095090
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 9000,
+      "ext": 283245354
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 10000,
+      "ext": 314717060
+     }
+    }
+   },
+   {
+    "line": "0190",
+    "code": "4040340",
+    "desc": "ASPHALT SURFACE COURSE TYPE C",
+    "qty": 3523.014,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 6650,
+      "ext": 23428043
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 6795,
+      "ext": 23938880
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 8139,
+      "ext": 28673811
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 8200,
+      "ext": 28888715
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 9000,
+      "ext": 31707126
+     }
+    }
+   },
+   {
+    "line": "0200",
+    "code": "4047220",
+    "desc": "DRIVEWAY PAVING-SURFACE TYPE C",
+    "qty": 471.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 18355,
+      "ext": 8645205
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 20660,
+      "ext": 9730860
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 28855,
+      "ext": 13590705
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 26000,
+      "ext": 12246000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 22500,
+      "ext": 10597500
+     }
+    }
+   },
+   {
+    "line": "0210",
+    "code": "6011000",
+    "desc": "TRAFFIC CONTROL",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 50181000,
+      "ext": 50181000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 55779000,
+      "ext": 55779000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 56589474,
+      "ext": 56589474
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 48575000,
+      "ext": 48575000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 106600000,
+      "ext": 106600000
+     }
+    }
+   },
+   {
+    "line": "0220",
+    "code": "6051120",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (GROUND MOUNTED)",
+    "qty": 3768.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 690,
+      "ext": 2599920
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 600,
+      "ext": 2260800
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 605,
+      "ext": 2279640
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 700,
+      "ext": 2637600
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 575,
+      "ext": 2166600
+     }
+    }
+   },
+   {
+    "line": "0230",
+    "code": "609130M",
+    "desc": "PAVE. MARK.(TEMP- PAINT)12INX18IN WHITE TRIANGLE YIELD BAR",
+    "qty": 350.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 55,
+      "ext": 19250
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 50,
+      "ext": 17500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 526,
+      "ext": 184100
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 50,
+      "ext": 17500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 50,
+      "ext": 17500
+     }
+    }
+   },
+   {
+    "line": "0240",
+    "code": "6240005",
+    "desc": "4\" WHITE BROKEN LINES -(GAPS EXCLUDED)-FAST DRY PAINT",
+    "qty": 84340.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 12,
+      "ext": 1012080
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 11,
+      "ext": 927740
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 13,
+      "ext": 1096420
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 11,
+      "ext": 927740
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 11,
+      "ext": 927740
+     }
+    }
+   },
+   {
+    "line": "0250",
+    "code": "6240010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES)-FAST DRY PAINT",
+    "qty": 171410.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 12,
+      "ext": 2056920
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 11,
+      "ext": 1885510
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 13,
+      "ext": 2228330
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 11,
+      "ext": 1885510
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 11,
+      "ext": 1885510
+     }
+    }
+   },
+   {
+    "line": "0260",
+    "code": "6240015",
+    "desc": "8\"WHITE SOLID LINES (CROSSWALK& CHANNELIZATION)FAST DRY PAINT",
+    "qty": 45815.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 22,
+      "ext": 1007930
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 20,
+      "ext": 916300
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1,
+      "ext": 45815
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 20,
+      "ext": 916300
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 20,
+      "ext": 916300
+     }
+    }
+   },
+   {
+    "line": "0270",
+    "code": "6240025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAGONAL LINES)-FAST DRY PAINT",
+    "qty": 18510.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 55,
+      "ext": 1018050
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 50,
+      "ext": 925500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 53,
+      "ext": 981030
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 50,
+      "ext": 925500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 50,
+      "ext": 925500
+     }
+    }
+   },
+   {
+    "line": "0280",
+    "code": "6240030",
+    "desc": "WHITE SINGLE ARROW (LEFT, STRAIGHT, RIGHT)-FAST DRY PAINT",
+    "qty": 445.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1095,
+      "ext": 487275
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1000,
+      "ext": 445000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 526,
+      "ext": 234070
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 1000,
+      "ext": 445000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1000,
+      "ext": 445000
+     }
+    }
+   },
+   {
+    "line": "0290",
+    "code": "6240031",
+    "desc": "WHITE SINGLE BIKE LANE ARROW (LT, STRAIGHT, RT)-FAST DRY PAINT",
+    "qty": 12.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 548,
+      "ext": 6576
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 500,
+      "ext": 6000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 526,
+      "ext": 6312
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 500,
+      "ext": 6000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 500,
+      "ext": 6000
+     }
+    }
+   },
+   {
+    "line": "0300",
+    "code": "6240035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\"- FAST DRY PAINT",
+    "qty": 303.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1095,
+      "ext": 331785
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1000,
+      "ext": 303000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 526,
+      "ext": 159378
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 1000,
+      "ext": 303000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1000,
+      "ext": 303000
+     }
+    }
+   },
+   {
+    "line": "0310",
+    "code": "6240040",
+    "desc": "WHITE COMBINATION ARROW(STR.& RT.OR STR.& LT.)FAST DRY PAINT",
+    "qty": 114.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1095,
+      "ext": 124830
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1000,
+      "ext": 114000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 526,
+      "ext": 59964
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 1000,
+      "ext": 114000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1000,
+      "ext": 114000
+     }
+    }
+   },
+   {
+    "line": "0320",
+    "code": "6240043",
+    "desc": "WHITE LANE DROP ARROW (LEFT OR RIGHT)-FAST DRY PAINT",
+    "qty": 6.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 2191,
+      "ext": 13146
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2000,
+      "ext": 12000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 526,
+      "ext": 3156
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 2000,
+      "ext": 12000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 2000,
+      "ext": 12000
+     }
+    }
+   },
+   {
+    "line": "0330",
+    "code": "6240045",
+    "desc": "RAILROAD CROSSING SYMBOLS - FAST DRY PAINT",
+    "qty": 24.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 2738,
+      "ext": 65712
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2500,
+      "ext": 60000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1053,
+      "ext": 25272
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 2500,
+      "ext": 60000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 2500,
+      "ext": 60000
+     }
+    }
+   },
+   {
+    "line": "0340",
+    "code": "6240055",
+    "desc": "BIKE LANE SYMBOL - FAST DRY PAINT",
+    "qty": 12.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1095,
+      "ext": 13140
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1000,
+      "ext": 12000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1053,
+      "ext": 12636
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 1000,
+      "ext": 12000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1000,
+      "ext": 12000
+     }
+    }
+   },
+   {
+    "line": "0350",
+    "code": "6240105",
+    "desc": "4\" YELLOW BROKEN LINES(GAPS EXC) - FAST DRY PAINT",
+    "qty": 81800.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 12,
+      "ext": 981600
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 11,
+      "ext": 899800
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 13,
+      "ext": 1063400
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 11,
+      "ext": 899800
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 11,
+      "ext": 899800
+     }
+    }
+   },
+   {
+    "line": "0360",
+    "code": "6240110",
+    "desc": "4\"YELLOW SOLID LINE(PVT.EDGE&NO PASSING ZONE)-FAST DRY PAINT",
+    "qty": 260620.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 12,
+      "ext": 3127440
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 11,
+      "ext": 2866820
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 13,
+      "ext": 3388060
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 11,
+      "ext": 2866820
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 11,
+      "ext": 2866820
+     }
+    }
+   },
+   {
+    "line": "0370",
+    "code": "6240112",
+    "desc": "6\" YELLOW SOLID LINE ON CURB/MEDIAN - FAST DRY PAINT",
+    "qty": 44345.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 55,
+      "ext": 2438975
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 50,
+      "ext": 2217250
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 79,
+      "ext": 3503255
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 50,
+      "ext": 2217250
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 50,
+      "ext": 2217250
+     }
+    }
+   },
+   {
+    "line": "0380",
+    "code": "6240115",
+    "desc": "24\" YELLOW DIAGONAL LINES - FAST DRY PAINT",
+    "qty": 390.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 110,
+      "ext": 42900
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 100,
+      "ext": 39000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 105,
+      "ext": 40950
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 100,
+      "ext": 39000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 100,
+      "ext": 39000
+     }
+    }
+   },
+   {
+    "line": "0390",
+    "code": "6271005",
+    "desc": "4\" WHITE BROKEN LINES(GAPS EXCL.)THERMOPLASTIC- 90 MIL.",
+    "qty": 25440.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 50,
+      "ext": 1272000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 46,
+      "ext": 1170240
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 79,
+      "ext": 2009760
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 46,
+      "ext": 1170240
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 46,
+      "ext": 1170240
+     }
+    }
+   },
+   {
+    "line": "0400",
+    "code": "6271010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES) THERMO.- 90 MIL.",
+    "qty": 49070.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 50,
+      "ext": 2453500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 46,
+      "ext": 2257220
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 53,
+      "ext": 2600710
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 46,
+      "ext": 2257220
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 46,
+      "ext": 2257220
+     }
+    }
+   },
+   {
+    "line": "0410",
+    "code": "6271015",
+    "desc": "8\" WHITE SOLID LINES THERMOPLASTIC - 125 MIL.",
+    "qty": 15365.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 274,
+      "ext": 4210010
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 250,
+      "ext": 3841250
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 263,
+      "ext": 4040995
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 250,
+      "ext": 3841250
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 250,
+      "ext": 3841250
+     }
+    }
+   },
+   {
+    "line": "0420",
+    "code": "6271023",
+    "desc": "12IN X 18IN WHITE TRIANG. YIELD BAR (GAPS EXC)THERMO-125MIL",
+    "qty": 105.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 548,
+      "ext": 57540
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 500,
+      "ext": 52500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 3158,
+      "ext": 331590
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 500,
+      "ext": 52500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 500,
+      "ext": 52500
+     }
+    }
+   },
+   {
+    "line": "0430",
+    "code": "6271025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAG LINES)-THERMO.-125 MIL",
+    "qty": 6145.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 876,
+      "ext": 5383020
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 800,
+      "ext": 4916000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 895,
+      "ext": 5499775
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 800,
+      "ext": 4916000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 800,
+      "ext": 4916000
+     }
+    }
+   },
+   {
+    "line": "0440",
+    "code": "6271030",
+    "desc": "WHITE SINGLE ARROWS (LT, STRGHT, RT) THERMO.-125 MIL.",
+    "qty": 149.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 6572,
+      "ext": 979228
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 6000,
+      "ext": 894000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 8947,
+      "ext": 1333103
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 6000,
+      "ext": 894000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 6000,
+      "ext": 894000
+     }
+    }
+   },
+   {
+    "line": "0450",
+    "code": "6271035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\" - THERMOPLASTIC - 125 MIL.",
+    "qty": 101.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 6572,
+      "ext": 663772
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 6000,
+      "ext": 606000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 8947,
+      "ext": 903647
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 6000,
+      "ext": 606000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 6000,
+      "ext": 606000
+     }
+    }
+   },
+   {
+    "line": "0460",
+    "code": "6271040",
+    "desc": "WHITE COMBINATION ARROWS(STR&RT.OR STR& LT)THERMO-125MIL",
+    "qty": 38.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 8214,
+      "ext": 312132
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7500,
+      "ext": 285000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 8947,
+      "ext": 339986
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 7500,
+      "ext": 285000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 7500,
+      "ext": 285000
+     }
+    }
+   },
+   {
+    "line": "0470",
+    "code": "6271043",
+    "desc": "WHITE LANE DROP ARROW(LT.OR RT.)THERMO-125MIL",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 16429,
+      "ext": 32858
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 15000,
+      "ext": 30000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 15789,
+      "ext": 31578
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 15000,
+      "ext": 30000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 15000,
+      "ext": 30000
+     }
+    }
+   },
+   {
+    "line": "0480",
+    "code": "6271045",
+    "desc": "RAILROAD CROSSING SYMBOLS - THERMOPLASTIC - 125 MIL.",
+    "qty": 8.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 38334,
+      "ext": 306672
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 35000,
+      "ext": 280000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 52632,
+      "ext": 421056
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 35000,
+      "ext": 280000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 35000,
+      "ext": 280000
+     }
+    }
+   },
+   {
+    "line": "0490",
+    "code": "6271064",
+    "desc": "4\" YELLOW BROKEN LINES(GAPS EXC)THERMOPLASTIC - 90 MIL.",
+    "qty": 24050.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 50,
+      "ext": 1202500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 46,
+      "ext": 1106300
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 48,
+      "ext": 1154400
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 46,
+      "ext": 1106300
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 46,
+      "ext": 1106300
+     }
+    }
+   },
+   {
+    "line": "0500",
+    "code": "6271074",
+    "desc": "4\" YELLOW SOLID LINES(PVT.EDGE LINES) THERMO- 90 MIL.",
+    "qty": 83090.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 50,
+      "ext": 4154500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 46,
+      "ext": 3822140
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 48,
+      "ext": 3988320
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 46,
+      "ext": 3822140
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 46,
+      "ext": 3822140
+     }
+    }
+   },
+   {
+    "line": "0510",
+    "code": "6271080",
+    "desc": "24\" YELLOW SOLID LINES - THERMOPLASTIC - 125 MIL.",
+    "qty": 130.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1095,
+      "ext": 142350
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1000,
+      "ext": 130000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 895,
+      "ext": 116350
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 1000,
+      "ext": 130000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1000,
+      "ext": 130000
+     }
+    }
+   },
+   {
+    "line": "0520",
+    "code": "6280055",
+    "desc": "BIKE LANE SYMBOL -PREFORMED THERMO - 60MIL",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 16429,
+      "ext": 65716
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 15000,
+      "ext": 60000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 15789,
+      "ext": 63156
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 15000,
+      "ext": 60000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 15000,
+      "ext": 60000
+     }
+    }
+   },
+   {
+    "line": "0530",
+    "code": "6280056",
+    "desc": "BIKE LANE ARROW - PREFORMED THERMO - 60MIL",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 7119,
+      "ext": 28476
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 6500,
+      "ext": 26000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 15789,
+      "ext": 63156
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 6500,
+      "ext": 26000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 6500,
+      "ext": 26000
+     }
+    }
+   },
+   {
+    "line": "0540",
+    "code": "6300005",
+    "desc": "PERMANENT CLEAR PAVEMENT MARKERS- MONO-DIR.- 4\"X4\"",
+    "qty": 1375.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 548,
+      "ext": 753500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 500,
+      "ext": 687500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 632,
+      "ext": 869000
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 500,
+      "ext": 687500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 500,
+      "ext": 687500
+     }
+    }
+   },
+   {
+    "line": "0550",
+    "code": "6301005",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS MONO-DIR.- 4\"X 4\" PERM. YEL.",
+    "qty": 1300.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 548,
+      "ext": 712400
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 500,
+      "ext": 650000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 632,
+      "ext": 821600
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 500,
+      "ext": 650000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 500,
+      "ext": 650000
+     }
+    }
+   },
+   {
+    "line": "0560",
+    "code": "6301100",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS BI-DIR.- 4\"X4\"",
+    "qty": 2315.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 548,
+      "ext": 1268620
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 500,
+      "ext": 1157500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 632,
+      "ext": 1463080
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 500,
+      "ext": 1157500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 500,
+      "ext": 1157500
+     }
+    }
+   },
+   {
+    "line": "0570",
+    "code": "6321000",
+    "desc": "MILLED-IN RUMBLE STRIP",
+    "qty": 6.87,
+    "unit": "MI",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 54763,
+      "ext": 376222
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 94615,
+      "ext": 650005
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 52632,
+      "ext": 361582
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 118500,
+      "ext": 814095
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 50000,
+      "ext": 343500
+     }
+    }
+   },
+   {
+    "line": "0580",
+    "code": "6750275",
+    "desc": "FURNISH & INSTALL 1.0\" SCHEDULE 80 PVC CONDUIT",
+    "qty": 3060.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 2076,
+      "ext": 6352560
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2200,
+      "ext": 6732000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 2316,
+      "ext": 7086960
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 1870,
+      "ext": 5722200
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 2000,
+      "ext": 6120000
+     }
+    }
+   },
+   {
+    "line": "0590",
+    "code": "6750278",
+    "desc": "FURNISH & INSTALL 2.0\" SCHEDULE 80 PVC CONDUIT",
+    "qty": 22140.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 2125,
+      "ext": 47047500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2000,
+      "ext": 44280000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 2105,
+      "ext": 46604700
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 2000,
+      "ext": 44280000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 3200,
+      "ext": 70848000
+     }
+    }
+   },
+   {
+    "line": "0600",
+    "code": "6760065",
+    "desc": "FURNISH & INSTALL 2\" SCHEDULE 80 HDPE CONDUIT (DIRECTIONAL BORED)",
+    "qty": 900.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 3286,
+      "ext": 2957400
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 3500,
+      "ext": 3150000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 3684,
+      "ext": 3315600
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 3500,
+      "ext": 3150000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 3200,
+      "ext": 2880000
+     }
+    }
+   },
+   {
+    "line": "0610",
+    "code": "6770389",
+    "desc": "FURNISH & INSTALL NO. 14 COPPER WIRE, 4 CONDUCTOR - GRAY",
+    "qty": 23040.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 745,
+      "ext": 17164800
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 525,
+      "ext": 12096000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 553,
+      "ext": 12741120
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 550,
+      "ext": 12672000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 800,
+      "ext": 18432000
+     }
+    }
+   },
+   {
+    "line": "0620",
+    "code": "6770394",
+    "desc": "FURNISH & INSTALL NO. 14 COPPER WIRE, 8 CONDUCTOR (GRAY)",
+    "qty": 900.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 794,
+      "ext": 714600
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 600,
+      "ext": 540000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 632,
+      "ext": 568800
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 610,
+      "ext": 549000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 825,
+      "ext": 742500
+     }
+    }
+   },
+   {
+    "line": "0630",
+    "code": "6770413",
+    "desc": "FURNISH & INSTL NO. 14 COPPER WIRE,1-CONDUCTOR FOR LOOP WIRE",
+    "qty": 70480.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 312,
+      "ext": 21989760
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 120,
+      "ext": 8457600
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 126,
+      "ext": 8880480
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 120,
+      "ext": 8457600
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 500,
+      "ext": 35240000
+     }
+    }
+   },
+   {
+    "line": "0640",
+    "code": "6780495",
+    "desc": "SAWCUT FOR LOOP DETECTOR",
+    "qty": 22860.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1232,
+      "ext": 28163520
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1000,
+      "ext": 22860000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 1053,
+      "ext": 24071580
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 1100,
+      "ext": 25146000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 2000,
+      "ext": 45720000
+     }
+    }
+   },
+   {
+    "line": "0650",
+    "code": "6800508",
+    "desc": "F&I-12\"X12\"X12\"D.ELEC.FLUSH UNDGRD.ENCLOS- (STR.POLY.CONC.)HD",
+    "qty": 180.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 97478,
+      "ext": 17546040
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 55000,
+      "ext": 9900000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 57895,
+      "ext": 10421100
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 63800,
+      "ext": 11484000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 60000,
+      "ext": 10800000
+     }
+    }
+   },
+   {
+    "line": "0660",
+    "code": "6800518",
+    "desc": "F&I-13\"X24\"X18\"D.ELEC.FLUSH UNDGRD.ENCLOS- (STR.POLY.CONC.)HD",
+    "qty": 36.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 115003,
+      "ext": 4140108
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 85000,
+      "ext": 3060000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 89474,
+      "ext": 3221064
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 92500,
+      "ext": 3330000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 300000,
+      "ext": 10800000
+     }
+    }
+   },
+   {
+    "line": "0670",
+    "code": "7203110",
+    "desc": "CONCRETE CURB AND GUTTER(1'-6\") VERTICAL FACE",
+    "qty": 500.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 7119,
+      "ext": 3559500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 11075,
+      "ext": 5537500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 6842,
+      "ext": 3421000
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 7000,
+      "ext": 3500000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 5400,
+      "ext": 2700000
+     }
+    }
+   },
+   {
+    "line": "0680",
+    "code": "7204100",
+    "desc": "CONCRETE SIDEWALK(4\" UNIFORM)",
+    "qty": 450.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 13691,
+      "ext": 6160950
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 14445,
+      "ext": 6500250
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 13158,
+      "ext": 5921100
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 13000,
+      "ext": 5850000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 11000,
+      "ext": 4950000
+     }
+    }
+   },
+   {
+    "line": "0690",
+    "code": "7204900",
+    "desc": "DETECTABLE WARNING MATERIAL",
+    "qty": 1275.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 6572,
+      "ext": 8379300
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 3100,
+      "ext": 3952500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 6316,
+      "ext": 8052900
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 7000,
+      "ext": 8925000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 6000,
+      "ext": 7650000
+     }
+    }
+   },
+   {
+    "line": "0700",
+    "code": "7206000",
+    "desc": "CONCRETE MEDIAN",
+    "qty": 6.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 18072,
+      "ext": 108432
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 101500,
+      "ext": 609000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 17368,
+      "ext": 104208
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 18000,
+      "ext": 108000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 13500,
+      "ext": 81000
+     }
+    }
+   },
+   {
+    "line": "0710",
+    "code": "7209000",
+    "desc": "PEDESTRIAN RAMP CONSTRUCTION",
+    "qty": 2550.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 21358,
+      "ext": 54462900
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 23110,
+      "ext": 58930500
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 20526,
+      "ext": 52341300
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 17500,
+      "ext": 44625000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 16000,
+      "ext": 40800000
+     }
+    }
+   },
+   {
+    "line": "0720",
+    "code": "7209100",
+    "desc": "SURFACE APPLIED DETECTABLE WARNING",
+    "qty": 180.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 7119,
+      "ext": 1281420
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 4500,
+      "ext": 810000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 6842,
+      "ext": 1231560
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 7000,
+      "ext": 1260000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 6000,
+      "ext": 1080000
+     }
+    }
+   },
+   {
+    "line": "0730",
+    "code": "8100102",
+    "desc": "PERMANENT GRASSING FOR NON-PERMITTED RESURFACING PROJECTS ( ) indicates item is bid as Lump Sum",
+    "qty": 3.92,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 339532,
+      "ext": 1330965
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 350000,
+      "ext": 1372000
+     },
+     "REEVES CONSTRUCTION COMPANY": {
+      "unit": 336842,
+      "ext": 1320421
+     },
+     "TRUEROCK CONSTRUCTION, LLC": {
+      "unit": 320000,
+      "ext": 1254400
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 330000,
+      "ext": 1293600
+     }
+    }
+   }
+  ],
+  "nItems": 73,
+  "reconciled": true,
+  "hardware": 0,
+  "residuals": {
+   "BLYTHE CONSTRUCTION, INC.": 0.0,
+   "PALMETTO CORP. OF CONWAY": 0.0,
+   "REEVES CONSTRUCTION COMPANY": 0.0,
+   "TRUEROCK CONSTRUCTION, LLC": 0.0,
+   "C.R. JACKSON, INC.": 0.0
+  },
+  "badLines": []
+ }
+]

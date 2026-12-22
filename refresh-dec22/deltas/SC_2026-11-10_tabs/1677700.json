@@ -1,0 +1,858 @@
+[
+ {
+  "call": "060",
+  "cid": "1677700",
+  "county_raw": "Darlington",
+  "desc": "",
+  "tip": "",
+  "let": "November 10, 2026",
+  "ranking": [
+   {
+    "name": "PALMETTO CORP. OF CONWAY",
+    "total": 860199774
+   },
+   {
+    "name": "C.R. JACKSON, INC.",
+    "total": 926223865
+   }
+  ],
+  "items": [
+   {
+    "line": "0010",
+    "code": "1031000",
+    "desc": "MOBILIZATION",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 17500000,
+      "ext": 17500000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 46000000,
+      "ext": 46000000
+     }
+    }
+   },
+   {
+    "line": "0020",
+    "code": "1032010",
+    "desc": "BONDS AND INSURANCE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 17000000,
+      "ext": 17000000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 27500000,
+      "ext": 27500000
+     }
+    }
+   },
+   {
+    "line": "0030",
+    "code": "2033000",
+    "desc": "BORROW EXCAVATION",
+    "qty": 4744.6,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 4400,
+      "ext": 20876240
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 5000,
+      "ext": 23723000
+     }
+    }
+   },
+   {
+    "line": "0040",
+    "code": "2036000",
+    "desc": "EXCAVATION FOR SHOULDER PAVING",
+    "qty": 2139.351,
+    "unit": "STA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2290,
+      "ext": 4899114
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 5200,
+      "ext": 11124625
+     }
+    }
+   },
+   {
+    "line": "0050",
+    "code": "2072000",
+    "desc": "HAULING OF EXCAVATED SHOULDER MATERIAL",
+    "qty": 2139.351,
+    "unit": "STA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 5125,
+      "ext": 10964174
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 3400,
+      "ext": 7273793
+     }
+    }
+   },
+   {
+    "line": "0060",
+    "code": "3059900",
+    "desc": "MAINTENANCE STONE",
+    "qty": 111.5,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10525,
+      "ext": 1173538
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 11100,
+      "ext": 1237650
+     }
+    }
+   },
+   {
+    "line": "0070",
+    "code": "3104000",
+    "desc": "HMA SHOULDER WIDENING COURSE",
+    "qty": 10326.976,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 6510,
+      "ext": 67228614
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 6500,
+      "ext": 67125344
+     }
+    }
+   },
+   {
+    "line": "0080",
+    "code": "4011004",
+    "desc": "LIQUID ASPHALT BINDER PG64-22",
+    "qty": 2796.518,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 71000,
+      "ext": 198552778
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 80000,
+      "ext": 223721440
+     }
+    }
+   },
+   {
+    "line": "0090",
+    "code": "4011500",
+    "desc": "ARAMID FIBER",
+    "qty": 4602.821,
+    "unit": "LB",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 6000,
+      "ext": 27616926
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 6000,
+      "ext": 27616926
+     }
+    }
+   },
+   {
+    "line": "0100",
+    "code": "4012080",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 8\" UNIF",
+    "qty": 6650.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7000,
+      "ext": 46550000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 7800,
+      "ext": 51870000
+     }
+    }
+   },
+   {
+    "line": "0110",
+    "code": "4012100",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 10\"UNIF",
+    "qty": 4500.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7350,
+      "ext": 33075000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 8500,
+      "ext": 38250000
+     }
+    }
+   },
+   {
+    "line": "0120",
+    "code": "4013120",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT 2.0\"",
+    "qty": 186049.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 225,
+      "ext": 41861025
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 175,
+      "ext": 32558575
+     }
+    }
+   },
+   {
+    "line": "0130",
+    "code": "4013990",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT (VARIABLE)",
+    "qty": 375.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 4180,
+      "ext": 1567500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1500,
+      "ext": 562500
+     }
+    }
+   },
+   {
+    "line": "0140",
+    "code": "4040320",
+    "desc": "ASPHALT SURFACE COURSE TYPE B",
+    "qty": 18604.817,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 8180,
+      "ext": 152187403
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 6950,
+      "ext": 129303478
+     }
+    }
+   },
+   {
+    "line": "0150",
+    "code": "4040340",
+    "desc": "ASPHALT SURFACE COURSE TYPE C",
+    "qty": 17793.584,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 6975,
+      "ext": 124110248
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 7000,
+      "ext": 124555088
+     }
+    }
+   },
+   {
+    "line": "0160",
+    "code": "4040350",
+    "desc": "ASPHALT SURFACE COURSE TYPE D",
+    "qty": 704.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 9775,
+      "ext": 6881600
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 5500,
+      "ext": 3872000
+     }
+    }
+   },
+   {
+    "line": "0170",
+    "code": "4047230",
+    "desc": "DRIVEWAY PAVING-SURFACE TYPE D",
+    "qty": 1386.875,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 16700,
+      "ext": 23160813
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 16400,
+      "ext": 22744750
+     }
+    }
+   },
+   {
+    "line": "0180",
+    "code": "6011000",
+    "desc": "TRAFFIC CONTROL",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 23519000,
+      "ext": 23519000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 46500000,
+      "ext": 46500000
+     }
+    }
+   },
+   {
+    "line": "0190",
+    "code": "6051120",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (GROUND MOUNTED)",
+    "qty": 2312.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 600,
+      "ext": 1387200
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 585,
+      "ext": 1352520
+     }
+    }
+   },
+   {
+    "line": "0200",
+    "code": "6240005",
+    "desc": "4\" WHITE BROKEN LINES -(GAPS EXCLUDED)-FAST DRY PAINT",
+    "qty": 19215.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 11,
+      "ext": 211365
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 11,
+      "ext": 211365
+     }
+    }
+   },
+   {
+    "line": "0210",
+    "code": "6240010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES)-FAST DRY PAINT",
+    "qty": 715236.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10,
+      "ext": 7152360
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 10,
+      "ext": 7152360
+     }
+    }
+   },
+   {
+    "line": "0220",
+    "code": "6240015",
+    "desc": "8\"WHITE SOLID LINES (CROSSWALK& CHANNELIZATION)FAST DRY PAINT",
+    "qty": 495.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1,
+      "ext": 495
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1,
+      "ext": 495
+     }
+    }
+   },
+   {
+    "line": "0230",
+    "code": "6240025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAGONAL LINES)-FAST DRY PAINT",
+    "qty": 1551.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 100,
+      "ext": 155100
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 100,
+      "ext": 155100
+     }
+    }
+   },
+   {
+    "line": "0240",
+    "code": "6240030",
+    "desc": "WHITE SINGLE ARROW (LEFT, STRAIGHT, RIGHT)-FAST DRY PAINT",
+    "qty": 12.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2500,
+      "ext": 30000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 2500,
+      "ext": 30000
+     }
+    }
+   },
+   {
+    "line": "0250",
+    "code": "6240035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\"- FAST DRY PAINT",
+    "qty": 6.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 3000,
+      "ext": 18000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 3000,
+      "ext": 18000
+     }
+    }
+   },
+   {
+    "line": "0260",
+    "code": "6240040",
+    "desc": "WHITE COMBINATION ARROW(STR.& RT.OR STR.& LT.)FAST DRY PAINT",
+    "qty": 6.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 3500,
+      "ext": 21000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 3500,
+      "ext": 21000
+     }
+    }
+   },
+   {
+    "line": "0270",
+    "code": "6240043",
+    "desc": "WHITE LANE DROP ARROW (LEFT OR RIGHT)-FAST DRY PAINT",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10000,
+      "ext": 40000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 10000,
+      "ext": 40000
+     }
+    }
+   },
+   {
+    "line": "0280",
+    "code": "6240105",
+    "desc": "4\" YELLOW BROKEN LINES(GAPS EXC) - FAST DRY PAINT",
+    "qty": 55980.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 11,
+      "ext": 615780
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 11,
+      "ext": 615780
+     }
+    }
+   },
+   {
+    "line": "0290",
+    "code": "6240110",
+    "desc": "4\"YELLOW SOLID LINE(PVT.EDGE&NO PASSING ZONE)-FAST DRY PAINT",
+    "qty": 336906.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10,
+      "ext": 3369060
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 10,
+      "ext": 3369060
+     }
+    }
+   },
+   {
+    "line": "0300",
+    "code": "6240112",
+    "desc": "6\" YELLOW SOLID LINE ON CURB/MEDIAN - FAST DRY PAINT",
+    "qty": 635.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 350,
+      "ext": 222250
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 350,
+      "ext": 222250
+     }
+    }
+   },
+   {
+    "line": "0310",
+    "code": "6271005",
+    "desc": "4\" WHITE BROKEN LINES(GAPS EXCL.)THERMOPLASTIC- 90 MIL.",
+    "qty": 6405.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 48,
+      "ext": 307440
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 48,
+      "ext": 307440
+     }
+    }
+   },
+   {
+    "line": "0320",
+    "code": "6271010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES) THERMO.- 90 MIL.",
+    "qty": 248412.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 46,
+      "ext": 11426952
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 46,
+      "ext": 11426952
+     }
+    }
+   },
+   {
+    "line": "0330",
+    "code": "6271015",
+    "desc": "8\" WHITE SOLID LINES THERMOPLASTIC - 125 MIL.",
+    "qty": 165.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 600,
+      "ext": 99000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 600,
+      "ext": 99000
+     }
+    }
+   },
+   {
+    "line": "0340",
+    "code": "6271025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAG LINES)-THERMO.-125 MIL",
+    "qty": 517.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1000,
+      "ext": 517000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1000,
+      "ext": 517000
+     }
+    }
+   },
+   {
+    "line": "0350",
+    "code": "6271030",
+    "desc": "WHITE SINGLE ARROWS (LT, STRGHT, RT) THERMO.-125 MIL.",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 11500,
+      "ext": 46000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 11500,
+      "ext": 46000
+     }
+    }
+   },
+   {
+    "line": "0360",
+    "code": "6271035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\" - THERMOPLASTIC - 125 MIL.",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 12500,
+      "ext": 25000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 12500,
+      "ext": 25000
+     }
+    }
+   },
+   {
+    "line": "0370",
+    "code": "6271040",
+    "desc": "WHITE COMBINATION ARROWS(STR&RT.OR STR& LT)THERMO-125MIL",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 13500,
+      "ext": 27000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 13500,
+      "ext": 27000
+     }
+    }
+   },
+   {
+    "line": "0380",
+    "code": "6271043",
+    "desc": "WHITE LANE DROP ARROW(LT.OR RT.)THERMO-125MIL",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 40000,
+      "ext": 80000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 40000,
+      "ext": 80000
+     }
+    }
+   },
+   {
+    "line": "0390",
+    "code": "6271064",
+    "desc": "4\" YELLOW BROKEN LINES(GAPS EXC)THERMOPLASTIC - 90 MIL.",
+    "qty": 18660.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 48,
+      "ext": 895680
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 48,
+      "ext": 895680
+     }
+    }
+   },
+   {
+    "line": "0400",
+    "code": "6271074",
+    "desc": "4\" YELLOW SOLID LINES(PVT.EDGE LINES) THERMO- 90 MIL.",
+    "qty": 112302.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 46,
+      "ext": 5165892
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 46,
+      "ext": 5165892
+     }
+    }
+   },
+   {
+    "line": "0410",
+    "code": "6300005",
+    "desc": "PERMANENT CLEAR PAVEMENT MARKERS- MONO-DIR.- 4\"X4\"",
+    "qty": 256.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 400,
+      "ext": 102400
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 400,
+      "ext": 102400
+     }
+    }
+   },
+   {
+    "line": "0420",
+    "code": "6301005",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS MONO-DIR.- 4\"X 4\" PERM. YEL.",
+    "qty": 38.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 400,
+      "ext": 15200
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 400,
+      "ext": 15200
+     }
+    }
+   },
+   {
+    "line": "0430",
+    "code": "6301100",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS BI-DIR.- 4\"X4\"",
+    "qty": 1653.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 400,
+      "ext": 661200
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 400,
+      "ext": 661200
+     }
+    }
+   },
+   {
+    "line": "0440",
+    "code": "6321000",
+    "desc": "MILLED-IN RUMBLE STRIP",
+    "qty": 47.238,
+    "unit": "MI",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 55502,
+      "ext": 2621803
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 50000,
+      "ext": 2361900
+     }
+    }
+   },
+   {
+    "line": "0450",
+    "code": "8057100",
+    "desc": "PREMASH TYPE T TL3 LEADING 50'",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 480000,
+      "ext": 960000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 342601,
+      "ext": 685202
+     }
+    }
+   },
+   {
+    "line": "0460",
+    "code": "8100102",
+    "desc": "PERMANENT GRASSING FOR NON-PERMITTED RESURFACING PROJECTS ( ) indicates item is bid as Lump Sum",
+    "qty": 16.39,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 323528,
+      "ext": 5302624
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 310000,
+      "ext": 5080900
+     }
+    }
+   }
+  ],
+  "nItems": 46,
+  "reconciled": true,
+  "hardware": 0,
+  "residuals": {
+   "PALMETTO CORP. OF CONWAY": 0.0,
+   "C.R. JACKSON, INC.": 0.0
+  },
+  "badLines": []
+ }
+]

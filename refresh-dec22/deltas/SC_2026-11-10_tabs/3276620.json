@@ -1,0 +1,1106 @@
+[
+ {
+  "call": "160",
+  "cid": "3276620",
+  "county_raw": "Lexington",
+  "desc": "",
+  "tip": "",
+  "let": "November 10, 2026",
+  "ranking": [
+   {
+    "name": "PALMETTO CORP. OF CONWAY",
+    "total": 153950128
+   },
+   {
+    "name": "BLYTHE CONSTRUCTION, INC.",
+    "total": 159358290
+   },
+   {
+    "name": "IN LINE PAVING INDUSTRIES, LLC",
+    "total": 175622820
+   },
+   {
+    "name": "C.R. JACKSON, INC.",
+    "total": 178565513
+   }
+  ],
+  "items": [
+   {
+    "line": "0010",
+    "code": "1031000",
+    "desc": "MOBILIZATION",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 4250000,
+      "ext": 4250000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 7700000,
+      "ext": 7700000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 4200000,
+      "ext": 4200000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 8900000,
+      "ext": 8900000
+     }
+    }
+   },
+   {
+    "line": "0020",
+    "code": "1032010",
+    "desc": "BONDS AND INSURANCE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 3000000,
+      "ext": 3000000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1075000,
+      "ext": 1075000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 1300000,
+      "ext": 1300000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 5350000,
+      "ext": 5350000
+     }
+    }
+   },
+   {
+    "line": "0030",
+    "code": "1071403",
+    "desc": "RAILROAD INSURANCE AND FLAGGING 001",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1900000,
+      "ext": 1900000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1402500,
+      "ext": 1402500
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 1300000,
+      "ext": 1300000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 2500000,
+      "ext": 2500000
+     }
+    }
+   },
+   {
+    "line": "0040",
+    "code": "2016010",
+    "desc": "LIMB TRIMMING",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 8506249,
+      "ext": 8506249
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1700000,
+      "ext": 1700000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 2700000,
+      "ext": 2700000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 5872500,
+      "ext": 5872500
+     }
+    }
+   },
+   {
+    "line": "0050",
+    "code": "2023000",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING PAVEMENT",
+    "qty": 2119.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 665,
+      "ext": 1409135
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 4000,
+      "ext": 8476000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 1500,
+      "ext": 3178500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 2600,
+      "ext": 5509400
+     }
+    }
+   },
+   {
+    "line": "0060",
+    "code": "2027801",
+    "desc": "REMOVAL OF EXIST. GUARDRAIL",
+    "qty": 170.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 177,
+      "ext": 30090
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 100,
+      "ext": 17000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 177,
+      "ext": 30090
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 125,
+      "ext": 21250
+     }
+    }
+   },
+   {
+    "line": "0070",
+    "code": "2031000",
+    "desc": "UNCLASSIFIED EXCAVATION",
+    "qty": 324.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1025,
+      "ext": 332100
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 6700,
+      "ext": 2170800
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 12000,
+      "ext": 3888000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 10000,
+      "ext": 3240000
+     }
+    }
+   },
+   {
+    "line": "0080",
+    "code": "2033000",
+    "desc": "BORROW EXCAVATION",
+    "qty": 1188.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 5825,
+      "ext": 6920100
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 5300,
+      "ext": 6296400
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 6500,
+      "ext": 7722000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 5500,
+      "ext": 6534000
+     }
+    }
+   },
+   {
+    "line": "0090",
+    "code": "3059900",
+    "desc": "MAINTENANCE STONE",
+    "qty": 57.27,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 9000,
+      "ext": 515430
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 4500,
+      "ext": 257715
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 18000,
+      "ext": 1030860
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 15000,
+      "ext": 859050
+     }
+    }
+   },
+   {
+    "line": "0100",
+    "code": "4011004",
+    "desc": "LIQUID ASPHALT BINDER PG64-22",
+    "qty": 246.84,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 73500,
+      "ext": 18142740
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 77700,
+      "ext": 19179468
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 80000,
+      "ext": 19747200
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 80000,
+      "ext": 19747200
+     }
+    }
+   },
+   {
+    "line": "0110",
+    "code": "4012080",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 8\" UNIF",
+    "qty": 5749.91,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 6670,
+      "ext": 38351900
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 6640,
+      "ext": 38179402
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 7920,
+      "ext": 45539287
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 7700,
+      "ext": 44274307
+     }
+    }
+   },
+   {
+    "line": "0120",
+    "code": "4013120",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT 2.0\"",
+    "qty": 40248.6,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 230,
+      "ext": 9257178
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 265,
+      "ext": 10665879
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 260,
+      "ext": 10464636
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 210,
+      "ext": 8452206
+     }
+    }
+   },
+   {
+    "line": "0130",
+    "code": "4013990",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT (VARIABLE)",
+    "qty": 488.89,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 4300,
+      "ext": 2102227
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 900,
+      "ext": 440001
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 460,
+      "ext": 224889
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 2500,
+      "ext": 1222225
+     }
+    }
+   },
+   {
+    "line": "0140",
+    "code": "4040320",
+    "desc": "ASPHALT SURFACE COURSE TYPE B",
+    "qty": 4024.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7825,
+      "ext": 31487800
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 7550,
+      "ext": 30381200
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 8456,
+      "ext": 34026944
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 8000,
+      "ext": 32192000
+     }
+    }
+   },
+   {
+    "line": "0150",
+    "code": "4047220",
+    "desc": "DRIVEWAY PAVING-SURFACE TYPE C",
+    "qty": 405.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 17800,
+      "ext": 7209000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 20570,
+      "ext": 8330850
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 16800,
+      "ext": 6804000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 16000,
+      "ext": 6480000
+     }
+    }
+   },
+   {
+    "line": "0160",
+    "code": "6011000",
+    "desc": "TRAFFIC CONTROL",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 8319500,
+      "ext": 8319500
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 10860000,
+      "ext": 10860000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 21600000,
+      "ext": 21600000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 14500000,
+      "ext": 14500000
+     }
+    }
+   },
+   {
+    "line": "0170",
+    "code": "6051120",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (GROUND MOUNTED)",
+    "qty": 304.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 600,
+      "ext": 182400
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 600,
+      "ext": 182400
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 740,
+      "ext": 224960
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 600,
+      "ext": 182400
+     }
+    }
+   },
+   {
+    "line": "0180",
+    "code": "6240005",
+    "desc": "4\" WHITE BROKEN LINES -(GAPS EXCLUDED)-FAST DRY PAINT",
+    "qty": 325.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 11,
+      "ext": 3575
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 11,
+      "ext": 3575
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 10,
+      "ext": 3250
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 11,
+      "ext": 3575
+     }
+    }
+   },
+   {
+    "line": "0190",
+    "code": "6240010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES)-FAST DRY PAINT",
+    "qty": 96000.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 11,
+      "ext": 1056000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 11,
+      "ext": 1056000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 10,
+      "ext": 960000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 11,
+      "ext": 1056000
+     }
+    }
+   },
+   {
+    "line": "0200",
+    "code": "6240025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAGONAL LINES)-FAST DRY PAINT",
+    "qty": 650.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 100,
+      "ext": 65000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 100,
+      "ext": 65000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 100,
+      "ext": 65000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 100,
+      "ext": 65000
+     }
+    }
+   },
+   {
+    "line": "0210",
+    "code": "6240045",
+    "desc": "RAILROAD CROSSING SYMBOLS - FAST DRY PAINT",
+    "qty": 6.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2500,
+      "ext": 15000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 2500,
+      "ext": 15000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 2500,
+      "ext": 15000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 2500,
+      "ext": 15000
+     }
+    }
+   },
+   {
+    "line": "0220",
+    "code": "6240105",
+    "desc": "4\" YELLOW BROKEN LINES(GAPS EXC) - FAST DRY PAINT",
+    "qty": 4200.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 11,
+      "ext": 46200
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 11,
+      "ext": 46200
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 10,
+      "ext": 42000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 11,
+      "ext": 46200
+     }
+    }
+   },
+   {
+    "line": "0230",
+    "code": "6240110",
+    "desc": "4\"YELLOW SOLID LINE(PVT.EDGE&NO PASSING ZONE)-FAST DRY PAINT",
+    "qty": 72800.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 11,
+      "ext": 800800
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 11,
+      "ext": 800800
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 10,
+      "ext": 728000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 11,
+      "ext": 800800
+     }
+    }
+   },
+   {
+    "line": "0240",
+    "code": "6240111",
+    "desc": "6\"YELLOW SOLID LINE(PVT.EDGE&NO PASSING ZONE)-FAST DRY PAINT",
+    "qty": 1500.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 18,
+      "ext": 27000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 18,
+      "ext": 27000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 18,
+      "ext": 27000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 18,
+      "ext": 27000
+     }
+    }
+   },
+   {
+    "line": "0250",
+    "code": "6271007",
+    "desc": "6\" WHITE BROKEN LINES(GAPS EXCL.)THERMOPLASTIC- 90 MIL.",
+    "qty": 150.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 90,
+      "ext": 13500
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 90,
+      "ext": 13500
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 89,
+      "ext": 13350
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 90,
+      "ext": 13500
+     }
+    }
+   },
+   {
+    "line": "0260",
+    "code": "6271012",
+    "desc": "6\" WHITE SOLID LINES (PVT. EDGE LINES) THERMO.- 90 MIL.",
+    "qty": 31800.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 90,
+      "ext": 2862000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 90,
+      "ext": 2862000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 89,
+      "ext": 2830200
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 90,
+      "ext": 2862000
+     }
+    }
+   },
+   {
+    "line": "0270",
+    "code": "6271025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAG LINES)-THERMO.-125 MIL",
+    "qty": 250.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 800,
+      "ext": 200000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 800,
+      "ext": 200000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 800,
+      "ext": 200000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 800,
+      "ext": 200000
+     }
+    }
+   },
+   {
+    "line": "0280",
+    "code": "6271045",
+    "desc": "RAILROAD CROSSING SYMBOLS - THERMOPLASTIC - 125 MIL.",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 40000,
+      "ext": 80000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 40000,
+      "ext": 80000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 40000,
+      "ext": 80000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 40000,
+      "ext": 80000
+     }
+    }
+   },
+   {
+    "line": "0290",
+    "code": "6271066",
+    "desc": "6\" YELLOW BROKEN LINES(GAPS EXC)THERMOPLASTIC - 90 MIL.",
+    "qty": 1400.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 90,
+      "ext": 126000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 90,
+      "ext": 126000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 89,
+      "ext": 124600
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 90,
+      "ext": 126000
+     }
+    }
+   },
+   {
+    "line": "0300",
+    "code": "6271076",
+    "desc": "6\" YELLOW SOLID LINES(PVT.EDGE LINES) THERMO- 90 MIL.",
+    "qty": 24250.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 90,
+      "ext": 2182500
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 90,
+      "ext": 2182500
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 89,
+      "ext": 2158250
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 90,
+      "ext": 2182500
+     }
+    }
+   },
+   {
+    "line": "0310",
+    "code": "6271080",
+    "desc": "24\" YELLOW SOLID LINES - THERMOPLASTIC - 125 MIL.",
+    "qty": 300.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 800,
+      "ext": 240000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 800,
+      "ext": 240000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 800,
+      "ext": 240000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 800,
+      "ext": 240000
+     }
+    }
+   },
+   {
+    "line": "0320",
+    "code": "6290001",
+    "desc": "EVALUATION OF PAVEMENT MARKING RETROREFLECTIVITY",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 500000,
+      "ext": 500000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 500000,
+      "ext": 500000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 500000,
+      "ext": 500000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 500000,
+      "ext": 500000
+     }
+    }
+   },
+   {
+    "line": "0330",
+    "code": "6300005",
+    "desc": "PERMANENT CLEAR PAVEMENT MARKERS- MONO-DIR.- 4\"X4\"",
+    "qty": 10.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 500,
+      "ext": 5000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 500,
+      "ext": 5000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 500,
+      "ext": 5000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 500,
+      "ext": 5000
+     }
+    }
+   },
+   {
+    "line": "0340",
+    "code": "6301100",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS BI-DIR.- 4\"X4\"",
+    "qty": 215.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 500,
+      "ext": 107500
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 500,
+      "ext": 107500
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 500,
+      "ext": 107500
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 500,
+      "ext": 107500
+     }
+    }
+   },
+   {
+    "line": "0350",
+    "code": "6531500",
+    "desc": "REFLECTIVE SIGN POST PANELS",
+    "qty": 160.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1100,
+      "ext": 176000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1100,
+      "ext": 176000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 1400,
+      "ext": 224000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 4000,
+      "ext": 640000
+     }
+    }
+   },
+   {
+    "line": "0360",
+    "code": "6562305",
+    "desc": "GUARDRAIL DELINEATOR - WHITE",
+    "qty": 8.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1127,
+      "ext": 9016
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 8500,
+      "ext": 68000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 1127,
+      "ext": 9016
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 1250,
+      "ext": 10000
+     }
+    }
+   },
+   {
+    "line": "0370",
+    "code": "7201100",
+    "desc": "CONCRETE CURB (TRANSITION)",
+    "qty": 26.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 14750,
+      "ext": 383500
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 8000,
+      "ext": 208000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 10000,
+      "ext": 260000
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 6000,
+      "ext": 156000
+     }
+    }
+   },
+   {
+    "line": "0380",
+    "code": "8051050",
+    "desc": "PREMASH W-BEAM STRONG POST SYSTEM WSP3",
+    "qty": 100.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2554,
+      "ext": 255400
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 3000,
+      "ext": 300000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 2554,
+      "ext": 255400
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 2625,
+      "ext": 262500
+     }
+    }
+   },
+   {
+    "line": "0390",
+    "code": "8051210",
+    "desc": "PREMASH W-BEAM BRIDGE CONN TL2 WBBC2",
+    "qty": 4.0,
+    "unit": "EACH",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 185032,
+      "ext": 740128
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 210000,
+      "ext": 840000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 185032,
+      "ext": 740128
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 220000,
+      "ext": 880000
+     }
+    }
+   },
+   {
+    "line": "0400",
+    "code": "8057100",
+    "desc": "PREMASH TYPE T TL3 LEADING 50'",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 283040,
+      "ext": 1132160
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 300000,
+      "ext": 1200000
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 283040,
+      "ext": 1132160
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 375000,
+      "ext": 1500000
+     }
+    }
+   },
+   {
+    "line": "0410",
+    "code": "8100102",
+    "desc": "PERMANENT GRASSING FOR NON-PERMITTED RESURFACING PROJECTS ( ) indicates item is bid as Lump Sum",
+    "qty": 2.88,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 350000,
+      "ext": 1008000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 320000,
+      "ext": 921600
+     },
+     "IN LINE PAVING INDUSTRIES, LLC": {
+      "unit": 320000,
+      "ext": 921600
+     },
+     "C.R. JACKSON, INC.": {
+      "unit": 330000,
+      "ext": 950400
+     }
+    }
+   }
+  ],
+  "nItems": 41,
+  "reconciled": true,
+  "hardware": 0,
+  "residuals": {
+   "PALMETTO CORP. OF CONWAY": 0.0,
+   "BLYTHE CONSTRUCTION, INC.": 0.0,
+   "IN LINE PAVING INDUSTRIES, LLC": 0.0,
+   "C.R. JACKSON, INC.": 0.0
+  },
+  "badLines": []
+ }
+]

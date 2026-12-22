@@ -1,0 +1,1730 @@
+[
+ {
+  "call": "190",
+  "cid": "4378280",
+  "county_raw": "Sumter",
+  "desc": "",
+  "tip": "",
+  "let": "November 10, 2026",
+  "ranking": [
+   {
+    "name": "C.R. JACKSON, INC.",
+    "total": 1072759176
+   },
+   {
+    "name": "PALMETTO CORP. OF CONWAY",
+    "total": 1074615142
+   },
+   {
+    "name": "L. DEAN WEAVER COMPANY LLC",
+    "total": 1163897598
+   },
+   {
+    "name": "BLYTHE CONSTRUCTION, INC.",
+    "total": 1325569929
+   }
+  ],
+  "items": [
+   {
+    "line": "0010",
+    "code": "1031000",
+    "desc": "MOBILIZATION",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 53600000,
+      "ext": 53600000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 22200000,
+      "ext": 22200000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 40289500,
+      "ext": 40289500
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 46790000,
+      "ext": 46790000
+     }
+    }
+   },
+   {
+    "line": "0020",
+    "code": "1032010",
+    "desc": "BONDS AND INSURANCE",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 32150000,
+      "ext": 32150000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 21000000,
+      "ext": 21000000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 12960000,
+      "ext": 12960000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 5000000,
+      "ext": 5000000
+     }
+    }
+   },
+   {
+    "line": "0030",
+    "code": "2023000",
+    "desc": "REMOVAL & DISPOSAL OF EXISTING PAVEMENT",
+    "qty": 685.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 4500,
+      "ext": 3082500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2325,
+      "ext": 1592625
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 2835,
+      "ext": 1941975
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 5500,
+      "ext": 3767500
+     }
+    }
+   },
+   {
+    "line": "0040",
+    "code": "2027801",
+    "desc": "REMOVAL OF EXIST. GUARDRAIL",
+    "qty": 950.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 150,
+      "ext": 142500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 150,
+      "ext": 142500
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 189,
+      "ext": 179550
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 110,
+      "ext": 104500
+     }
+    }
+   },
+   {
+    "line": "0050",
+    "code": "2031000",
+    "desc": "UNCLASSIFIED EXCAVATION",
+    "qty": 84.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 9400,
+      "ext": 789600
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 11590,
+      "ext": 973560
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 16100,
+      "ext": 1352400
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 15675,
+      "ext": 1316700
+     }
+    }
+   },
+   {
+    "line": "0060",
+    "code": "2033000",
+    "desc": "BORROW EXCAVATION",
+    "qty": 3638.0,
+    "unit": "CY",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 4400,
+      "ext": 16007200
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 4905,
+      "ext": 17844390
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 5800,
+      "ext": 21100400
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 9725,
+      "ext": 35379550
+     }
+    }
+   },
+   {
+    "line": "0070",
+    "code": "2036000",
+    "desc": "EXCAVATION FOR SHOULDER PAVING",
+    "qty": 1784.75,
+    "unit": "STA",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 6100,
+      "ext": 10886975
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 3425,
+      "ext": 6112769
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 4070,
+      "ext": 7263933
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 5235,
+      "ext": 9343166
+     }
+    }
+   },
+   {
+    "line": "0080",
+    "code": "2072000",
+    "desc": "HAULING OF EXCAVATED SHOULDER MATERIAL",
+    "qty": 1784.75,
+    "unit": "STA",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 3600,
+      "ext": 6425100
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7050,
+      "ext": 12582488
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 3160,
+      "ext": 5639810
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 11000,
+      "ext": 19632250
+     }
+    }
+   },
+   {
+    "line": "0090",
+    "code": "3059900",
+    "desc": "MAINTENANCE STONE",
+    "qty": 43.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 10500,
+      "ext": 451500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 13300,
+      "ext": 571900
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 12700,
+      "ext": 546100
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 4500,
+      "ext": 193500
+     }
+    }
+   },
+   {
+    "line": "0100",
+    "code": "3104000",
+    "desc": "HMA SHOULDER WIDENING COURSE",
+    "qty": 11252.853,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 5900,
+      "ext": 66391833
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 6715,
+      "ext": 75562908
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 7700,
+      "ext": 86646968
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 8865,
+      "ext": 99756542
+     }
+    }
+   },
+   {
+    "line": "0110",
+    "code": "4011004",
+    "desc": "LIQUID ASPHALT BINDER PG64-22",
+    "qty": 3987.003,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 80000,
+      "ext": 318960240
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 69000,
+      "ext": 275103207
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 79500,
+      "ext": 316966739
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 76300,
+      "ext": 304208329
+     }
+    }
+   },
+   {
+    "line": "0120",
+    "code": "4012060",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 6\" UNIF.",
+    "qty": 1200.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 8200,
+      "ext": 9840000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7670,
+      "ext": 9204000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 7990,
+      "ext": 9588000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 8490,
+      "ext": 10188000
+     }
+    }
+   },
+   {
+    "line": "0130",
+    "code": "4012080",
+    "desc": "FULL DEPTH ASPH. PAV. PATCHING 8\" UNIF",
+    "qty": 3100.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 8800,
+      "ext": 27280000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 8000,
+      "ext": 24800000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 8700,
+      "ext": 26970000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 10150,
+      "ext": 31465000
+     }
+    }
+   },
+   {
+    "line": "0140",
+    "code": "4013120",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT 2.0\"",
+    "qty": 221000.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 180,
+      "ext": 39780000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 210,
+      "ext": 46410000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 75,
+      "ext": 16575000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 405,
+      "ext": 89505000
+     }
+    }
+   },
+   {
+    "line": "0150",
+    "code": "4013990",
+    "desc": "MILLING EXISTING ASPHALT PAVEMENT (VARIABLE)",
+    "qty": 7525.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 250,
+      "ext": 1881250
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1475,
+      "ext": 11099375
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 1140,
+      "ext": 8578500
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 475,
+      "ext": 3574375
+     }
+    }
+   },
+   {
+    "line": "0160",
+    "code": "4030320",
+    "desc": "ASPHALT INTERMEDIATE COURSE TYPE B",
+    "qty": 21560.853,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 6250,
+      "ext": 134755331
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7270,
+      "ext": 156747401
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 8090,
+      "ext": 174427301
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 8960,
+      "ext": 193185243
+     }
+    }
+   },
+   {
+    "line": "0170",
+    "code": "4040320",
+    "desc": "ASPHALT SURFACE COURSE TYPE B",
+    "qty": 21810.853,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 6350,
+      "ext": 138498917
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7750,
+      "ext": 169034111
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 8400,
+      "ext": 183211165
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 8710,
+      "ext": 189972530
+     }
+    }
+   },
+   {
+    "line": "0180",
+    "code": "4040340",
+    "desc": "ASPHALT SURFACE COURSE TYPE C",
+    "qty": 14058.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 6200,
+      "ext": 87159600
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 6810,
+      "ext": 95734980
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 7500,
+      "ext": 105435000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 8925,
+      "ext": 125467650
+     }
+    }
+   },
+   {
+    "line": "0190",
+    "code": "4047220",
+    "desc": "DRIVEWAY PAVING-SURFACE TYPE C",
+    "qty": 2775.0,
+    "unit": "TON",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 12800,
+      "ext": 35520000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 14000,
+      "ext": 38850000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 13500,
+      "ext": 37462500
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 15700,
+      "ext": 43567500
+     }
+    }
+   },
+   {
+    "line": "0200",
+    "code": "6011000",
+    "desc": "TRAFFIC CONTROL",
+    "qty": 1.0,
+    "unit": "LS",
+    "lump": true,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 33150000,
+      "ext": 33150000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 32915000,
+      "ext": 32915000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 47593500,
+      "ext": 47593500
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 49100000,
+      "ext": 49100000
+     }
+    }
+   },
+   {
+    "line": "0210",
+    "code": "6051120",
+    "desc": "PERMANENT CONSTRUCTION SIGNS (GROUND MOUNTED)",
+    "qty": 2632.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 600,
+      "ext": 1579200
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 600,
+      "ext": 1579200
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 650,
+      "ext": 1710800
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 715,
+      "ext": 1881880
+     }
+    }
+   },
+   {
+    "line": "0220",
+    "code": "6240005",
+    "desc": "4\" WHITE BROKEN LINES -(GAPS EXCLUDED)-FAST DRY PAINT",
+    "qty": 46420.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 10,
+      "ext": 464200
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 12,
+      "ext": 557040
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 12,
+      "ext": 557040
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 11,
+      "ext": 510620
+     }
+    }
+   },
+   {
+    "line": "0230",
+    "code": "6240010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES)-FAST DRY PAINT",
+    "qty": 601685.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 10,
+      "ext": 6016850
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 12,
+      "ext": 7220220
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 12,
+      "ext": 7220220
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 11,
+      "ext": 6618535
+     }
+    }
+   },
+   {
+    "line": "0240",
+    "code": "6240015",
+    "desc": "8\"WHITE SOLID LINES (CROSSWALK& CHANNELIZATION)FAST DRY PAINT",
+    "qty": 1960.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 1,
+      "ext": 1960
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 5,
+      "ext": 9800
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 5,
+      "ext": 9800
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1,
+      "ext": 1960
+     }
+    }
+   },
+   {
+    "line": "0250",
+    "code": "6240025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAGONAL LINES)-FAST DRY PAINT",
+    "qty": 6800.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 125,
+      "ext": 850000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 100,
+      "ext": 680000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 100,
+      "ext": 680000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 137,
+      "ext": 931600
+     }
+    }
+   },
+   {
+    "line": "0260",
+    "code": "6240030",
+    "desc": "WHITE SINGLE ARROW (LEFT, STRAIGHT, RIGHT)-FAST DRY PAINT",
+    "qty": 140.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 2500,
+      "ext": 350000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1500,
+      "ext": 210000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 1500,
+      "ext": 210000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 2748,
+      "ext": 384720
+     }
+    }
+   },
+   {
+    "line": "0270",
+    "code": "6240035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\"- FAST DRY PAINT",
+    "qty": 60.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 3000,
+      "ext": 180000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1500,
+      "ext": 90000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 1500,
+      "ext": 90000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 3298,
+      "ext": 197880
+     }
+    }
+   },
+   {
+    "line": "0280",
+    "code": "6240043",
+    "desc": "WHITE LANE DROP ARROW (LEFT OR RIGHT)-FAST DRY PAINT",
+    "qty": 8.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 3500,
+      "ext": 28000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1500,
+      "ext": 12000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 1500,
+      "ext": 12000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 3848,
+      "ext": 30784
+     }
+    }
+   },
+   {
+    "line": "0290",
+    "code": "6240105",
+    "desc": "4\" YELLOW BROKEN LINES(GAPS EXC) - FAST DRY PAINT",
+    "qty": 52380.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 10,
+      "ext": 523800
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 12,
+      "ext": 628560
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 12,
+      "ext": 628560
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 11,
+      "ext": 576180
+     }
+    }
+   },
+   {
+    "line": "0300",
+    "code": "6240110",
+    "desc": "4\"YELLOW SOLID LINE(PVT.EDGE&NO PASSING ZONE)-FAST DRY PAINT",
+    "qty": 326590.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 10,
+      "ext": 3265900
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 12,
+      "ext": 3919080
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 12,
+      "ext": 3919080
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 11,
+      "ext": 3592490
+     }
+    }
+   },
+   {
+    "line": "0310",
+    "code": "6240112",
+    "desc": "6\" YELLOW SOLID LINE ON CURB/MEDIAN - FAST DRY PAINT",
+    "qty": 1345.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 300,
+      "ext": 403500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 150,
+      "ext": 201750
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 150,
+      "ext": 201750
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 330,
+      "ext": 443850
+     }
+    }
+   },
+   {
+    "line": "0320",
+    "code": "6271005",
+    "desc": "4\" WHITE BROKEN LINES(GAPS EXCL.)THERMOPLASTIC- 90 MIL.",
+    "qty": 8280.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 48,
+      "ext": 397440
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 60,
+      "ext": 496800
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 60,
+      "ext": 496800
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 53,
+      "ext": 438840
+     }
+    }
+   },
+   {
+    "line": "0330",
+    "code": "6271007",
+    "desc": "6\" WHITE BROKEN LINES(GAPS EXCL.)THERMOPLASTIC- 90 MIL.",
+    "qty": 3400.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 75,
+      "ext": 255000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 75,
+      "ext": 255000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 75,
+      "ext": 255000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 82,
+      "ext": 278800
+     }
+    }
+   },
+   {
+    "line": "0340",
+    "code": "6271010",
+    "desc": "4\" WHITE SOLID LINES (PVT. EDGE LINES) THERMO.- 90 MIL.",
+    "qty": 113370.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 46,
+      "ext": 5215020
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 45,
+      "ext": 5101650
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 45,
+      "ext": 5101650
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 51,
+      "ext": 5781870
+     }
+    }
+   },
+   {
+    "line": "0350",
+    "code": "6271012",
+    "desc": "6\" WHITE SOLID LINES (PVT. EDGE LINES) THERMO.- 90 MIL.",
+    "qty": 61660.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 73,
+      "ext": 4501180
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 75,
+      "ext": 4624500
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 75,
+      "ext": 4624500
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 80,
+      "ext": 4932800
+     }
+    }
+   },
+   {
+    "line": "0360",
+    "code": "6271015",
+    "desc": "8\" WHITE SOLID LINES THERMOPLASTIC - 125 MIL.",
+    "qty": 590.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 500,
+      "ext": 295000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 275,
+      "ext": 162250
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 275,
+      "ext": 162250
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 550,
+      "ext": 324500
+     }
+    }
+   },
+   {
+    "line": "0370",
+    "code": "6271025",
+    "desc": "24\" WHITE SOLID LINES (STOP/DIAG LINES)-THERMO.-125 MIL",
+    "qty": 1850.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 1000,
+      "ext": 1850000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 875,
+      "ext": 1618750
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 875,
+      "ext": 1618750
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1099,
+      "ext": 2033150
+     }
+    }
+   },
+   {
+    "line": "0380",
+    "code": "6271030",
+    "desc": "WHITE SINGLE ARROWS (LT, STRGHT, RT) THERMO.-125 MIL.",
+    "qty": 35.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 11500,
+      "ext": 402500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7500,
+      "ext": 262500
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 7500,
+      "ext": 262500
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 12643,
+      "ext": 442505
+     }
+    }
+   },
+   {
+    "line": "0390",
+    "code": "6271035",
+    "desc": "WHITE WORD MESSAGE \"ONLY\" - THERMOPLASTIC - 125 MIL.",
+    "qty": 21.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 12500,
+      "ext": 262500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 8500,
+      "ext": 178500
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 8500,
+      "ext": 178500
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 13742,
+      "ext": 288582
+     }
+    }
+   },
+   {
+    "line": "0400",
+    "code": "6271043",
+    "desc": "WHITE LANE DROP ARROW(LT.OR RT.)THERMO-125MIL",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 13500,
+      "ext": 27000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 25000,
+      "ext": 50000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 25000,
+      "ext": 50000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 14842,
+      "ext": 29684
+     }
+    }
+   },
+   {
+    "line": "0410",
+    "code": "6271064",
+    "desc": "4\" YELLOW BROKEN LINES(GAPS EXC)THERMOPLASTIC - 90 MIL.",
+    "qty": 15100.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 48,
+      "ext": 724800
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 45,
+      "ext": 679500
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 45,
+      "ext": 679500
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 53,
+      "ext": 800300
+     }
+    }
+   },
+   {
+    "line": "0420",
+    "code": "6271074",
+    "desc": "4\" YELLOW SOLID LINES(PVT.EDGE LINES) THERMO- 90 MIL.",
+    "qty": 95105.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 46,
+      "ext": 4374830
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 45,
+      "ext": 4279725
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 45,
+      "ext": 4279725
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 51,
+      "ext": 4850355
+     }
+    }
+   },
+   {
+    "line": "0430",
+    "code": "6280055",
+    "desc": "BIKE LANE SYMBOL -PREFORMED THERMO - 60MIL",
+    "qty": 12.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 17500,
+      "ext": 210000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10000,
+      "ext": 120000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 10000,
+      "ext": 120000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 19239,
+      "ext": 230868
+     }
+    }
+   },
+   {
+    "line": "0440",
+    "code": "6280056",
+    "desc": "BIKE LANE ARROW - PREFORMED THERMO - 60MIL",
+    "qty": 24.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 12500,
+      "ext": 300000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 7500,
+      "ext": 180000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 7500,
+      "ext": 180000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 13742,
+      "ext": 329808
+     }
+    }
+   },
+   {
+    "line": "0450",
+    "code": "6300005",
+    "desc": "PERMANENT CLEAR PAVEMENT MARKERS- MONO-DIR.- 4\"X4\"",
+    "qty": 420.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 400,
+      "ext": 168000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 650,
+      "ext": 273000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 650,
+      "ext": 273000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 440,
+      "ext": 184800
+     }
+    }
+   },
+   {
+    "line": "0460",
+    "code": "6301005",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS MONO-DIR.- 4\"X 4\" PERM. YEL.",
+    "qty": 20.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 400,
+      "ext": 8000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 650,
+      "ext": 13000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 650,
+      "ext": 13000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 440,
+      "ext": 8800
+     }
+    }
+   },
+   {
+    "line": "0470",
+    "code": "6301100",
+    "desc": "PERMANENT YELLOW PAVEMENT MARKERS BI-DIR.- 4\"X4\"",
+    "qty": 1263.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 400,
+      "ext": 505200
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 650,
+      "ext": 820950
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 650,
+      "ext": 820950
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 440,
+      "ext": 555720
+     }
+    }
+   },
+   {
+    "line": "0480",
+    "code": "6321000",
+    "desc": "MILLED-IN RUMBLE STRIP",
+    "qty": 19.61,
+    "unit": "MI",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 50000,
+      "ext": 980500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 54000,
+      "ext": 1058940
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 54000,
+      "ext": 1058940
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 54969,
+      "ext": 1077942
+     }
+    }
+   },
+   {
+    "line": "0490",
+    "code": "6750275",
+    "desc": "FURNISH & INSTALL 1.0\" SCHEDULE 80 PVC CONDUIT",
+    "qty": 185.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 1870,
+      "ext": 345950
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2200,
+      "ext": 407000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 1825,
+      "ext": 337625
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 2006,
+      "ext": 371110
+     }
+    }
+   },
+   {
+    "line": "0500",
+    "code": "6750278",
+    "desc": "FURNISH & INSTALL 2.0\" SCHEDULE 80 PVC CONDUIT",
+    "qty": 1230.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 2000,
+      "ext": 2460000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2000,
+      "ext": 2460000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 1895,
+      "ext": 2330850
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 2083,
+      "ext": 2562090
+     }
+    }
+   },
+   {
+    "line": "0510",
+    "code": "6760065",
+    "desc": "FURNISH & INSTALL 2\" SCHEDULE 80 HDPE CONDUIT (DIRECTIONAL BORED)",
+    "qty": 50.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 3370,
+      "ext": 168500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 5000,
+      "ext": 250000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 3400,
+      "ext": 170000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 3738,
+      "ext": 186900
+     }
+    }
+   },
+   {
+    "line": "0520",
+    "code": "6770389",
+    "desc": "FURNISH & INSTALL NO. 14 COPPER WIRE, 4 CONDUCTOR - GRAY",
+    "qty": 1280.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 550,
+      "ext": 704000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 550,
+      "ext": 704000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 525,
+      "ext": 672000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 577,
+      "ext": 738560
+     }
+    }
+   },
+   {
+    "line": "0530",
+    "code": "6770394",
+    "desc": "FURNISH & INSTALL NO. 14 COPPER WIRE, 8 CONDUCTOR (GRAY)",
+    "qty": 50.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 610,
+      "ext": 30500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 1000,
+      "ext": 50000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 585,
+      "ext": 29250
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 643,
+      "ext": 32150
+     }
+    }
+   },
+   {
+    "line": "0540",
+    "code": "6770413",
+    "desc": "FURNISH & INSTL NO. 14 COPPER WIRE,1-CONDUCTOR FOR LOOP WIRE",
+    "qty": 4645.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 120,
+      "ext": 557400
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 120,
+      "ext": 557400
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 215,
+      "ext": 998675
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 236,
+      "ext": 1096220
+     }
+    }
+   },
+   {
+    "line": "0550",
+    "code": "6780495",
+    "desc": "SAWCUT FOR LOOP DETECTOR",
+    "qty": 1495.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 1100,
+      "ext": 1644500
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 950,
+      "ext": 1420250
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 1040,
+      "ext": 1554800
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 1143,
+      "ext": 1708785
+     }
+    }
+   },
+   {
+    "line": "0560",
+    "code": "6800508",
+    "desc": "F&I-12\"X12\"X12\"D.ELEC.FLUSH UNDGRD.ENCLOS- (STR.POLY.CONC.)HD",
+    "qty": 10.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 63800,
+      "ext": 638000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 55000,
+      "ext": 550000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 65000,
+      "ext": 650000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 71459,
+      "ext": 714590
+     }
+    }
+   },
+   {
+    "line": "0570",
+    "code": "6800518",
+    "desc": "F&I-13\"X24\"X18\"D.ELEC.FLUSH UNDGRD.ENCLOS- (STR.POLY.CONC.)HD",
+    "qty": 2.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 89000,
+      "ext": 178000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 85000,
+      "ext": 170000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 90000,
+      "ext": 180000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 98944,
+      "ext": 197888
+     }
+    }
+   },
+   {
+    "line": "0580",
+    "code": "7204900",
+    "desc": "DETECTABLE WARNING MATERIAL",
+    "qty": 75.0,
+    "unit": "SF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 6000,
+      "ext": 450000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 3100,
+      "ext": 232500
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 6650,
+      "ext": 498750
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 7146,
+      "ext": 535950
+     }
+    }
+   },
+   {
+    "line": "0590",
+    "code": "7206000",
+    "desc": "CONCRETE MEDIAN",
+    "qty": 220.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 11500,
+      "ext": 2530000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10425,
+      "ext": 2293500
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 14100,
+      "ext": 3102000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 17040,
+      "ext": 3748800
+     }
+    }
+   },
+   {
+    "line": "0600",
+    "code": "7209000",
+    "desc": "PEDESTRIAN RAMP CONSTRUCTION",
+    "qty": 150.0,
+    "unit": "SY",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 13800,
+      "ext": 2070000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 10045,
+      "ext": 1506750
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 17600,
+      "ext": 2640000
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 20338,
+      "ext": 3050700
+     }
+    }
+   },
+   {
+    "line": "0610",
+    "code": "8051050",
+    "desc": "PREMASH W-BEAM STRONG POST SYSTEM WSP3",
+    "qty": 120.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 2525,
+      "ext": 303000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 2525,
+      "ext": 303000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 2558,
+      "ext": 306960
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 2858,
+      "ext": 342960
+     }
+    }
+   },
+   {
+    "line": "0620",
+    "code": "8051210",
+    "desc": "PREMASH W-BEAM BRIDGE CONN TL2 WBBC2",
+    "qty": 8.0,
+    "unit": "EACH",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 120000,
+      "ext": 960000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 120000,
+      "ext": 960000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 176836,
+      "ext": 1414688
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 181396,
+      "ext": 1451168
+     }
+    }
+   },
+   {
+    "line": "0630",
+    "code": "8053001",
+    "desc": "PREMASH W-BEAM COMPRESSED SHLDR 9' POST",
+    "qty": 600.0,
+    "unit": "LF",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 3300,
+      "ext": 1980000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 3300,
+      "ext": 1980000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 3734,
+      "ext": 2240400
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 3628,
+      "ext": 2176800
+     }
+    }
+   },
+   {
+    "line": "0640",
+    "code": "8057100",
+    "desc": "PREMASH TYPE T TL3 LEADING 50'",
+    "qty": 4.0,
+    "unit": "EA",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 310000,
+      "ext": 1240000
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 310000,
+      "ext": 1240000
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 255636,
+      "ext": 1022544
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 351799,
+      "ext": 1407196
+     }
+    }
+   },
+   {
+    "line": "0650",
+    "code": "8100102",
+    "desc": "PERMANENT GRASSING FOR NON-PERMITTED RESURFACING PROJECTS ( ) indicates item is bid as Lump Sum",
+    "qty": 17.52,
+    "unit": "ACRE",
+    "lump": false,
+    "prices": {
+     "C.R. JACKSON, INC.": {
+      "unit": 320000,
+      "ext": 5606400
+     },
+     "PALMETTO CORP. OF CONWAY": {
+      "unit": 329156,
+      "ext": 5766813
+     },
+     "L. DEAN WEAVER COMPANY LLC": {
+      "unit": 320000,
+      "ext": 5606400
+     },
+     "BLYTHE CONSTRUCTION, INC.": {
+      "unit": 340805,
+      "ext": 5970904
+     }
+    }
+   }
+  ],
+  "nItems": 65,
+  "reconciled": true,
+  "hardware": 0,
+  "residuals": {
+   "C.R. JACKSON, INC.": 0.0,
+   "PALMETTO CORP. OF CONWAY": 0.0,
+   "L. DEAN WEAVER COMPANY LLC": 0.0,
+   "BLYTHE CONSTRUCTION, INC.": 0.0
+  },
+  "badLines": []
+ }
+]
