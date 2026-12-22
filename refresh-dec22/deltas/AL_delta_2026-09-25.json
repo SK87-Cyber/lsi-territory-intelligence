@@ -1,0 +1,1338 @@
+{
+ "letting": {
+  "id": "L260925",
+  "date": "Sep 25, 2026",
+  "iso": "2026-09-25",
+  "n": 17,
+  "low": 266128845.57,
+  "bids": 53,
+  "awarded": 17,
+  "awardArtifact": true,
+  "tc": null,
+  "ac": null,
+  "citeNote": "tabulation cite id not yet assigned; AL_YEAR uses {AL-20}\u2026{AL-30} for prior tabs and {AL-31} for the bid-tab index release rule",
+  "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded"
+ },
+ "all": [
+  {
+   "id": "20260925001",
+   "call": "001",
+   "tip": "BR-0077(522)",
+   "county": "Chambers",
+   "div": 2,
+   "desc": "BRIDGE CULVERT REPLACEMENT (GRADING, DRAINAGE, PAVEMENT, AND BRIDGE CULVERT) ON SR-77 OVER ALLEN CREEK NORTHWEST OF LA FAYETTE",
+   "let": "Sep 25, 2026",
+   "low": "GILLESPIE CONSTRUCTION, LLC",
+   "lowAmt": 2998924.39,
+   "bidders": [
+    [
+     "GILLESPIE CONSTRUCTION, LLC",
+     2998924.39
+    ],
+    [
+     "C. THORNTON, INC.",
+     3412492.1
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded"
+  },
+  {
+   "id": "20260925002",
+   "call": "002",
+   "tip": "DEMOF-RPF-NHF-PRF-A210(943)",
+   "county": "Tuscaloosa",
+   "div": 3,
+   "desc": "BRIDGE REPLACEMENT AND APPROACHES (GRADING, DRAINAGE, PAVEMENT, INTELLIGENT TRAFFIC SYSTEMS (ITS), SIGNALS, AND STRIPE) ON SR-6 (US-82) (WOOLSEY FINNE",
+   "let": "Sep 25, 2026",
+   "low": "SCOTT BRIDGE COMPANY, INC.",
+   "lowAmt": 166914743.19,
+   "bidders": [
+    [
+     "SCOTT BRIDGE COMPANY, INC.",
+     166914743.19
+    ],
+    [
+     "JONES BROS. CONTRACTORS, LLC",
+     205659124.91
+    ],
+    [
+     "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION",
+     288355477.0
+    ]
+   ],
+   "cls": "L2",
+   "award": "awarded",
+   "reconciled": true,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded"
+  },
+  {
+   "id": "20260925004",
+   "call": "004",
+   "tip": "CMAQ-9802(930)",
+   "county": "Shelby",
+   "div": 2,
+   "desc": "ADA UPGRADES AND IMPROVEMENTS ON THE BUCK CREEK MUTIL-USE TRAIL FROM A POINT NEAR THE YMCA TO A POINT NEAR BUCK CREEK PARK IN ALABASTER",
+   "let": "Sep 25, 2026",
+   "low": "GILLESPIE CONSTRUCTION, LLC",
+   "lowAmt": 1805856.65,
+   "bidders": [
+    [
+     "GILLESPIE CONSTRUCTION, LLC",
+     1805856.65
+    ],
+    [
+     "MCELHENNEY CONSTRUCTION CO., LLC",
+     1881474.77
+    ]
+   ],
+   "cls": "L2",
+   "award": "awarded",
+   "reconciled": true,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded"
+  },
+  {
+   "id": "20260925007",
+   "call": "007",
+   "tip": "DEMO-A213(950), ATRP2-49-2026-164",
+   "county": "Mobile",
+   "div": 5,
+   "desc": "NTERSECTION IMPROVEMENTS AND TRAFFIC SIGNAL INSTALLATION ON SR-13 (US-43) AT THE JUNCTION OF I-65 IN CREOLA",
+   "let": "Sep 25, 2026",
+   "low": "PL RUSSELL LLC",
+   "lowAmt": 1166812.93,
+   "bidders": [
+    [
+     "PL RUSSELL LLC",
+     1166812.93
+    ],
+    [
+     "MCELHENNEY CONSTRUCTION CO., LLC",
+     1174532.92
+    ],
+    [
+     "WIREGRASS CONSTRUCTION COMPANY, INC.",
+     1187082.71
+    ],
+    [
+     "ARRINGTON CURB & EXCAVATION, INC.",
+     1304777.06
+    ],
+    [
+     "ROB MIDDLETON CONSTRUCTION, LLC",
+     1425484.37
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded"
+  },
+  {
+   "id": "20260925008",
+   "call": "008",
+   "tip": "DEMO-A218(960)",
+   "county": "Lee",
+   "div": 4,
+   "desc": "ROADWAY IMPROVEMENTS (TRAFFIC MONITORING CAMERA INSTALLATIONS) ON I-85 FROM THE EXIT 50 INTERCHANGE TO THE EXIT 57 INTERCHANGE IN AUBURN",
+   "let": "Sep 25, 2026",
+   "low": "OZARK SAFETY SERVICES, LLC",
+   "lowAmt": 517451.55,
+   "bidders": [
+    [
+     "OZARK SAFETY SERVICES, LLC",
+     517451.55
+    ],
+    [
+     "WILLIAMS POWER & SIGNAL, LLC",
+     569832.39
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded"
+  },
+  {
+   "id": "20260925009",
+   "call": "009",
+   "tip": "DEMO-BR-A181(941)",
+   "county": "Etowah",
+   "div": 1,
+   "desc": "BRIDGE REPLACEMENT (GRADING, DRAINAGE, PAVEMENT, BRIDGE REMOVAL, AND TRAFFIC SIGNALS) ON SR-77 (NORTHBOUND ROADWAY) OVER THE COOSA RIVER IN RAINBOW CI",
+   "let": "Sep 25, 2026",
+   "low": "SCOTT BRIDGE COMPANY, INC.",
+   "lowAmt": 22065595.83,
+   "bidders": [
+    [
+     "SCOTT BRIDGE COMPANY, INC.",
+     22065595.83
+    ],
+    [
+     "WRIGHT BROTHERS CIVIL CONSTRUCTION, LLC",
+     29675283.67
+    ],
+    [
+     "MALOUF CONSTRUCTION, LLC",
+     30083811.07
+    ],
+    [
+     "MCINNIS CONSTRUCTION, LLC",
+     34757757.69
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded"
+  },
+  {
+   "id": "20260925012",
+   "call": "012",
+   "tip": "HRRR-3326(250)",
+   "county": "Hale",
+   "div": 3,
+   "desc": "ROADWAY SAFETY IMPROVEMENTS (SAFETY WIDENING, EDGELINE STRIPING, AND SCORING) ON CR-29 FROM THE INTERSECTION OF SR-25 TO THE JUNCTION OF SR-69 SOUTHEA",
+   "let": "Sep 25, 2026",
+   "low": "S. T. BUNN CONSTRUCTION COMPANY, INC.",
+   "lowAmt": 1501456.46,
+   "bidders": [
+    [
+     "S. T. BUNN CONSTRUCTION COMPANY, INC.",
+     1501456.46
+    ],
+    [
+     "CENTRAL ALABAMA ASPHALT & CONSTRUCTION CO.,",
+     1697116.48
+    ],
+    [
+     "APAC-ALABAMA, INC.",
+     1932824.49
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded"
+  },
+  {
+   "id": "20260925016",
+   "call": "016",
+   "tip": "IM-I022(326)",
+   "county": "Marion",
+   "div": 3,
+   "desc": "MICRO-FINE MILLING, RESURFACING, AND TRAFFIC STRIPE ON I-22 FROM THE SR-233 OVERPASS TO THE WALKER COUNTY LINE",
+   "let": "Sep 25, 2026",
+   "low": "S. T. BUNN CONSTRUCTION COMPANY, INC.",
+   "lowAmt": 2260516.35,
+   "bidders": [
+    [
+     "S. T. BUNN CONSTRUCTION COMPANY, INC.",
+     2260516.35
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded"
+  },
+  {
+   "id": "20260925017",
+   "call": "017",
+   "tip": "IM-I065(581)",
+   "county": "Elmore",
+   "div": 4,
+   "desc": "ROADWAY IMPROVEMENTS (DRAINAGE REPAIR) ON I-65 (NORTHBOUND LANE) FROM A POINT 0.410 MILE SOUTH OF THE EXIT 179 INTERCHANGE SOUTH OF MILLBROOK",
+   "let": "Sep 25, 2026",
+   "low": "GRADY RALLS & SONS, INC.",
+   "lowAmt": 396964.8,
+   "bidders": [
+    [
+     "GRADY RALLS & SONS, INC.",
+     396964.8
+    ],
+    [
+     "C. THORNTON, INC.",
+     538877.6
+    ],
+    [
+     "NEWELL ROADBUILDERS, INC.",
+     559088.82
+    ],
+    [
+     "GILLESPIE CONSTRUCTION, LLC",
+     659960.4
+    ],
+    [
+     "WIREGRASS CONSTRUCTION COMPANY, INC.",
+     689863.05
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded"
+  },
+  {
+   "id": "20260925018",
+   "call": "018",
+   "tip": "IM-IMGR-I085(393)",
+   "county": "Montgomery",
+   "div": 4,
+   "desc": "RESURFACING, BRIDGE RAIL RETROFIT, BRIDGE GUARDRAIL RETROFIT, BRIDGE DECK REPAIRS, CONCRETE SLAB REPLACEMENT, AND STRIPE ON I-85 FROM THE I-65 INTERCH",
+   "let": "Sep 25, 2026",
+   "low": "WIREGRASS CONSTRUCTION COMPANY, INC.",
+   "lowAmt": 5294267.06,
+   "bidders": [
+    [
+     "WIREGRASS CONSTRUCTION COMPANY, INC.",
+     5294267.06
+    ],
+    [
+     "APAC-ALABAMA, INC.",
+     6485692.19
+    ],
+    [
+     "SOUTHERN ROAD & BRIDGE, LLC",
+     11980907.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded"
+  },
+  {
+   "id": "20260925021",
+   "call": "021",
+   "tip": "NH-0001(636)",
+   "county": "Barbour",
+   "div": 4,
+   "desc": "PLANING, RESURFACING, TRAFFIC STRIPE, PAVEMENT REHABILITATION, AND TRAFFIC SIGNAL INSTALLATION ON SR-1 (US-431) FROM A POINT NEAR MP 66.717 TO MP 67.1",
+   "let": "Sep 25, 2026",
+   "low": "WIREGRASS CONSTRUCTION COMPANY, INC.",
+   "lowAmt": 2314839.58,
+   "bidders": [
+    [
+     "WIREGRASS CONSTRUCTION COMPANY, INC.",
+     2314839.58
+    ],
+    [
+     "APAC-ALABAMA, INC.",
+     2396259.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded"
+  },
+  {
+   "id": "20260925023",
+   "call": "023",
+   "tip": "NH-I010(352)",
+   "county": "Baldwin",
+   "div": 5,
+   "desc": "ROADWAY IMPROVEMENTS/WIDENING (GRADING, DRAINAGE, PAVEMENT, INTELLIGENT TRAFFIC SYSTEMS (ITS), AND TRAFFIC LIGHTING) ON I-10 FROM 0.500 MILE EAST OF T",
+   "let": "Sep 25, 2026",
+   "low": "APAC-ALABAMA, INC.",
+   "lowAmt": 35196690.71,
+   "bidders": [
+    [
+     "APAC-ALABAMA, INC.",
+     35196690.71
+    ],
+    [
+     "WIREGRASS CONSTRUCTION COMPANY, INC.",
+     38170000.0
+    ],
+    [
+     "MCELHENNEY CONSTRUCTION CO., LLC",
+     43923723.34
+    ],
+    [
+     "GILLESPIE CONSTRUCTION, LLC",
+     45449626.25
+    ]
+   ],
+   "cls": "L2",
+   "award": "awarded",
+   "reconciled": true,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded"
+  },
+  {
+   "id": "20260925028",
+   "call": "028",
+   "tip": "STPMN-0125(251)",
+   "county": "Autauga",
+   "div": 4,
+   "desc": "RESURFACING AND TRAFFIC STRIPE ON WEST 4TH STREET FROM THE JUNCTION OF SR-6 (US-82) TO THE BRIDGE OVER AUTAUGA CREEK IN PRATTVILLE",
+   "let": "Sep 25, 2026",
+   "low": "WIREGRASS CONSTRUCTION COMPANY, INC.",
+   "lowAmt": 458647.61,
+   "bidders": [
+    [
+     "WIREGRASS CONSTRUCTION COMPANY, INC.",
+     458647.61
+    ],
+    [
+     "APAC-ALABAMA, INC.",
+     470882.0
+    ],
+    [
+     "ASPHALT CONTRACTORS, INC.",
+     485563.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded"
+  },
+  {
+   "id": "20260925031",
+   "call": "031",
+   "tip": "STPPC-5721(254)",
+   "county": "Russell",
+   "div": 4,
+   "desc": "RESURFACING AND TRAFFIC STRIPE ON CR-24 (LATO ROAD) FROM THE JUNCTION OF CR-137 (UCHEE HILL HIGHWAY) TO THE INTERSECTION OF CR-39 (NUCKOLS ROAD)",
+   "let": "Sep 25, 2026",
+   "low": "EAST ALABAMA PAVING COMPANY, INC.",
+   "lowAmt": 1179860.19,
+   "bidders": [
+    [
+     "EAST ALABAMA PAVING COMPANY, INC.",
+     1179860.19
+    ],
+    [
+     "AGX SITEWORX",
+     1478475.08
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded"
+  },
+  {
+   "id": "20260925034",
+   "call": "034",
+   "tip": "ATRP2-35-2025-181",
+   "county": "Houston",
+   "div": 4,
+   "desc": "ROADWAY IMPROVEMENTS/ADDITIONAL THROUGH LANE (GRADING, DRAINAGE, PAVEMENT, AND TRAFFIC SIGNAL MODIFICATIONS) ON SR-12 (US-84/WEST MAIN STREET) FROM TH",
+   "let": "Sep 25, 2026",
+   "low": "APAC-ALABAMA, INC.",
+   "lowAmt": 1797390.35,
+   "bidders": [
+    [
+     "APAC-ALABAMA, INC.",
+     1797390.35
+    ],
+    [
+     "LEWIS INCORPORATED..",
+     1927712.75
+    ],
+    [
+     "WIREGRASS CONSTRUCTION COMPANY, INC.",
+     2308234.12
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded"
+  },
+  {
+   "id": "20260925035",
+   "call": "035",
+   "tip": "ATRP2-58-2023-350",
+   "county": "St. Clair",
+   "div": 2,
+   "desc": "INTERSECTION IMPROVEMENTS (TO INCLUDE LEFT/RIGHT TURN LANE ADDITIONS AND TRAFFIC SIGNAL INSTALLATIONS) ON SR- 25 (US-411) AT WASHINGTON DRIVE/VERBENA ",
+   "let": "Sep 25, 2026",
+   "low": "BULLS CONSTRUCTION GROUP, LLC",
+   "lowAmt": 1978990.5,
+   "bidders": [
+    [
+     "BULLS CONSTRUCTION GROUP, LLC",
+     1978990.5
+    ],
+    [
+     "ALABAMA GRADING & EXCAVATION, LLC.",
+     1999072.89
+    ],
+    [
+     "GILLESPIE CONSTRUCTION, LLC",
+     2083673.11
+    ],
+    [
+     "VULCAN MATERIALS ASPHALT AND CONSTRUCTION,",
+     2285502.85
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded"
+  },
+  {
+   "id": "20260925038",
+   "call": "038",
+   "tip": "RAED-031-052-004",
+   "county": "Geneva",
+   "div": 4,
+   "desc": "ROADWAY IMPROVEMENTS/ADDITIONAL LANES (GRADING, DRAINAGE, PAVEMENT, BRIDGE, AND TRAFFIC SIGNS) ON SR-52 FROM A POINT WEST OF THE 2ND AVENUE INTERSECTI",
+   "let": "Sep 25, 2026",
+   "low": "SOUTHEAST CONSTRUCTION COMPANY, LLC",
+   "lowAmt": 18279837.42,
+   "bidders": [
+    [
+     "SOUTHEAST CONSTRUCTION COMPANY, LLC",
+     18279837.42
+    ],
+    [
+     "W. S. NEWELL & SONS, INC.",
+     19391172.43
+    ],
+    [
+     "WIREGRASS CONSTRUCTION COMPANY, INC.",
+     19487819.78
+    ],
+    [
+     "APAC-ALABAMA, INC.",
+     19981873.72
+    ],
+    [
+     "SITE PROS, LLC",
+     22671020.82
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded",
+   "reconciled": true,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded"
+  }
+ ],
+ "lighting": [
+  {
+   "id": "20260925002",
+   "tip": "DEMOF-RPF-NHF-PRF-A210(943)",
+   "county": "Tuscaloosa",
+   "div": 3,
+   "districtLabel": "Region 3",
+   "let": "Sep 25, 2026",
+   "low": "SCOTT BRIDGE COMPANY, INC.",
+   "lowAmt": 166914743.19,
+   "bidders": 3,
+   "l2": 2463142.39,
+   "product": 1212613.79,
+   "split": {
+    "hardware": 1212613.79,
+    "infrastructure": 867998.18,
+    "work": 180403.95,
+    "lump": 202126.47
+   },
+   "nItems": 363,
+   "rng": [
+    2463142.39,
+    2728657.0
+   ],
+   "cls": "L2",
+   "desc": "BRIDGE REPLACEMENT AND APPROACHES (GRADING, DRAINAGE, PAVEMENT, INTELLIGENT TRAFFIC SYSTEMS (ITS), SIGNALS, AND STRIPE) ON SR-6 (US-82) (WOOLSEY FINNELL BRIDGE) OVER THE BLACK WARRIOR RIVER IN TUSCALOOSA",
+   "share": 0.015,
+   "award": "awarded",
+   "reconciled": true,
+   "residual": 0.0,
+   "awardDate": null,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded",
+   "quantities": [],
+   "items": [
+    {
+     "line": "3310",
+     "code": "750A262",
+     "section": "750",
+     "desc": "High Mast Luminaire Assembly with Four, LED, 400 Watt Equivalent Luminaires",
+     "qty": 6.0,
+     "unit": "Each",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 77566.44,
+      "JONES BROS. CONTRACTORS, LLC": 64121.88,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 86350.0
+     },
+     "sub": "assembly"
+    },
+    {
+     "line": "3320",
+     "code": "750B571",
+     "section": "750",
+     "desc": "Roadway Luminaire Assembly with One, LED Low Profile Underpass Pendant, 150 Watt Luminaire",
+     "qty": 4.0,
+     "unit": "Each",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 1422.09,
+      "JONES BROS. CONTRACTORS, LLC": 2567.5,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 1965.0
+     },
+     "sub": "assembly"
+    },
+    {
+     "line": "3330",
+     "code": "750B602",
+     "section": "750",
+     "desc": "Roadway Luminaire Assembly with One, LED, 400 Watt Equivalent Luminaire",
+     "qty": 60.0,
+     "unit": "Each",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 10257.86,
+      "JONES BROS. CONTRACTORS, LLC": 10348.31,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 12365.0
+     },
+     "sub": "assembly"
+    },
+    {
+     "line": "3340",
+     "code": "750B607",
+     "section": "750",
+     "desc": "Roadway Luminaire Assembly with Two, LED, 400 Watt Equivalent Luminaire",
+     "qty": 8.0,
+     "unit": "Each",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 12724.17,
+      "JONES BROS. CONTRACTORS, LLC": 13343.13,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 15640.0
+     },
+     "sub": "assembly"
+    },
+    {
+     "line": "3350",
+     "code": "750C010",
+     "section": "750",
+     "desc": "Pole Foundation,Roadway",
+     "qty": 71.0,
+     "unit": "Each",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 3433.19,
+      "JONES BROS. CONTRACTORS, LLC": 4077.88,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 2770.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "3360",
+     "code": "750C011",
+     "section": "750",
+     "desc": "Pole Foundation, High Mast",
+     "qty": 6.0,
+     "unit": "Each",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 8369.91,
+      "JONES BROS. CONTRACTORS, LLC": 15406.25,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 17000.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "3370",
+     "code": "750D200",
+     "section": "750",
+     "desc": "Electrical Junction Box,Type 1",
+     "qty": 32.0,
+     "unit": "Each",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 1201.12,
+      "JONES BROS. CONTRACTORS, LLC": 754.38,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 720.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "3380",
+     "code": "750D201",
+     "section": "750",
+     "desc": "Electrical Junction Box, Type 2",
+     "qty": 6.0,
+     "unit": "Each",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 1220.99,
+      "JONES BROS. CONTRACTORS, LLC": 2711.56,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 2640.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "3390",
+     "code": "750D202",
+     "section": "750",
+     "desc": "Electrical Junction Box, Type 3",
+     "qty": 7.0,
+     "unit": "Each",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 1262.1,
+      "JONES BROS. CONTRACTORS, LLC": 928.44,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 960.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "3400",
+     "code": "750E124",
+     "section": "750",
+     "desc": "Conduit, 1 Inch, Rigid Metallic",
+     "qty": 600.0,
+     "unit": "LF",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 49.37,
+      "JONES BROS. CONTRACTORS, LLC": 30.95,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 23.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "3410",
+     "code": "750E126",
+     "section": "750",
+     "desc": "Conduit, 1 1/2 Inch, Rigid Metallic",
+     "qty": 450.0,
+     "unit": "LF",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 58.58,
+      "JONES BROS. CONTRACTORS, LLC": 37.31,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 35.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "3420",
+     "code": "750E127",
+     "section": "750",
+     "desc": "Conduit, 2 Inch, Rigid Metallic",
+     "qty": 1500.0,
+     "unit": "LF",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 27.66,
+      "JONES BROS. CONTRACTORS, LLC": 37.63,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 30.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "3430",
+     "code": "750F022",
+     "section": "750",
+     "desc": "Conductor, #10 AWG",
+     "qty": 5350.0,
+     "unit": "LF",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 1.68,
+      "JONES BROS. CONTRACTORS, LLC": 0.93,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 1.5
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "3440",
+     "code": "750F024",
+     "section": "750",
+     "desc": "Conductor, #6 AWG",
+     "qty": 1500.0,
+     "unit": "LF",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 2.83,
+      "JONES BROS. CONTRACTORS, LLC": 2.99,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 3.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "3450",
+     "code": "750F025",
+     "section": "750",
+     "desc": "Conductor, #4 AWG",
+     "qty": 3500.0,
+     "unit": "LF",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 4.04,
+      "JONES BROS. CONTRACTORS, LLC": 4.04,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 4.25
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "3460",
+     "code": "750F026",
+     "section": "750",
+     "desc": "Conductor, #2 AWG",
+     "qty": 1050.0,
+     "unit": "LF",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 5.98,
+      "JONES BROS. CONTRACTORS, LLC": 6.34,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 6.5
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "3470",
+     "code": "750G011",
+     "section": "750",
+     "desc": "Combined Duct And Cable,2 #4 AWG/ 1#6 AWG GND",
+     "qty": 16300.0,
+     "unit": "LF",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 15.85,
+      "JONES BROS. CONTRACTORS, LLC": 20.98,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 21.25
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "3480",
+     "code": "750G030",
+     "section": "750",
+     "desc": "Combined Duct and Cable, 2 #2 AWG/ 1 #6 AWG GND",
+     "qty": 5225.0,
+     "unit": "LF",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 24.87,
+      "JONES BROS. CONTRACTORS, LLC": 24.98,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 33.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "3490",
+     "code": "750I016",
+     "section": "750",
+     "desc": "Lighting Control Center, Special",
+     "qty": 1.0,
+     "unit": "Each",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 24261.83,
+      "JONES BROS. CONTRACTORS, LLC": 48000.0,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 55000.0
+     },
+     "sub": "control"
+    },
+    {
+     "line": "3500",
+     "code": "750Z310",
+     "section": "750",
+     "desc": "Roadway Lighting (Barrier-Mounted Pedestrian Lighting)",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 202126.47,
+      "JONES BROS. CONTRACTORS, LLC": 305000.0,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 235725.0
+     },
+     "sub": "lump"
+    },
+    {
+     "line": "3510",
+     "code": "751G025",
+     "section": "751",
+     "desc": "Remove & Store Roadway Luminaire Assembly",
+     "qty": 3.0,
+     "unit": "Each",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 1308.04,
+      "JONES BROS. CONTRACTORS, LLC": 1715.31,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 254.0
+     },
+     "sub": "work"
+    },
+    {
+     "line": "3520",
+     "code": "751I000",
+     "section": "751",
+     "desc": "Install State Property Roadway Luminaire Assembly",
+     "qty": 3.0,
+     "unit": "Each",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 2176.55,
+      "JONES BROS. CONTRACTORS, LLC": 2140.63,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 1385.0
+     },
+     "sub": "work"
+    },
+    {
+     "line": "3530",
+     "code": "751J005",
+     "section": "751",
+     "desc": "Remove Luminaire Pole Foundation, High Mast",
+     "qty": 2.0,
+     "unit": "Each",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 1659.27,
+      "JONES BROS. CONTRACTORS, LLC": 4363.75,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 1905.0
+     },
+     "sub": "work"
+    },
+    {
+     "line": "3540",
+     "code": "751J006",
+     "section": "751",
+     "desc": "Remove Luminaire Pole Foundation, Concrete",
+     "qty": 67.0,
+     "unit": "Each",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 1681.25,
+      "JONES BROS. CONTRACTORS, LLC": 1345.0,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 575.0
+     },
+     "sub": "work"
+    },
+    {
+     "line": "3550",
+     "code": "751L002",
+     "section": "751",
+     "desc": "Remove Lighting Control Center, 6 Circuit",
+     "qty": 1.0,
+     "unit": "Each",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 3298.17,
+      "JONES BROS. CONTRACTORS, LLC": 794.38,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 635.0
+     },
+     "sub": "work"
+    },
+    {
+     "line": "3560",
+     "code": "751L025",
+     "section": "751",
+     "desc": "Remove Roadway Luminaire Assembly",
+     "qty": 64.0,
+     "unit": "Each",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 490.51,
+      "JONES BROS. CONTRACTORS, LLC": 1072.81,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 255.0
+     },
+     "sub": "work"
+    },
+    {
+     "line": "3570",
+     "code": "751L037",
+     "section": "751",
+     "desc": "Remove High Mast Luminaire Assembly",
+     "qty": 2.0,
+     "unit": "Each",
+     "prices": {
+      "SCOTT BRIDGE COMPANY, INC.": 9648.54,
+      "JONES BROS. CONTRACTORS, LLC": 9076.57,
+      "KIEWIT INFRASTRUCTURE SOUTH CO. CORPORATION": 4450.0
+     },
+     "sub": "work"
+    }
+   ],
+   "splitHw": {
+    "luminaire": 0.0,
+    "pole": 0.0,
+    "assembly": 1188351.96,
+    "control": 24261.83
+   },
+   "lumN": 78.0,
+   "poleN": 78.0
+  },
+  {
+   "id": "20260925004",
+   "tip": "CMAQ-9802(930)",
+   "county": "Shelby",
+   "div": 2,
+   "districtLabel": "Region 2",
+   "let": "Sep 25, 2026",
+   "low": "GILLESPIE CONSTRUCTION, LLC",
+   "lowAmt": 1805856.65,
+   "bidders": 2,
+   "l2": 360908.46,
+   "product": 0.0,
+   "split": {
+    "hardware": 0.0,
+    "infrastructure": 360908.46,
+    "work": 0.0,
+    "lump": 0.0
+   },
+   "nItems": 63,
+   "rng": [
+    360908.46,
+    403934.08
+   ],
+   "cls": "L2",
+   "desc": "ADA UPGRADES AND IMPROVEMENTS ON THE BUCK CREEK MUTIL-USE TRAIL FROM A POINT NEAR THE YMCA TO A POINT NEAR BUCK CREEK PARK IN ALABASTER",
+   "share": 0.2,
+   "award": "awarded",
+   "reconciled": true,
+   "residual": 0.0,
+   "awardDate": null,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded",
+   "quantities": [],
+   "items": [
+    {
+     "line": "0520",
+     "code": "750D200",
+     "section": "750",
+     "desc": "Electrical Junction Box,Type 1",
+     "qty": 189.0,
+     "unit": "Each",
+     "prices": {
+      "GILLESPIE CONSTRUCTION, LLC": 833.15,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 932.45
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0530",
+     "code": "750D201",
+     "section": "750",
+     "desc": "Electrical Junction Box, Type 2",
+     "qty": 10.0,
+     "unit": "Each",
+     "prices": {
+      "GILLESPIE CONSTRUCTION, LLC": 2358.13,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 2639.18
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0540",
+     "code": "750E112",
+     "section": "750",
+     "desc": "Conduit, 1 Inch, Rigid Nonmetallic",
+     "qty": 1039.0,
+     "unit": "LF",
+     "prices": {
+      "GILLESPIE CONSTRUCTION, LLC": 5.08,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 5.69
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0550",
+     "code": "750E114",
+     "section": "750",
+     "desc": "Conduit,1 1/2 Inch,Rigid Nonmetallic",
+     "qty": 4962.0,
+     "unit": "LF",
+     "prices": {
+      "GILLESPIE CONSTRUCTION, LLC": 6.9,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 7.72
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0560",
+     "code": "750E115",
+     "section": "750",
+     "desc": "Conduit,2 Inch,Rigid Nonmetallic",
+     "qty": 9326.0,
+     "unit": "LF",
+     "prices": {
+      "GILLESPIE CONSTRUCTION, LLC": 8.8,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 9.85
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0570",
+     "code": "750E124",
+     "section": "750",
+     "desc": "Conduit, 1 Inch, Rigid Metallic",
+     "qty": 78.0,
+     "unit": "LF",
+     "prices": {
+      "GILLESPIE CONSTRUCTION, LLC": 19.39,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 21.7
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0580",
+     "code": "750E126",
+     "section": "750",
+     "desc": "Conduit, 1 1/2 Inch, Rigid Metallic",
+     "qty": 86.0,
+     "unit": "LF",
+     "prices": {
+      "GILLESPIE CONSTRUCTION, LLC": 76.51,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 85.62
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0590",
+     "code": "750E127",
+     "section": "750",
+     "desc": "Conduit, 2 Inch, Rigid Metallic",
+     "qty": 448.0,
+     "unit": "LF",
+     "prices": {
+      "GILLESPIE CONSTRUCTION, LLC": 48.08,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 53.81
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0600",
+     "code": "750F021",
+     "section": "750",
+     "desc": "Conductor, #12 AWG",
+     "qty": 683.0,
+     "unit": "LF",
+     "prices": {
+      "GILLESPIE CONSTRUCTION, LLC": 1.41,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 1.58
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0610",
+     "code": "750F022",
+     "section": "750",
+     "desc": "Conductor, #10 AWG",
+     "qty": 9450.0,
+     "unit": "LF",
+     "prices": {
+      "GILLESPIE CONSTRUCTION, LLC": 0.77,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 0.86
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0620",
+     "code": "750F024",
+     "section": "750",
+     "desc": "Conductor, #6 AWG",
+     "qty": 5456.0,
+     "unit": "LF",
+     "prices": {
+      "GILLESPIE CONSTRUCTION, LLC": 3.74,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 4.19
+     },
+     "sub": "infrastructure"
+    }
+   ],
+   "splitHw": {
+    "luminaire": 0.0,
+    "pole": 0.0,
+    "assembly": 0.0,
+    "control": 0.0
+   },
+   "lumN": 0.0,
+   "poleN": 0.0
+  },
+  {
+   "id": "20260925023",
+   "tip": "NH-I010(352)",
+   "county": "Baldwin",
+   "div": 5,
+   "districtLabel": "Region 5",
+   "let": "Sep 25, 2026",
+   "low": "APAC-ALABAMA, INC.",
+   "lowAmt": 35196690.71,
+   "bidders": 4,
+   "l2": 193309.07,
+   "product": 94952.34,
+   "split": {
+    "hardware": 94952.34,
+    "infrastructure": 87757.31,
+    "work": 10599.42,
+    "lump": 0.0
+   },
+   "nItems": 148,
+   "rng": [
+    179513.14,
+    199805.32
+   ],
+   "cls": "L2",
+   "desc": "ROADWAY IMPROVEMENTS/WIDENING (GRADING, DRAINAGE, PAVEMENT, INTELLIGENT TRAFFIC SYSTEMS (ITS), AND TRAFFIC LIGHTING) ON I-10 FROM 0.500 MILE EAST OF THE EAST END OF THE BAYWAY BRIDGE TO A POINT 0.500 MILE EAST OF THE SR-181 INTERCHANGE",
+   "share": 0.005,
+   "award": "awarded",
+   "reconciled": true,
+   "residual": 0.0,
+   "awardDate": null,
+   "awardNote": "presence in ALDOT's posted tabulation \u2014 tabulations are not released for projects not awarded",
+   "quantities": [],
+   "items": [
+    {
+     "line": "1390",
+     "code": "750B601",
+     "section": "750",
+     "desc": "Roadway Luminaire Assembly with One, LED, 250 Watt Equivalent Luminaire",
+     "qty": 9.0,
+     "unit": "Each",
+     "prices": {
+      "APAC-ALABAMA, INC.": 8369.76,
+      "WIREGRASS CONSTRUCTION COMPANY, INC.": 7771.91,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 8650.7,
+      "GILLESPIE CONSTRUCTION, LLC": 8095.74
+     },
+     "sub": "assembly"
+    },
+    {
+     "line": "1400",
+     "code": "750C010",
+     "section": "750",
+     "desc": "Pole Foundation,Roadway",
+     "qty": 9.0,
+     "unit": "Each",
+     "prices": {
+      "APAC-ALABAMA, INC.": 4492.29,
+      "WIREGRASS CONSTRUCTION COMPANY, INC.": 4171.4,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 4643.07,
+      "GILLESPIE CONSTRUCTION, LLC": 4345.21
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1410",
+     "code": "750D200",
+     "section": "750",
+     "desc": "Electrical Junction Box,Type 1",
+     "qty": 1.0,
+     "unit": "Each",
+     "prices": {
+      "APAC-ALABAMA, INC.": 1229.26,
+      "WIREGRASS CONSTRUCTION COMPANY, INC.": 1141.45,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 1270.51,
+      "GILLESPIE CONSTRUCTION, LLC": 1189.01
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1420",
+     "code": "750G010",
+     "section": "750",
+     "desc": "Combined Duct And Cable,2 #6 AWG/ 1 #6 AWG GND",
+     "qty": 2400.0,
+     "unit": "LF",
+     "prices": {
+      "APAC-ALABAMA, INC.": 16.59,
+      "WIREGRASS CONSTRUCTION COMPANY, INC.": 15.41,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 17.15,
+      "GILLESPIE CONSTRUCTION, LLC": 16.05
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1430",
+     "code": "751D057",
+     "section": "751",
+     "desc": "Replace Pole Wiring Cables",
+     "qty": 11.0,
+     "unit": "Each",
+     "prices": {
+      "APAC-ALABAMA, INC.": 571.04,
+      "WIREGRASS CONSTRUCTION COMPANY, INC.": 530.25,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 590.21,
+      "GILLESPIE CONSTRUCTION, LLC": 552.34
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1440",
+     "code": "751J006",
+     "section": "751",
+     "desc": "Remove Luminaire Pole Foundation, Concrete",
+     "qty": 7.0,
+     "unit": "Each",
+     "prices": {
+      "APAC-ALABAMA, INC.": 221.08,
+      "WIREGRASS CONSTRUCTION COMPANY, INC.": 205.29,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 228.5,
+      "GILLESPIE CONSTRUCTION, LLC": 213.84
+     },
+     "sub": "work"
+    },
+    {
+     "line": "1450",
+     "code": "751K000",
+     "section": "751",
+     "desc": "Replace Roadway Luminaire (Including All Mounting Appurtenances)",
+     "qty": 14.0,
+     "unit": "Each",
+     "prices": {
+      "APAC-ALABAMA, INC.": 1401.75,
+      "WIREGRASS CONSTRUCTION COMPANY, INC.": 1301.63,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 1448.81,
+      "GILLESPIE CONSTRUCTION, LLC": 1355.86
+     },
+     "sub": "luminaire"
+    },
+    {
+     "line": "1460",
+     "code": "751L022",
+     "section": "751",
+     "desc": "Remove Roadway Luminaire",
+     "qty": 11.0,
+     "unit": "Each",
+     "prices": {
+      "APAC-ALABAMA, INC.": 473.45,
+      "WIREGRASS CONSTRUCTION COMPANY, INC.": 439.63,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 489.34,
+      "GILLESPIE CONSTRUCTION, LLC": 457.95
+     },
+     "sub": "work"
+    },
+    {
+     "line": "1470",
+     "code": "751L025",
+     "section": "751",
+     "desc": "Remove Roadway Luminaire Assembly",
+     "qty": 7.0,
+     "unit": "Each",
+     "prices": {
+      "APAC-ALABAMA, INC.": 549.13,
+      "WIREGRASS CONSTRUCTION COMPANY, INC.": 509.91,
+      "MCELHENNEY CONSTRUCTION CO., LLC": 567.57,
+      "GILLESPIE CONSTRUCTION, LLC": 531.16
+     },
+     "sub": "work"
+    }
+   ],
+   "splitHw": {
+    "luminaire": 19624.5,
+    "pole": 0.0,
+    "assembly": 75327.84,
+    "control": 0.0
+   },
+   "lumN": 23.0,
+   "poleN": 9.0
+  }
+ ],
+ "shared": [
+  {
+   "id": "20260925008",
+   "tip": "DEMO-A218(960)",
+   "county": "Lee",
+   "div": 4,
+   "let": "Sep 25, 2026",
+   "low": "OZARK SAFETY SERVICES, LLC",
+   "amount": 19895.4,
+   "what": "Section 756 electrical conduit (or 750J utility preparation) with no Section 750 lighting item beside it"
+  },
+  {
+   "id": "20260925021",
+   "tip": "NH-0001(636)",
+   "county": "Barbour",
+   "div": 4,
+   "let": "Sep 25, 2026",
+   "low": "WIREGRASS CONSTRUCTION COMPANY, INC.",
+   "amount": 52785.2,
+   "what": "Section 756 electrical conduit (or 750J utility preparation) with no Section 750 lighting item beside it"
+  },
+  {
+   "id": "20260925035",
+   "tip": "ATRP2-58-2023-350",
+   "county": "St. Clair",
+   "div": 2,
+   "let": "Sep 25, 2026",
+   "low": "BULLS CONSTRUCTION GROUP, LLC",
+   "amount": 23100.0,
+   "what": "Section 756 electrical conduit (or 750J utility preparation) with no Section 750 lighting item beside it"
+  }
+ ]
+}

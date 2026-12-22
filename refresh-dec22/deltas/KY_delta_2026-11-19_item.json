@@ -1,0 +1,1049 @@
+{
+ "letting": {
+  "id": "L261119",
+  "date": "Nov 19, 2026",
+  "iso": "2026-11-19",
+  "n": 18,
+  "low": 29310659.09,
+  "bids": 50,
+  "awarded": 17,
+  "awardArtifact": true,
+  "tc": "KY-62",
+  "ac": "KY-62",
+  "lr": true,
+  "ubt": true,
+  "biqi": 1,
+  "read": 17
+ },
+ "all": [
+  {
+   "id": "26-1523",
+   "call": "100",
+   "tip": "SLX 3003 (372)",
+   "reconciled": true,
+   "county": "Fayette",
+   "div": 7,
+   "desc": "SLX 3003 (372) \u2014 GRADE & DRAIN WITH ASPHALT SURFACE MAIN STREET (US 421)",
+   "let": "Nov 19, 2026",
+   "low": "L-M ASPHALT PARTNERS LTD D/B/A ATS CONSTRUCTION",
+   "lowAmt": 788006.66,
+   "bidders": [
+    [
+     "L-M ASPHALT PARTNERS LTD D/B/A ATS CONSTRUCTION",
+     788006.66
+    ],
+    [
+     "LOUISVILLE PAVING COMPANY INC",
+     1069507.44
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-1521",
+   "call": "101",
+   "tip": "STP 3003 (337)",
+   "reconciled": true,
+   "county": "Fayette",
+   "div": 7,
+   "desc": "STP 3003 (337) \u2014 WIDENING LIBERTY ROAD (KY 1927)",
+   "let": "Nov 19, 2026",
+   "low": "L-M ASPHALT PARTNERS LTD D/B/A ATS CONSTRUCTION",
+   "lowAmt": 14099308.29,
+   "bidders": [
+    [
+     "L-M ASPHALT PARTNERS LTD D/B/A ATS CONSTRUCTION",
+     14099308.29
+    ],
+    [
+     "LOUISVILLE PAVING COMPANY INC",
+     19256895.86
+    ]
+   ],
+   "cls": "L2",
+   "award": "awarded"
+  },
+  {
+   "id": "26-1135",
+   "call": "104",
+   "tip": "BRX 1203(423)",
+   "reconciled": true,
+   "county": "Pike",
+   "div": 12,
+   "desc": "BRX 1203(423) \u2014 BRIDGE REPLACEMENT KY 1426",
+   "let": "Nov 19, 2026",
+   "low": "M&M SERVICES CO INC",
+   "lowAmt": 1383318.15,
+   "bidders": [
+    [
+     "M&M SERVICES CO INC",
+     1383318.15
+    ],
+    [
+     "CENTRAL BRIDGE CO LLC",
+     1400067.2
+    ],
+    [
+     "BUSH & BURCHETT INC",
+     1574110.53
+    ],
+    [
+     "FREDERICK & MAY CONSTRUCTION CO",
+     1663391.95
+    ],
+    [
+     "BOCA ENTERPRISES INC",
+     1683904.52
+    ],
+    [
+     "HINKLE CONSTRUCTION SERVICES LLC",
+     1695994.81
+    ],
+    [
+     "JAVE LLC",
+     1741586.59
+    ],
+    [
+     "HAYDON BRIDGE COMPANY INC",
+     2442679.37
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-1137",
+   "call": "105",
+   "tip": "NHPP 0691 (016)",
+   "reconciled": true,
+   "county": "Webster",
+   "div": 2,
+   "desc": "NHPP 0691 (016) \u2014 ASPHALT PAVEMENT & ROADWAY REHAB I-69",
+   "let": "Nov 19, 2026",
+   "low": "E & B PAVING LLC",
+   "lowAmt": 1562610.0,
+   "bidders": [
+    [
+     "E & B PAVING LLC",
+     1562610.0
+    ],
+    [
+     "SCOTTY'S CONTRACTING & STONE LLC",
+     1669303.46
+    ],
+    [
+     "ROGERS GROUP INC",
+     1872177.95
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-1133",
+   "call": "200",
+   "tip": "FD52 093 0071 012-014",
+   "reconciled": true,
+   "county": "Oldham",
+   "div": 5,
+   "desc": "FD52 093 0071 012-014 \u2014 JPC PAVEMENT I-71 REST AREA",
+   "let": "Nov 19, 2026",
+   "low": "HALL CONTRACTING OF KENTUCKY INC",
+   "lowAmt": 4760000.0,
+   "bidders": [
+    [
+     "HALL CONTRACTING OF KENTUCKY INC",
+     4760000.0
+    ],
+    [
+     "BLUEGRASS CONTRACTING CORPORATION",
+     4766700.0
+    ],
+    [
+     "FOX ENTERPRISES INC",
+     4973249.92
+    ],
+    [
+     "CLEARY CONSTRUCTION INC",
+     5500000.0
+    ],
+    [
+     "E & B PAVING LLC",
+     5745000.33
+    ],
+    [
+     "MAC CONSTRUCTION & EXCAVATING INC",
+     5912000.0
+    ]
+   ],
+   "cls": "L2",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3076",
+   "call": "300",
+   "tip": "CB06 002 0100 022-029",
+   "reconciled": true,
+   "county": "Allen",
+   "div": 3,
+   "desc": "CB06 002 0100 022-029 \u2014 ASPHALT RESURFACING HOLLAND RD (KY-100)",
+   "let": "Nov 19, 2026",
+   "low": "SCOTTY'S CONTRACTING & STONE LLC",
+   "lowAmt": 874173.71,
+   "bidders": [
+    [
+     "SCOTTY'S CONTRACTING & STONE LLC",
+     874173.71
+    ],
+    [
+     "CLEARY CONSTRUCTION INC",
+     987500.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3084",
+   "call": "301",
+   "tip": "CB06 027 0639 008-010",
+   "reconciled": true,
+   "county": "Clinton",
+   "div": 8,
+   "desc": "CB06 027 0639 008-010 \u2014 ASPHALT RESURFACING INDIAN CREEK ROAD (KY 639)",
+   "let": "Nov 19, 2026",
+   "low": "GADDIE-SHAMROCK LLC",
+   "lowAmt": 186380.98,
+   "bidders": [
+    [
+     "GADDIE-SHAMROCK LLC",
+     186380.98
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3083",
+   "call": "302",
+   "tip": "CB06 039 0465 002-004",
+   "reconciled": true,
+   "county": "Gallatin",
+   "div": 6,
+   "desc": "CB06 039 0465 002-004 \u2014 ASPHALT RESURFACING BOONE ROAD (KY-465)",
+   "let": "Nov 19, 2026",
+   "low": "MAGO CONSTRUCTION COMPANY LLC",
+   "lowAmt": 69507.71,
+   "bidders": [
+    [
+     "MAGO CONSTRUCTION COMPANY LLC",
+     69507.71
+    ],
+    [
+     "HINKLE CONTRACTING COMPANY LLC",
+     70131.93
+    ],
+    [
+     "RIEGLER BLACKTOP INC",
+     70518.36
+    ],
+    [
+     "EATON ASPHALT PAVING CO INC",
+     77957.76
+    ],
+    [
+     "LOUISVILLE PAVING COMPANY INC",
+     78750.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3079",
+   "call": "303",
+   "tip": "CB06 043 0110 000-002",
+   "reconciled": true,
+   "county": "Grayson",
+   "div": 4,
+   "desc": "CB06 043 0110 000-002 \u2014 ASPHALT RESURFACING GREEN FARMS ROAD (KY-110)",
+   "let": "Nov 19, 2026",
+   "low": "SCOTTY'S CONTRACTING & STONE LLC",
+   "lowAmt": 264880.14,
+   "bidders": [
+    [
+     "SCOTTY'S CONTRACTING & STONE LLC",
+     264880.14
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3085",
+   "call": "304",
+   "tip": "CB06 074 1470 002-008",
+   "reconciled": null,
+   "county": "Mccreary",
+   "div": 8,
+   "desc": "ASPHALT RESURFACING",
+   "let": "Nov 19, 2026",
+   "low": "HINKLE CONTRACTING COMPANY LLC",
+   "lowAmt": 291925.22,
+   "bidders": [
+    [
+     "HINKLE CONTRACTING COMPANY LLC",
+     291925.22
+    ]
+   ],
+   "cls": "UNKNOWN",
+   "award": "apparent"
+  },
+  {
+   "id": "26-3077",
+   "call": "305",
+   "tip": "CB06 086 0100 020-024",
+   "reconciled": true,
+   "county": "Monroe",
+   "div": 3,
+   "desc": "CB06 086 0100 020-024 \u2014 ASPHALT RESURFACING CENTER POINT ROAD (KY-100)",
+   "let": "Nov 19, 2026",
+   "low": "SCOTTY'S CONTRACTING & STONE LLC",
+   "lowAmt": 508910.62,
+   "bidders": [
+    [
+     "SCOTTY'S CONTRACTING & STONE LLC",
+     508910.62
+    ],
+    [
+     "CLEARY CONSTRUCTION INC",
+     598995.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3082",
+   "call": "306",
+   "tip": "CB06 094 3102 003-005",
+   "reconciled": true,
+   "county": "Owen",
+   "div": 6,
+   "desc": "CB06 094 3102 003-005 \u2014 ASPHALT RESURFACING STEWART RIDGE ROAD (KY-3102)",
+   "let": "Nov 19, 2026",
+   "low": "MAGO CONSTRUCTION COMPANY LLC",
+   "lowAmt": 167070.98,
+   "bidders": [
+    [
+     "MAGO CONSTRUCTION COMPANY LLC",
+     167070.98
+    ],
+    [
+     "HINKLE CONTRACTING COMPANY LLC",
+     179776.8
+    ],
+    [
+     "RIEGLER BLACKTOP INC",
+     198361.8
+    ],
+    [
+     "EATON ASPHALT PAVING CO INC",
+     199210.8
+    ],
+    [
+     "LOUISVILLE PAVING COMPANY INC",
+     202000.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3078",
+   "call": "307",
+   "tip": "CB06 107 0622 006-009",
+   "reconciled": true,
+   "county": "Simpson",
+   "div": 3,
+   "desc": "CB06 107 0622 006-009 \u2014 ASPHALT RESURFACING TEMPERANCE ROAD (KY-622)",
+   "let": "Nov 19, 2026",
+   "low": "SCOTTY'S CONTRACTING & STONE LLC",
+   "lowAmt": 370530.16,
+   "bidders": [
+    [
+     "SCOTTY'S CONTRACTING & STONE LLC",
+     370530.16
+    ],
+    [
+     "CLEARY CONSTRUCTION INC",
+     435250.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3080",
+   "call": "308",
+   "tip": "CB06 109 0883 002-003",
+   "reconciled": true,
+   "county": "Taylor",
+   "div": 4,
+   "desc": "CB06 109 0883 002-003 \u2014 ASPHALT RESURFACING FAIRVIEW DRIVE (KY-883)",
+   "let": "Nov 19, 2026",
+   "low": "HAYDON MATERIALS LLC",
+   "lowAmt": 166759.0,
+   "bidders": [
+    [
+     "HAYDON MATERIALS LLC",
+     166759.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3072",
+   "call": "309",
+   "tip": "CB06 114 1083 003-009",
+   "reconciled": true,
+   "county": "Warren",
+   "div": 3,
+   "desc": "CB06 114 1083 003-009 \u2014 ASPHALT RESURFACING GALLOWAY MILLS (KY-1083)",
+   "let": "Nov 19, 2026",
+   "low": "SCOTTY'S CONTRACTING & STONE LLC",
+   "lowAmt": 736047.32,
+   "bidders": [
+    [
+     "SCOTTY'S CONTRACTING & STONE LLC",
+     736047.32
+    ],
+    [
+     "CLEARY CONSTRUCTION INC",
+     840000.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-1134",
+   "call": "310",
+   "tip": "FD59 040 0034 000-001",
+   "reconciled": true,
+   "county": "Garrard",
+   "div": 7,
+   "desc": "FD59 040 0034 000-001 \u2014 GRADE & DRAIN WITH ASPHALT SURFACE KY 34",
+   "let": "Nov 19, 2026",
+   "low": "THE ALLEN COMPANY INC",
+   "lowAmt": 268969.29,
+   "bidders": [
+    [
+     "THE ALLEN COMPANY INC",
+     268969.29
+    ],
+    [
+     "LOUISVILLE PAVING COMPANY INC",
+     337000.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3075",
+   "call": "400",
+   "tip": "051GR26R029-CB06",
+   "reconciled": true,
+   "county": "Henderson",
+   "div": 2,
+   "desc": "051GR26R029-CB06 \u2014 ASPHALT RESURFACING VARIOUS ROADS IN HENDERSON CO",
+   "let": "Nov 19, 2026",
+   "low": "SCOTTY'S CONTRACTING & STONE LLC",
+   "lowAmt": 1975219.93,
+   "bidders": [
+    [
+     "SCOTTY'S CONTRACTING & STONE LLC",
+     1975219.93
+    ],
+    [
+     "E & B PAVING LLC",
+     2082752.75
+    ],
+    [
+     "ROGERS GROUP INC",
+     2190549.28
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  },
+  {
+   "id": "26-3073",
+   "call": "401",
+   "tip": "071GR26R030-CB06",
+   "reconciled": true,
+   "county": "Logan",
+   "div": 3,
+   "desc": "071GR26R030-CB06 \u2014 ASPHALT RESURFACING VARIOUS ROADS IN LOGAN COUNTY",
+   "let": "Nov 19, 2026",
+   "low": "SCOTTY'S CONTRACTING & STONE LLC",
+   "lowAmt": 837040.93,
+   "bidders": [
+    [
+     "SCOTTY'S CONTRACTING & STONE LLC",
+     837040.93
+    ],
+    [
+     "CLEARY CONSTRUCTION INC",
+     1085000.0
+    ]
+   ],
+   "cls": "None",
+   "award": "awarded"
+  }
+ ],
+ "lighting": [
+  {
+   "id": "26-1521",
+   "tip": "STP 3003 (337)",
+   "county": "Fayette",
+   "div": 7,
+   "districtLabel": "District 07",
+   "let": "Nov 19, 2026",
+   "low": "L-M ASPHALT PARTNERS LTD D/B/A ATS CONSTRUCTION",
+   "lowAmt": 14099308.29,
+   "bidders": 2,
+   "l2": 361736.25,
+   "product": 0.0,
+   "split": {
+    "hardware": 0.0,
+    "infrastructure": 361736.25,
+    "work": 0.0
+   },
+   "nItems": 174,
+   "rng": [
+    353660.5,
+    361736.25
+   ],
+   "cls": "L2",
+   "desc": "STP 3003 (337) \u2014 WIDENING LIBERTY ROAD (KY 1927)",
+   "share": 0.026,
+   "award": "awarded",
+   "reconciled": true,
+   "residual": 0.0,
+   "awardDate": null,
+   "awardNote": "Awarded \u2014 the contract appears in KYTC's Unit Bid Tabulations for the Nov 19, 2026 letting, which the Cabinet titles \u201cBid Tabs of Awarded Projects\u201d; every bidder's items sum to the printed total within $0.00 (cent-rounded unit prices) {KY-62}.",
+   "quantities": [
+    "84 \u00d7 POLE BASE"
+   ],
+   "items": [
+    {
+     "line": "1380",
+     "code": "",
+     "section": "716",
+     "desc": "POLE BASE",
+     "qty": 84.0,
+     "unit": "EACH",
+     "prices": {
+      "L-M ASPHALT PARTNERS LTD D/B/A ATS CONSTRUCTION": 1650.0,
+      "LOUISVILLE PAVING COMPANY INC": 1600.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1390",
+     "code": "",
+     "section": "716",
+     "desc": "FUSED CONNECTOR KIT",
+     "qty": 28.0,
+     "unit": "EACH",
+     "prices": {
+      "L-M ASPHALT PARTNERS LTD D/B/A ATS CONSTRUCTION": 300.0,
+      "LOUISVILLE PAVING COMPANY INC": 305.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1400",
+     "code": "",
+     "section": "716",
+     "desc": "CONDUIT-2 IN",
+     "qty": 41.0,
+     "unit": "LF",
+     "prices": {
+      "L-M ASPHALT PARTNERS LTD D/B/A ATS CONSTRUCTION": 15.0,
+      "LOUISVILLE PAVING COMPANY INC": 16.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1410",
+     "code": "",
+     "section": "716",
+     "desc": "ELECTRICAL JUNCTION BOX TYPE B",
+     "qty": 1.0,
+     "unit": "EACH",
+     "prices": {
+      "L-M ASPHALT PARTNERS LTD D/B/A ATS CONSTRUCTION": 750.0,
+      "LOUISVILLE PAVING COMPANY INC": 700.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1420",
+     "code": "",
+     "section": "716",
+     "desc": "TRENCHING AND BACKFILLING",
+     "qty": 20244.0,
+     "unit": "LF",
+     "prices": {
+      "L-M ASPHALT PARTNERS LTD D/B/A ATS CONSTRUCTION": 5.0,
+      "LOUISVILLE PAVING COMPANY INC": 4.75
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1430",
+     "code": "",
+     "section": "716",
+     "desc": "OPEN CUT ROADWAY",
+     "qty": 695.0,
+     "unit": "LF",
+     "prices": {
+      "L-M ASPHALT PARTNERS LTD D/B/A ATS CONSTRUCTION": 38.0,
+      "LOUISVILLE PAVING COMPANY INC": 39.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1440",
+     "code": "",
+     "section": "716",
+     "desc": "CABLE-NO. 14/2C",
+     "qty": 3085.0,
+     "unit": "LF",
+     "prices": {
+      "L-M ASPHALT PARTNERS LTD D/B/A ATS CONSTRUCTION": 2.75,
+      "LOUISVILLE PAVING COMPANY INC": 2.7
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1450",
+     "code": "",
+     "section": "716",
+     "desc": "CABLE-NO. 14/5C",
+     "qty": 75.0,
+     "unit": "LF",
+     "prices": {
+      "L-M ASPHALT PARTNERS LTD D/B/A ATS CONSTRUCTION": 2.75,
+      "LOUISVILLE PAVING COMPANY INC": 2.7
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1460",
+     "code": "",
+     "section": "716",
+     "desc": "CABLE-NO. 14/7C",
+     "qty": 6655.0,
+     "unit": "LF",
+     "prices": {
+      "L-M ASPHALT PARTNERS LTD D/B/A ATS CONSTRUCTION": 2.75,
+      "LOUISVILLE PAVING COMPANY INC": 2.7
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1550",
+     "code": "",
+     "section": "716",
+     "desc": "ELECTRICAL JUNCTION BOX TYPE A",
+     "qty": 15.0,
+     "unit": "EACH",
+     "prices": {
+      "L-M ASPHALT PARTNERS LTD D/B/A ATS CONSTRUCTION": 1250.0,
+      "LOUISVILLE PAVING COMPANY INC": 1200.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "1560",
+     "code": "",
+     "section": "716",
+     "desc": "ELECTRICAL JUNCTION BOX TYPE C",
+     "qty": 16.0,
+     "unit": "EACH",
+     "prices": {
+      "L-M ASPHALT PARTNERS LTD D/B/A ATS CONSTRUCTION": 2500.0,
+      "LOUISVILLE PAVING COMPANY INC": 2600.0
+     },
+     "sub": "infrastructure"
+    }
+   ],
+   "samePrice": false,
+   "splitHw": {
+    "luminaire": 0.0,
+    "pole": 0.0,
+    "assembly": 0,
+    "control": 0.0
+   },
+   "lumN": 0.0,
+   "poleN": 0.0
+  },
+  {
+   "id": "26-1133",
+   "tip": "FD52 093 0071 012-014",
+   "county": "Oldham",
+   "div": 5,
+   "districtLabel": "District 05",
+   "let": "Nov 19, 2026",
+   "low": "HALL CONTRACTING OF KENTUCKY INC",
+   "lowAmt": 4760000.0,
+   "bidders": 6,
+   "l2": 326561.3,
+   "product": 188000.0,
+   "split": {
+    "hardware": 188000.0,
+    "infrastructure": 128561.3,
+    "work": 10000.0
+   },
+   "nItems": 120,
+   "rng": [
+    295423.58,
+    336423.58
+   ],
+   "cls": "L2",
+   "desc": "FD52 093 0071 012-014 \u2014 JPC PAVEMENT I-71 REST AREA",
+   "share": 0.069,
+   "award": "awarded",
+   "reconciled": true,
+   "residual": 48.9,
+   "awardDate": null,
+   "awardNote": "Awarded \u2014 the contract appears in KYTC's Unit Bid Tabulations for the Nov 19, 2026 letting, which the Cabinet titles \u201cBid Tabs of Awarded Projects\u201d; every bidder's items sum to the printed total within $48.90 (cent-rounded unit prices) {KY-62}.",
+   "quantities": [
+    "3 \u00d7 POLE 80 FT MTG HT HIGH MAST",
+    "1 \u00d7 LIGHTING CONTROL EQUIPMENT",
+    "9 \u00d7 HIGH MAST LED LUMINAIRE"
+   ],
+   "items": [
+    {
+     "line": "0570",
+     "code": "",
+     "section": "716",
+     "desc": "POLE 80 FT MTG HT HIGH MAST",
+     "qty": 3.0,
+     "unit": "EACH",
+     "prices": {
+      "HALL CONTRACTING OF KENTUCKY INC": 50000.0,
+      "BLUEGRASS CONTRACTING CORPORATION": 40000.0,
+      "FOX ENTERPRISES INC": 40000.0,
+      "CLEARY CONSTRUCTION INC": 40000.0,
+      "E & B PAVING LLC": 40000.0,
+      "MAC CONSTRUCTION & EXCAVATING INC": 40000.0
+     },
+     "sub": "pole"
+    },
+    {
+     "line": "0580",
+     "code": "",
+     "section": "716",
+     "desc": "LIGHTING CONTROL EQUIPMENT",
+     "qty": 1.0,
+     "unit": "EACH",
+     "prices": {
+      "HALL CONTRACTING OF KENTUCKY INC": 20000.0,
+      "BLUEGRASS CONTRACTING CORPORATION": 20000.0,
+      "FOX ENTERPRISES INC": 61000.0,
+      "CLEARY CONSTRUCTION INC": 20000.0,
+      "E & B PAVING LLC": 20000.0,
+      "MAC CONSTRUCTION & EXCAVATING INC": 20000.0
+     },
+     "sub": "control"
+    },
+    {
+     "line": "0590",
+     "code": "",
+     "section": "716",
+     "desc": "TRENCHING AND BACKFILLING",
+     "qty": 1045.0,
+     "unit": "LF",
+     "prices": {
+      "HALL CONTRACTING OF KENTUCKY INC": 19.1,
+      "BLUEGRASS CONTRACTING CORPORATION": 19.06,
+      "FOX ENTERPRISES INC": 19.06,
+      "CLEARY CONSTRUCTION INC": 19.06,
+      "E & B PAVING LLC": 19.06,
+      "MAC CONSTRUCTION & EXCAVATING INC": 19.06
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0600",
+     "code": "",
+     "section": "716",
+     "desc": "WIRE-NO. 8",
+     "qty": 13250.0,
+     "unit": "LF",
+     "prices": {
+      "HALL CONTRACTING OF KENTUCKY INC": 1.8,
+      "BLUEGRASS CONTRACTING CORPORATION": 1.72,
+      "FOX ENTERPRISES INC": 1.72,
+      "CLEARY CONSTRUCTION INC": 1.72,
+      "E & B PAVING LLC": 1.72,
+      "MAC CONSTRUCTION & EXCAVATING INC": 1.72
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0620",
+     "code": "",
+     "section": "716",
+     "desc": "REMOVE LIGHTING",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "HALL CONTRACTING OF KENTUCKY INC": 5000.0,
+      "BLUEGRASS CONTRACTING CORPORATION": 5000.0,
+      "FOX ENTERPRISES INC": 5000.0,
+      "CLEARY CONSTRUCTION INC": 5000.0,
+      "E & B PAVING LLC": 5000.0,
+      "MAC CONSTRUCTION & EXCAVATING INC": 5000.0
+     },
+     "sub": "work"
+    },
+    {
+     "line": "0630",
+     "code": "",
+     "section": "716",
+     "desc": "ELECTRICAL JUNCTION BOX TYPE A",
+     "qty": 8.0,
+     "unit": "EACH",
+     "prices": {
+      "HALL CONTRACTING OF KENTUCKY INC": 3000.0,
+      "BLUEGRASS CONTRACTING CORPORATION": 3000.0,
+      "FOX ENTERPRISES INC": 3000.0,
+      "CLEARY CONSTRUCTION INC": 3000.0,
+      "E & B PAVING LLC": 3000.0,
+      "MAC CONSTRUCTION & EXCAVATING INC": 3000.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0640",
+     "code": "",
+     "section": "716",
+     "desc": "ELECTRICAL JUNCTION BOX TYPE C",
+     "qty": 1.0,
+     "unit": "EACH",
+     "prices": {
+      "HALL CONTRACTING OF KENTUCKY INC": 3500.0,
+      "BLUEGRASS CONTRACTING CORPORATION": 3500.0,
+      "FOX ENTERPRISES INC": 3500.0,
+      "CLEARY CONSTRUCTION INC": 3500.0,
+      "E & B PAVING LLC": 3500.0,
+      "MAC CONSTRUCTION & EXCAVATING INC": 3500.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0650",
+     "code": "",
+     "section": "716",
+     "desc": "MAINTAIN LIGHTING",
+     "qty": 1.0,
+     "unit": "LS",
+     "prices": {
+      "HALL CONTRACTING OF KENTUCKY INC": 5000.0,
+      "BLUEGRASS CONTRACTING CORPORATION": 5000.0,
+      "FOX ENTERPRISES INC": 5000.0,
+      "CLEARY CONSTRUCTION INC": 5000.0,
+      "E & B PAVING LLC": 5000.0,
+      "MAC CONSTRUCTION & EXCAVATING INC": 5000.0
+     },
+     "sub": "work"
+    },
+    {
+     "line": "0670",
+     "code": "",
+     "section": "716",
+     "desc": "POLE BASE-HIGH MAST",
+     "qty": 17.8,
+     "unit": "CUYD",
+     "prices": {
+      "HALL CONTRACTING OF KENTUCKY INC": 500.0,
+      "BLUEGRASS CONTRACTING CORPORATION": 500.0,
+      "FOX ENTERPRISES INC": 500.0,
+      "CLEARY CONSTRUCTION INC": 500.0,
+      "E & B PAVING LLC": 500.0,
+      "MAC CONSTRUCTION & EXCAVATING INC": 500.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0680",
+     "code": "",
+     "section": "716",
+     "desc": "HIGH MAST LED LUMINAIRE",
+     "qty": 9.0,
+     "unit": "EACH",
+     "prices": {
+      "HALL CONTRACTING OF KENTUCKY INC": 2000.0,
+      "BLUEGRASS CONTRACTING CORPORATION": 2000.0,
+      "FOX ENTERPRISES INC": 2000.0,
+      "CLEARY CONSTRUCTION INC": 2000.0,
+      "E & B PAVING LLC": 2000.0,
+      "MAC CONSTRUCTION & EXCAVATING INC": 2000.0
+     },
+     "sub": "luminaire"
+    },
+    {
+     "line": "0720",
+     "code": "",
+     "section": "716",
+     "desc": "TRENCHING AND BACKFILLING",
+     "qty": 898.0,
+     "unit": "LF",
+     "prices": {
+      "HALL CONTRACTING OF KENTUCKY INC": 19.1,
+      "BLUEGRASS CONTRACTING CORPORATION": 19.06,
+      "FOX ENTERPRISES INC": 19.06,
+      "CLEARY CONSTRUCTION INC": 19.06,
+      "E & B PAVING LLC": 19.06,
+      "MAC CONSTRUCTION & EXCAVATING INC": 19.06
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0740",
+     "code": "",
+     "section": "716",
+     "desc": "ELECTRICAL SERVICE",
+     "qty": 1.0,
+     "unit": "EACH",
+     "prices": {
+      "HALL CONTRACTING OF KENTUCKY INC": 5000.0,
+      "BLUEGRASS CONTRACTING CORPORATION": 5000.0,
+      "FOX ENTERPRISES INC": 5000.0,
+      "CLEARY CONSTRUCTION INC": 5000.0,
+      "E & B PAVING LLC": 5000.0,
+      "MAC CONSTRUCTION & EXCAVATING INC": 5000.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0750",
+     "code": "",
+     "section": "716",
+     "desc": "ELECTRICAL JUNCTION BOX TYPE A",
+     "qty": 4.0,
+     "unit": "EACH",
+     "prices": {
+      "HALL CONTRACTING OF KENTUCKY INC": 2500.0,
+      "BLUEGRASS CONTRACTING CORPORATION": 2500.0,
+      "FOX ENTERPRISES INC": 2500.0,
+      "CLEARY CONSTRUCTION INC": 2500.0,
+      "E & B PAVING LLC": 2500.0,
+      "MAC CONSTRUCTION & EXCAVATING INC": 2500.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0760",
+     "code": "",
+     "section": "716",
+     "desc": "ELECTRICAL JUNCTION BOX TYPE C",
+     "qty": 1.0,
+     "unit": "EACH",
+     "prices": {
+      "HALL CONTRACTING OF KENTUCKY INC": 3000.0,
+      "BLUEGRASS CONTRACTING CORPORATION": 3000.0,
+      "FOX ENTERPRISES INC": 3000.0,
+      "CLEARY CONSTRUCTION INC": 3000.0,
+      "E & B PAVING LLC": 3000.0,
+      "MAC CONSTRUCTION & EXCAVATING INC": 3000.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0770",
+     "code": "",
+     "section": "716",
+     "desc": "ELECTRICAL JUNCTION BOX-10 X 8 X 4",
+     "qty": 1.0,
+     "unit": "EACH",
+     "prices": {
+      "HALL CONTRACTING OF KENTUCKY INC": 1000.0,
+      "BLUEGRASS CONTRACTING CORPORATION": 1000.0,
+      "FOX ENTERPRISES INC": 1000.0,
+      "CLEARY CONSTRUCTION INC": 1000.0,
+      "E & B PAVING LLC": 1000.0,
+      "MAC CONSTRUCTION & EXCAVATING INC": 1000.0
+     },
+     "sub": "infrastructure"
+    },
+    {
+     "line": "0850",
+     "code": "",
+     "section": "716",
+     "desc": "POLE BASE-HIGH MAST",
+     "qty": 24.4,
+     "unit": "CUYD",
+     "prices": {
+      "HALL CONTRACTING OF KENTUCKY INC": 500.0,
+      "BLUEGRASS CONTRACTING CORPORATION": 500.0,
+      "FOX ENTERPRISES INC": 500.0,
+      "CLEARY CONSTRUCTION INC": 500.0,
+      "E & B PAVING LLC": 500.0,
+      "MAC CONSTRUCTION & EXCAVATING INC": 500.0
+     },
+     "sub": "infrastructure"
+    }
+   ],
+   "samePrice": false,
+   "splitHw": {
+    "luminaire": 18000.0,
+    "pole": 150000.0,
+    "assembly": 0,
+    "control": 20000.0
+   },
+   "lumN": 9.0,
+   "poleN": 3.0
+  }
+ ],
+ "shared": [
+  {
+   "id": "26-1523",
+   "tip": "SLX 3003 (372)",
+   "county": "Fayette",
+   "div": 7,
+   "let": "Nov 19, 2026",
+   "low": "L-M ASPHALT PARTNERS LTD D/B/A ATS CONSTRUCTION",
+   "amount": 49435.49,
+   "what": "conduit, wire, cable, junction boxes or trenching (04792\u201304899) with no lighting item beside them"
+  }
+ ],
+ "estimates": {
+  "26-1523": 1194782.27,
+  "26-1521": 18297834.99,
+  "26-1135": 1693747.99,
+  "26-1137": 1722826.19,
+  "26-1133": 6119756.77,
+  "26-3076": 984642.98,
+  "26-3084": 179737.34,
+  "26-3083": 82410.12,
+  "26-3079": 287963.59,
+  "26-3085": 236199.38,
+  "26-3077": 539359.2,
+  "26-3082": 193798.01,
+  "26-3078": 427933.8,
+  "26-3080": 168498.17,
+  "26-3072": 737399.2,
+  "26-1134": 298556.72,
+  "26-3075": 1922478.36,
+  "26-3073": 898389.63
+ }
+}
