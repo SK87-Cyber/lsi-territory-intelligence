@@ -626,5 +626,10 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
   const left = Object.keys(t.YEAR).filter(st => t.YEAR[st].callout && /\{\w+\}/.test(t.fillRead(t.YEAR[st])));
   const al = t.readFigures(A); console.log(`read summaries: ${Object.keys(t.YEAR).filter(st => t.YEAR[st].callout).length} states filled from the record; Alabama ${al.lit} of ${al.read}, ${al.l2} identified, ${al.hw} hardware`);
   if (unruled.length || stale.length || wrong.length || extra.length || typed.length || left.length) { console.log("ACCURACY SWEEP WRONG", JSON.stringify({ unruled, stale, wrong, extra, typed, left }).slice(0, 600)); process.exit(1); } }
+/* 10.2ae: the showroom is a door, never a copy. The page is public, so no product data, stored-sheet link or key may be in it. */
+{ const sec = (html.match(/<div class="dossier" id="view-showroom">[\s\S]*?<\/section>\s*<\/div>/) || [""])[0], links = [...sec.matchAll(/href="([^"]+)"/g)].map(m => m[1]);
+  const leak = /supabase\.co|\/storage\/v1\/|eyJhbGciOi|OWNL\(|PICS\(|var CATALOG=/.test(html);
+  if (!sec || !/navBtn\("showroom"/.test(html) || !/\["showroom","Showroom"\]/.test(html) || links.length !== 1 || links[0] !== "https://claude.ai/artifact/9DFWHbBgXgp8HpphHbtVK8" || leak) { console.log("SHOWROOM SECTION WRONG", links, "leak", leak); process.exit(1); }
+  console.log("showroom: own section and menu entry, one link out, no product data in the public page"); }
 if (!okC || !okL || !agree || noEv.length || layerFail) process.exit(1);
 if (unread.length || noEvidence.length) process.exit(1);
