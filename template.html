@@ -746,6 +746,34 @@ html[data-ui="next"][data-theme="dark"]{--paper:#E4ECF5;--paper-2:#D4E0EE}
 html[data-ui="next"][data-theme="dark"] .brandbar,html[data-ui="next"][data-theme="dark"] .nx-nav,html[data-ui="next"][data-theme="dark"] main .dossier,html[data-ui="next"][data-theme="dark"] #brief{filter:invert(1) hue-rotate(180deg)}
 html[data-ui="next"][data-theme="dark"] .nx-plate,html[data-ui="next"][data-theme="dark"] .state-map-panel,html[data-ui="next"][data-theme="dark"] .dossier img{filter:invert(1) hue-rotate(180deg)}
 
+/* ---- 10.2ae Showroom: its own section. White page, gold marks and a divider in the menu, so it never reads as part of the bid record ---- */
+.sr{padding:44px 0 64px}
+.sr-in{border:1px solid var(--line);border-top:4px solid var(--lsi-gold);background:#fff;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+.sr-tx{padding:44px 48px 46px}
+.sr-tag{display:inline-block;font:600 13px/1 var(--display);color:#3d3000;background:var(--lsi-gold);padding:7px 10px;border-radius:2px}
+.sr h2{font:600 38px/1.12 var(--display);color:var(--lsi-navy);margin:20px 0 12px;text-wrap:balance}
+.sr-p{font-size:17px;line-height:1.6;margin:0 0 26px;color:var(--ink);max-width:52ch}
+.sr-go{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px;background:var(--lsi-navy);color:#fff;font:600 17px var(--display);text-decoration:none;border-radius:3px}
+.sr-go:hover{background:#00528f;color:#fff}.sr-go:focus-visible{outline:3px solid var(--lsi-gold);outline-offset:3px}
+.sr-n{font-size:14px;line-height:1.55;color:var(--slate);margin:14px 0 0;max-width:52ch}
+.sr-art{background:#f4f7fb;border-left:1px solid var(--line);display:flex;align-items:center;justify-content:center;padding:32px}
+.sr-art svg{width:100%;max-width:470px;height:auto}
+.sr-can{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 32px;margin:34px 0 0}
+.sr-can div{border-top:1px solid var(--line);padding:14px 0 0}
+.sr-can b{display:block;font:600 17px/1.3 var(--display);color:var(--lsi-navy)}
+.sr-can span{display:block;font-size:15px;line-height:1.55;color:var(--ink);margin-top:5px}
+.sr-sep{font-size:14px;line-height:1.6;color:var(--slate);margin:34px 0 0;max-width:86ch}
+html[data-ui="next"] .nx-nav button[data-go="showroom"]{margin:0 0 0 auto;display:inline-flex;align-items:center;gap:9px;padding-left:26px;position:relative}
+html[data-ui="next"] .nx-nav button[data-go="showroom"]::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--lsi-gold);box-shadow:0 0 0 1px #b98d00}
+html[data-ui="next"] .nx-nav button[data-go="showroom"]::after{content:"";position:absolute;left:0;top:13px;bottom:11px;width:1px;background:var(--line)}
+html[data-ui="next"] .nx-nav button[data-go="showroom"][aria-current="page"]{border-bottom-color:var(--lsi-gold)}
+html[data-ui="next"][data-theme="dark"] .sr-tag,html[data-ui="next"][data-theme="dark"] .sr-art,html[data-ui="next"][data-theme="dark"] .nx-nav button[data-go="showroom"]::before{filter:invert(1) hue-rotate(180deg)}
+html[data-ui="next"][data-theme="dark"] .sr-in{border-top-color:#704000;background:var(--paper)}
+html[data-ui="next"][data-theme="dark"] .nx-nav button[data-go="showroom"][aria-current="page"]{border-bottom-color:#704000}
+@media(max-width:900px){.sr-in{grid-template-columns:minmax(0,1fr)}.sr-art{border-left:0;border-top:1px solid var(--line)}.sr-can{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 24px}.sr-tx{padding:30px 24px 32px}.sr h2{font-size:30px}}
+@media(max-width:700px){html[data-ui="next"] .nx-nav button[data-go="showroom"]{margin-left:0}}
+@media(max-width:480px){.sr-can{grid-template-columns:minmax(0,1fr)}}
+
 /* ---- 10.2m Pricing view (both layouts) ---- */
 .px{padding:48px 0 40px}
 .px-h2{font:600 28px/1.2 var(--display);color:var(--lsi-navy);margin:0}
@@ -1235,6 +1263,16 @@ if(location.hash==&#x27;#meeting-note&#x27;){document.querySelector(&#x27;#views
     <div id="compStates"></div>
     <div id="compBody" hidden></div>
   </div>
+</div>
+<div class="dossier" id="view-showroom">
+<section class="sr" aria-labelledby="srh"><div class="sr-in"><div class="sr-tx"><span class="sr-tag">Lighting Solutions staff</span>
+<h2 id="srh">Digital lighting showroom</h2>
+<p class="sr-p">Find a fixture, pole or control by what the job needs, then open the manufacturer's spec sheet it came from.</p>
+<a class="sr-go" href="https://claude.ai/artifact/9DFWHbBgXgp8HpphHbtVK8" target="_blank" rel="noopener">Open the showroom <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+<p class="sr-n">Opens in a new tab. It is private and opens only for people it has been shared with.</p></div>
+<div class="sr-art"><svg viewBox="0 0 480 300" role="img" aria-label="Drawing of a search box above three product cards: a road light, a post top light and an area light"><rect x="10" y="14" width="460" height="46" fill="#fff" stroke="#003B73" stroke-width="1.5"/><circle cx="36" cy="36" r="8" fill="none" stroke="#005CAB" stroke-width="2.5"/><path d="M42 42l7 7" stroke="#005CAB" stroke-width="2.5" stroke-linecap="round"/><text x="64" y="42" font-size="15.5" fill="#4a5a70" font-family="inherit">cobrahead 15,000 lumens 480V</text><g transform="translate(10 92)"><rect width="140" height="178" fill="#fff" stroke="#F2C230" stroke-width="2.5"/><path d="M16 52h40" stroke="#005CAB" stroke-width="6" stroke-linecap="round"/><path d="M52 44c22-9 56-7 74 4 4 2 4 7 0 8-24 6-54 6-74 2z" fill="#cfdceb"/><path d="M72 60c16 2 34 1 46-2l-5 7c-12 3-26 3-37 1z" fill="#F2C230"/><rect x="14" y="118" width="86" height="8" rx="2" fill="#003B73"/><rect x="14" y="134" width="112" height="5" rx="2" fill="#dbe4ef"/><rect x="14" y="146" width="84" height="5" rx="2" fill="#dbe4ef"/><circle cx="18" cy="163" r="4" fill="#F2C230"/><rect x="28" y="160" width="44" height="5" rx="2" fill="#dbe4ef"/></g><g transform="translate(170 92)"><rect width="140" height="178" fill="#fff" stroke="#d3dce8" stroke-width="1"/><path d="M70 104V76" stroke="#005CAB" stroke-width="7"/><path d="M56 70c-7-17-3-32 14-35 17 3 21 18 14 35z" fill="#F2C230"/><path d="M54 38h32L70 22z" fill="#cfdceb"/><path d="M57 76h26l-3-6H60z" fill="#cfdceb"/><rect x="14" y="118" width="70" height="8" rx="2" fill="#003B73"/><rect x="14" y="134" width="112" height="5" rx="2" fill="#dbe4ef"/><rect x="14" y="146" width="84" height="5" rx="2" fill="#dbe4ef"/><circle cx="18" cy="163" r="4" fill="#F2C230"/><rect x="28" y="160" width="44" height="5" rx="2" fill="#dbe4ef"/></g><g transform="translate(330 92)"><rect width="140" height="178" fill="#fff" stroke="#d3dce8" stroke-width="1"/><path d="M34 104V46h22" stroke="#005CAB" stroke-width="6" fill="none" stroke-linejoin="round"/><rect x="54" y="35" width="66" height="17" rx="4" fill="#cfdceb"/><rect x="62" y="52" width="50" height="6" rx="2" fill="#F2C230"/><rect x="14" y="118" width="94" height="8" rx="2" fill="#003B73"/><rect x="14" y="134" width="112" height="5" rx="2" fill="#dbe4ef"/><rect x="14" y="146" width="84" height="5" rx="2" fill="#dbe4ef"/><circle cx="18" cy="163" r="4" fill="#F2C230"/><rect x="28" y="160" width="44" height="5" rx="2" fill="#dbe4ef"/></g></svg></div></div>
+<div class="sr-can"><div><b>Search by need</b><span>Type the light output, voltage and color temperature, or a catalog code.</span></div><div><b>Filter</b><span>DOT or non-DOT, manufacturer, wattage, mounting, pole height and more.</span></div><div><b>Check the source</b><span>Values name the spec sheet page they came from.</span></div><div><b>Compare</b><span>Put up to four products side by side.</span></div></div>
+<p class="sr-sep">The showroom is separate from the rest of this site. Its information comes from manufacturers' spec sheets. Everything on the other tabs comes from the public record of the eight state DOTs.</p></section>
 </div>
 <div class="dossier" id="view-pricing">
   <div class="wrap" style="padding-top:22px"><div id="pxBody"></div></div>
@@ -2679,6 +2717,7 @@ navBtn("pricing","Pricing","what bids cost","util");
 navBtn("roadmap","Method","how it is made","util");
 navBtn("refs","References","every source","util");
 navBtn("brief","Brief","one page","util");
+navBtn("showroom","Showroom","staff only","util");
 
 const chart=document.getElementById("overviewChart");
 function renderMoneyBoard(mode,K){ chart.innerHTML=""; const rows=STATES.map(s=>{ if(mode==="budget") return {s,v:s.budget*1e9,lbl:fmtB(s.budget),sub:s.basis};
@@ -4942,7 +4981,7 @@ function initNext(){
   const hero=$(".hero"); hero.parentNode.insertBefore(nav,hero.nextSibling);
   const bar=$(".brandbar"); bar.parentNode.insertBefore(el("div","nx-rule"),bar.nextSibling);
   const mk=(parent,id,label,go)=>{ const b=el("button",null,label); b.type="button"; b.dataset.go=id; b.addEventListener("click",go); parent.appendChild(b); };
-  [["timeline","Timeline"],["overview","Overview"],["states","States"],["competition","Contractors"],["pricing","Pricing"],["refs","Sources"]].forEach(([id,l])=>mk(top,id,l,()=>show(id==="states"?lastState:id)));
+  [["timeline","Timeline"],["overview","Overview"],["states","States"],["competition","Contractors"],["pricing","Pricing"],["refs","Sources"],["showroom","Showroom"]].forEach(([id,l])=>mk(top,id,l,()=>show(id==="states"?lastState:id)));
   STATES.forEach(s=>mk(sti,s.id,s.name,()=>show(s.id)));
   [["refs","Every source"],["roadmap","Method and coverage"]].forEach(([id,l])=>mk(sri,id,l,()=>show(id)));
   const mark=(box,id)=>$$("button",box).forEach(b=>{ if(b.dataset.go===id) b.setAttribute("aria-current","page"); else b.removeAttribute("aria-current"); });
@@ -5010,7 +5049,7 @@ function initNext(){
   const _show=show; show=function(id){ _show(id); try{ sync(); }catch(e){ console.warn("next",e); } };
   const _rs=renderStateModel; renderStateModel=function(s){ _rs.apply(this,arguments); if(s&&s.id===CUR_VIEW) setTimeout(()=>{ try{ sync(); }catch(e){} },0); };
   const h=(location.hash||"").slice(1).split("-"); if(h[1]==="pipeline") h[1]="lettings"; if(h[1]&&TABS.some(x=>x[0]===h[1])) curTab=h[1];
-  show(isState(h[0])||["overview","competition","pricing","refs","roadmap"].includes(h[0])?h[0]:"timeline");
+  show(isState(h[0])||["overview","competition","pricing","refs","roadmap","showroom"].includes(h[0])?h[0]:"timeline");
 }
 
 function initReader(){
