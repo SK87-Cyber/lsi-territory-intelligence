@@ -631,5 +631,11 @@ console.log(layerFail ? `LAYER MODEL: ${layerFail} failure(s)` : "layer model: 1
   const leak = /supabase\.co|\/storage\/v1\/|eyJhbGciOi|OWNL\(|PICS\(|var CATALOG=/.test(html);
   if (!sec || !/navBtn\("showroom"/.test(html) || !/\["showroom","Showroom"\]/.test(html) || links.length !== 1 || links[0] !== "https://claude.ai/artifact/9DFWHbBgXgp8HpphHbtVK8" || leak) { console.log("SHOWROOM SECTION WRONG", links, "leak", leak); process.exit(1); }
   console.log("showroom: own section and menu entry, one link out, no product data in the public page"); }
+/* 10.2af: the calendar carries the scheduled tasks, by name and time only. No manufacturer, product or sheet from the private catalog. */
+{ const fr = (html.match(/<iframe id="tiFrame"[^>]*? srcdoc="([\s\S]*?)"><\/iframe>/) || ["", ""])[1].replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/&amp;/g, "&");
+  let jobs = []; try { jobs = JSON.parse((fr.match(/"jobs":(\[.*?\])\};?/) || fr.match(/"jobs":(\[.*?\])\}/) || ["", "[]"])[1]); } catch (e) {}
+  const marked = jobs.filter(j => j.start);
+  if (jobs.length !== 5 || marked.length !== 1 || new Date(marked[0].start + "T00:00:00Z").getUTCDay() !== 6 || jobs.some(j => !j.when || !j.what || !j.out) || !/>Scheduled tasks<\/button>/.test(fr)) { console.log("SCHEDULED TASKS WRONG", jobs.length, marked); process.exit(1); }
+  console.log(`scheduled tasks: ${jobs.length} listed, "${marked[0].h}" marked weekly from ${marked[0].start}`); }
 if (!okC || !okL || !agree || noEv.length || layerFail) process.exit(1);
 if (unread.length || noEvidence.length) process.exit(1);
